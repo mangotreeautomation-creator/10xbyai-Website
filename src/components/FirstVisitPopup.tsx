@@ -60,8 +60,8 @@ export default function FirstVisitPopup() {
             <li>Free Lifetime Bonus: AiWhatsappMate</li>
             <li>32+ Languages • &lt;10s Response • 98% Opens</li>
           </ul>
-          <Link href="/business-kundali" className="btn-white" style={{ width: '100%', padding: '14px 24px' }} onClick={dismiss}>
-            Book Your 1:1 Session — ₹999
+          <Link href="/apply" className="btn-white" style={{ width: '100%', padding: '14px 24px' }} onClick={dismiss}>
+            Ready To Scale
           </Link>
           <button type="button" className="popup-skip" onClick={dismiss}>
             Skip for now

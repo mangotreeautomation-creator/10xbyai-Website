@@ -1,36 +1,46 @@
 'use client';
 import Link from 'next/link';
-import { useState } from 'react';
-import { BRAND, NAV_ITEMS } from '@/data/site';
+import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { NAV_ITEMS } from '@/data/site';
+import BrandLogo from '@/components/BrandLogo';
 
-function ChevronIcon() {
+function ChevronIcon({ open }: { open: boolean }) {
   return (
     <svg
       className="nav-chevron"
-      width="12"
-      height="12"
+      width="13"
+      height="13"
       viewBox="0 0 12 12"
       fill="none"
       aria-hidden="true"
+      style={{ transform: open ? 'rotate(180deg)' : 'rotate(0deg)', opacity: open ? 1 : 0.78 }}
     >
-      <path
-        d="M2.75 4.5L6 7.75L9.25 4.5"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+      <path d="M2.75 4.5L6 7.75L9.25 4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<string | null>(null);
+
+  // Always close any open dropdown on route change
+  useEffect(() => {
+    setOpenMenu(null);
+    setMobileOpen(false);
+  }, [pathname]);
+
+  const closeAll = () => {
+    setOpenMenu(null);
+    setMobileOpen(false);
+  };
 
   return (
     <>
       <div className="site-topbar">
-        <Link href="/salesteams" className="topbar-link">
+        <Link href="/salesteams" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
           <span>
             <strong>Alex&apos;s $100M Sales Teams course is live:</strong> Watch it free →
@@ -40,52 +50,69 @@ export default function Navbar() {
 
       <nav className="site-nav" aria-label="Main Navigation">
         <div className="container nav-inner">
-          <Link href="/" className="nav-logo" onClick={() => setMobileOpen(false)}>
-            <img
-              src={BRAND.logoLight}
-              alt="10xbyai"
-              style={{ height: 42, width: 'auto', display: 'block', objectFit: 'contain' }}
-            />
+          <Link href="/" className="nav-logo" onClick={closeAll}>
+            <BrandLogo size="md" />
           </Link>
 
           <ul className="nav-menu">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.label} className="nav-item">
-                {item.children ? (
-                  <>
-                    {item.href ? (
-                      <Link href={item.href} className="nav-trigger">
-                        <span>{item.label}</span>
-                        <ChevronIcon />
-                      </Link>
-                    ) : (
-                      <button type="button" className="nav-trigger">
-                        <span>{item.label}</span>
-                        <ChevronIcon />
-                      </button>
-                    )}
-                    <div className="nav-dropdown" role="menu">
-                      <div className="nav-dropdown-inner">
-                        {item.children.map((child) => (
-                          <Link key={child.label} href={child.href} role="menuitem" className="nav-dropdown-link">
-                            <span>{child.label}</span>
-                            <span className="nav-dropdown-arrow" aria-hidden="true">→</span>
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  </>
-                ) : (
-                  <Link href={item.href || '/'} className="nav-trigger">
-                    {item.label}
-                  </Link>
-                )}
-              </li>
-            ))}
+            {NAV_ITEMS.map((item) => {
+              const isOpen = openMenu === item.label;
+              return (
+                <li
+                  key={item.label}
+                  className="nav-item"
+                  onMouseEnter={() => item.children && setOpenMenu(item.label)}
+                  onMouseLeave={() => setOpenMenu(null)}
+                >
+                  {item.children ? (
+                    <>
+                      {item.href ? (
+                        <Link href={item.href} className="nav-trigger" onClick={closeAll}>
+                          <span>{item.label}</span>
+                          <ChevronIcon open={isOpen} />
+                        </Link>
+                      ) : (
+                        <button
+                          type="button"
+                          className="nav-trigger"
+                          aria-expanded={isOpen}
+                          onClick={() => setOpenMenu(isOpen ? null : item.label)}
+                        >
+                          <span>{item.label}</span>
+                          <ChevronIcon open={isOpen} />
+                        </button>
+                      )}
+                      {isOpen && (
+                        <div className="nav-dropdown nav-dropdown-open" role="menu">
+                          <div className="nav-dropdown-inner">
+                            {item.children.map((child) => (
+                              <Link
+                                key={child.label}
+                                href={child.href}
+                                role="menuitem"
+                                className="nav-dropdown-link"
+                                onClick={closeAll}
+                              >
+                                <span>{child.label}</span>
+                                <span className="nav-dropdown-arrow" aria-hidden="true">→</span>
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </>
+                  ) : (
+                    <Link href={item.href || '/'} className="nav-trigger" onClick={closeAll}>
+                      {item.label}
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
           </ul>
 
           <div className="nav-cta-desktop">
-            <Link href="/workshop-4b" className="btn-white nav-cta">
+            <Link href="/workshop-4b#sc-bk" className="btn-white nav-cta" onClick={closeAll}>
               Ready To Scale
             </Link>
           </div>
@@ -111,29 +138,19 @@ export default function Navbar() {
                 </div>
                 <div style={{ display: 'grid', gap: 8 }}>
                   {item.children.map((child) => (
-                    <Link
-                      key={child.label}
-                      href={child.href}
-                      onClick={() => setMobileOpen(false)}
-                      style={{ color: '#f7f5ef', fontSize: 15, fontWeight: 500 }}
-                    >
+                    <Link key={child.label} href={child.href} onClick={closeAll} style={{ color: '#f7f5ef', fontSize: 15.5, fontWeight: 500 }}>
                       {child.label}
                     </Link>
                   ))}
                 </div>
               </div>
             ) : (
-              <Link
-                key={item.label}
-                href={item.href || '/'}
-                onClick={() => setMobileOpen(false)}
-                style={{ color: '#f7f5ef', fontSize: 16, fontWeight: 600, paddingBottom: 14, borderBottom: '1px solid rgba(255,255,255,0.1)' }}
-              >
+              <Link key={item.label} href={item.href || '/'} onClick={closeAll} style={{ color: '#f7f5ef', fontSize: 16.5, fontWeight: 600, paddingBottom: 14, borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
                 {item.label}
               </Link>
             )
           )}
-          <Link href="/workshop-4b" className="btn-white" onClick={() => setMobileOpen(false)} style={{ marginTop: 8 }}>
+          <Link href="/workshop-4b#sc-bk" className="btn-white" onClick={closeAll} style={{ marginTop: 8 }}>
             Ready To Scale
           </Link>
         </div>

@@ -72,7 +72,7 @@ export const HOME_PRODUCTS = [
     desc: 'Answers inbound calls & WhatsApp chats 24/7 in 32+ Indian languages with <10s response.',
     img: '/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp',
     primary: { label: 'View Details', href: '/products' },
-    secondary: { label: 'Book Demo', href: '/business-kundali' },
+    secondary: { label: 'Book Demo', href: '/apply' },
   },
   {
     tag: 'Lead Engine',
@@ -80,7 +80,7 @@ export const HOME_PRODUCTS = [
     desc: 'Capture from Meta, Google, forms & calls with auto qualification and ERP/CRM sync.',
     img: '/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp',
     primary: { label: 'View Details', href: '/products' },
-    secondary: { label: 'Book Demo', href: '/business-kundali' },
+    secondary: { label: 'Book Demo', href: '/apply' },
   },
   {
     tag: 'Accountability',
@@ -88,7 +88,7 @@ export const HOME_PRODUCTS = [
     desc: 'Real-time employee tasks, geo-attendance, AI follow-up calls & WhatsApp manager alerts.',
     img: '/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp',
     primary: { label: 'View Details', href: '/products' },
-    secondary: { label: 'Book Demo', href: '/business-kundali' },
+    secondary: { label: 'Book Demo', href: '/apply' },
   },
   {
     tag: 'Command Center',
@@ -161,8 +161,8 @@ export const HOME_FAQS = [
     a: 'It is one connected AI operating system by Mango Tree Technology LLP combining Voice AI (AiTelemate), WhatsApp AI (AiWhatsappAgent), AI Lead Management, Daily Task AI-Tracker, and Human + AI CRM — built with zero coding required.',
   },
   {
-    q: 'How do I book the 1:1 Business Kundali (₹999)?',
-    a: 'Click any “Book ₹999 Session” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, Script Kit, plus FREE lifetime access to AiWhatsappMate.',
+    q: 'How do I book the Ready To Scale?',
+    a: 'Click any “Ready To Scale” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, Script Kit, plus FREE lifetime access to AiWhatsappMate.',
   },
   {
     q: 'Which businesses benefit most from 10xbyai?',
@@ -176,7 +176,7 @@ export const HOME_FAQS = [
 
 export const FUNNEL_TIERS = [
   { level: 'Level 1 • Live Webinar', name: 'B2B AI Autopilot Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
-  { level: 'Level 2 • Most Popular', name: '1:1 Business Kundali', price: '₹999', note: 'one-time', desc: '45-min founder audit, Qualification Blueprint, 5-Dept Roadmap, ROI Audit + FREE lifetime AiWhatsappMate.', cta: 'Book Your Slot →', href: '/business-kundali', featured: true },
+  { level: 'Level 2 • Most Popular', name: '1:1 Business Kundali', price: '₹999', note: 'one-time', desc: '45-min founder audit, Qualification Blueprint, 5-Dept Roadmap, ROI Audit + FREE lifetime AiWhatsappMate.', cta: 'Book Your Slot →', href: '/apply', featured: true },
   { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AiTelemate, AiWhatsappAgent, Daily Task AI-Tracker, AI CRM & Lead Management.', cta: 'Explore Suite', href: '/products', featured: false },
   { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
 ];

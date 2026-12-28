@@ -9,7 +9,7 @@ export default function Roadmap5DeptPage() {
           <span className="eyebrow eyebrow-light">Operating Rhythm</span>
           <h1>The 5-Department AI Framework</h1>
           <p>AI handles repetition; your people handle exceptions, judgment, and relationships.</p>
-          <Link href="/business-kundali" className="btn-white">Get Your Custom Roadmap — ₹999</Link>
+          <Link href="/apply" className="btn-white">Ready To Scale</Link>
         </div>
       </section>
 

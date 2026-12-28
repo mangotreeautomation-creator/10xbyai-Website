@@ -71,7 +71,7 @@ export default function MediaPage() {
               ))}
             </div>
             <div style={{ textAlign: 'center', marginTop: 40 }}>
-              <Link href="/business-kundali" className="btn-forest">Book 1:1 Session — ₹999</Link>
+              <Link href="/apply" className="btn-forest">Ready To Scale</Link>
             </div>
           </div>
         </section>

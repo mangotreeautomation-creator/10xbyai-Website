@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { BRAND, FOOTER_COLS } from '@/data/site';
+import BrandLogo from '@/components/BrandLogo';
 
 export default function Footer() {
   return (
@@ -7,12 +8,8 @@ export default function Footer() {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <Link href="/" style={{ display: 'inline-block', marginBottom: 16 }}>
-              <img
-                src={BRAND.logoLight}
-                alt="10xbyai"
-                style={{ height: 52, width: 'auto', objectFit: 'contain' }}
-              />
+            <Link href="/" style={{ display: 'inline-block', marginBottom: 18 }}>
+              <BrandLogo size="lg" />
             </Link>
             <p className="footer-tagline">
               Practical AI automation and growth systems engineered by{' '}
@@ -22,8 +19,8 @@ export default function Footer() {
               <a href={`mailto:${BRAND.email}`} className="footer-email-pill">
                 {BRAND.email} →
               </a>
-              <Link href="/business-kundali" className="btn-white" style={{ padding: '10px 22px', fontSize: 13 }}>
-                Book 1:1 Session — ₹999
+              <Link href="/workshop-4b#sc-bk" className="btn-white" style={{ padding: '10px 22px', fontSize: 13 }}>
+                Ready To Scale →
               </Link>
             </div>
           </div>

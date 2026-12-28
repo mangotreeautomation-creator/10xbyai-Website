@@ -1,7 +1,31 @@
 import Link from 'next/link';
 import VidalyticsPlayer from '@/components/VidalyticsPlayer';
+import ScalingScheduler from '@/components/ScalingScheduler';
 import FaqAccordion from '@/components/FaqAccordion';
 import { HOME_FAQS } from '@/data/site';
+
+const INDUSTRIES = [
+  'Home services and trades',
+  'Construction and home building',
+  'Real estate and housing',
+  'Industrial, manufacturing, and equipment',
+  'Logistics and distribution',
+  'Healthcare and medical',
+  'Health, wellness, and fitness',
+  'Legal',
+  'Financial services and accounting',
+  'Technology and software',
+  'Marketing and media',
+  'Education',
+  'Coaching and consulting',
+  'Engineering and professional services',
+  'Automotive',
+  'Hospitality and consumer',
+  'Nonprofit',
+  'Business-to-government',
+  'B2B services',
+  'And many more',
+];
 
 const SYMPTOMS = [
   'You take time off and come back to a list of decisions nobody would make without you.',
@@ -62,26 +86,25 @@ const TESTIMONIAL_IDS = [
 export default function Workshop4bPage() {
   return (
     <>
-      {/* 1. Dark Forest Hero with Real Centered Hero Video (exact Screenshot 1 layout) */}
-      <section className="page-hero" style={{ paddingTop: 56, paddingBottom: 68 }}>
-        <div className="container" style={{ maxWidth: 920 }}>
-          <span className="eyebrow eyebrow-light">
-            Two-Day Live Scaling Workshop • Capped at 80 Founders
-          </span>
-          <h1 style={{ fontSize: 'clamp(34px, 5vw, 58px)', marginBottom: 12 }}>
-            Build a business that runs without you.
+      {/* 1. Dark Forest Hero — Exact crisp 2-line headline + Real Hero Video */}
+      <section className="page-hero" style={{ paddingTop: 52, paddingBottom: 64 }}>
+        <div className="container" style={{ maxWidth: 1080 }}>
+          <h1 style={{ fontSize: 'clamp(34px, 5vw, 60px)', lineHeight: 1.08, marginBottom: 32, maxWidth: 'none' }}>
+            <span style={{ display: 'block', color: '#d8e2dc', fontWeight: 700, marginBottom: 6 }}>
+              $1M+ Business Owners:
+            </span>
+            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(28px, 3.6vw, 44px)', fontWeight: 700 }}>
+              Build a business that runs without you.
+            </span>
           </h1>
-          <p style={{ maxWidth: 680, marginBottom: 32 }}>
-            You&apos;ve built something real. Millions in revenue, a team, customers who come back. The problem is that all of it still runs through you.
-          </p>
 
-          <div style={{ maxWidth: 760, margin: '0 auto 30px' }}>
+          <div style={{ maxWidth: 820, margin: '0 auto 30px' }}>
             <VidalyticsPlayer id="dIKsAOKOfqVMrD08" aspect="16 / 9" />
           </div>
 
-          <Link href="/business-kundali" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
+          <a href="#sc-bk" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
             Apply for a seat →
-          </Link>
+          </a>
 
           <div style={{ marginTop: 18, fontSize: 13.5, color: '#d8e2dc' }}>
             ★★★★★ <strong style={{ color: '#fff' }}>4.9 rating</strong> • 5,000+ founders attended • 80 seats per workshop
@@ -208,7 +231,7 @@ export default function Workshop4bPage() {
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 24 }}>
                 Busy season. A bid pending. Nobody who can cover the phone. It&apos;s a real problem, and it&apos;s the same problem the two days are built to fix. A business that can&apos;t run without you for two days won&apos;t run without you for two weeks either.
               </p>
-              <Link href="/business-kundali" className="btn-forest">Apply for a seat →</Link>
+              <Link href="/apply" className="btn-forest">Apply for a seat →</Link>
             </div>
 
             <img
@@ -216,6 +239,47 @@ export default function Workshop4bPage() {
               alt="Founders talking at workshop"
               style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }}
             />
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Exact #sc-bk Booking Split Section (Wide executive layout — clean ~2in side margin only) */}
+      <section id="sc-bk" className="section section-cream" style={{ scrollMarginTop: 100 }}>
+        <div className="container">
+          <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '0.95fr 1.05fr', gap: 44, alignItems: 'start' }}>
+            <div>
+              <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
+                Owners at your level, in industries like yours
+              </h2>
+              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 14 }}>
+                This is for owners doing over $1M a year. If you&apos;re still hunting for product-market fit, this isn&apos;t your room yet.
+              </p>
+              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 28 }}>
+                The mechanics are the same whether you&apos;re in the trades, services, or B2B. We group the room by revenue, so the owner beside you is solving problems your size.
+              </p>
+              <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
+                {INDUSTRIES.map((ind) => (
+                  <div
+                    key={ind}
+                    style={{
+                      background: '#ffffff',
+                      border: '1px solid #e2decf',
+                      borderRadius: 12,
+                      padding: '16px 14px',
+                      textAlign: 'center',
+                      fontSize: 13.5,
+                      fontWeight: 600,
+                      color: '#152720',
+                      lineHeight: 1.35,
+                    }}
+                  >
+                    {ind}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <ScalingScheduler />
           </div>
         </div>
       </section>

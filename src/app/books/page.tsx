@@ -1,25 +1,25 @@
 import Link from 'next/link';
-import mirrored from '@/data/mirroredPages.json';
+import exactPages from '@/data/exactPages.json';
 
-type PageData = {
+type ExactPage = {
   route: string; title: string; h1: string;
-  headings: string[]; paragraphs: string[];
+  sections: { tag: string; text: string }[];
   images: { src: string; alt: string }[];
-  videoIds: string[];
 };
-const DATA = mirrored as Record<string, PageData>;
+const PAGE = (exactPages as Record<string, ExactPage>)['/books'];
 
 export default function BooksPage() {
-  const page = DATA['/books'];
-  const imgs = (page?.images || []).slice(0, 8);
+  const headings = PAGE?.sections.filter((s) => s.tag === 'h2' || s.tag === 'h3') || [];
+  const paras = PAGE?.sections.filter((s) => s.tag === 'p') || [];
+  const imgs = PAGE?.images || [];
 
   return (
     <>
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow eyebrow-light">Books &amp; Courses</span>
-          <h1>{page?.h1 || 'The Playbook Series'}</h1>
-          <p>{page?.paragraphs?.[0] || 'Frameworks, playbooks, and free companion courses to help you scale.'}</p>
+          <span className="eyebrow eyebrow-light">Books &amp; Playbooks</span>
+          <h1>{PAGE?.h1 || 'The $100M Book Series'}</h1>
+          {paras[0] && <p>{paras[0].text}</p>}
         </div>
       </section>
 
@@ -29,14 +29,13 @@ export default function BooksPage() {
             {imgs.map((im, i) => (
               <div key={im.src} className="card">
                 <span className="card-tag">Book 0{i + 1}</span>
-                <div className="card-img-wrap" style={{ background: '#f7f5ef' }}>
-                  <img src={im.src} alt={im.alt || `Book ${i + 1}`} style={{ objectFit: 'contain', padding: 12 }} />
+                <div className="card-img-wrap" style={{ background: '#f7f5ef', aspectRatio: '4 / 3' }}>
+                  <img src={im.src} alt={im.alt || `Book ${i + 1}`} style={{ objectFit: 'contain', padding: 14 }} />
                 </div>
-                <h3>{page?.headings?.[i] || im.alt || `Playbook ${i + 1}`}</h3>
-                {page?.paragraphs?.[i + 1] && <p>{page.paragraphs[i + 1]}</p>}
+                <h3>{headings[i]?.text || im.alt || `Book ${i + 1}`}</h3>
+                {paras[i + 1] && <p>{paras[i + 1].text}</p>}
                 <div className="card-actions">
-                  <Link href="/business-kundali" className="btn-forest">Get Access</Link>
-                  <Link href="/products" className="btn-outline">View Suite</Link>
+                  <Link href="/workshop-4b#sc-bk" className="btn-forest">Ready To Scale</Link>
                 </div>
               </div>
             ))}

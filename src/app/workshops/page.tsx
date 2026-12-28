@@ -15,7 +15,7 @@ export default function WorkshopsPage() {
           <span className="eyebrow eyebrow-light">Two-Day Live Workshops</span>
           <h1>Pick The Room That Fixes Your Constraint.</h1>
           <p>Real workshops, real photos, and real founder walkthroughs — cleanly styled in the 10xbyai Forest Green + Cream + White theme.</p>
-          <Link href="/business-kundali" className="btn-white">Book 1:1 Session — ₹999</Link>
+          <Link href="/apply" className="btn-white">Ready To Scale</Link>
         </div>
       </section>
 
@@ -32,7 +32,7 @@ export default function WorkshopsPage() {
                 <p>{w.desc}</p>
                 <div className="card-actions">
                   <Link href={w.href} className="btn-forest">Explore Workshop →</Link>
-                  <Link href="/business-kundali" className="btn-outline">Apply for a Seat</Link>
+                  <Link href="/apply" className="btn-outline">Apply for a Seat</Link>
                 </div>
               </div>
             ))}

@@ -9,7 +9,7 @@ export default function CoursePage() {
           <span className="eyebrow eyebrow-light">10xbyai Education</span>
           <h1>AI Courses &amp; Implementation Playbooks</h1>
           <p>Zero-code courses built for MSME &amp; mid-size founders so your whole team adopts AI — not just the founder.</p>
-          <Link href="/business-kundali" className="btn-white">Book 1:1 Business Kundali — ₹999</Link>
+          <Link href="/apply" className="btn-white">Ready To Scale</Link>
         </div>
       </section>
 

@@ -36,7 +36,7 @@ export default function FirmPage() {
             ))}
           </div>
           <div style={{ textAlign: 'center', marginTop: 44 }}>
-            <Link href="/business-kundali" className="btn-forest">Book 1:1 Session — ₹999</Link>
+            <Link href="/apply" className="btn-forest">Ready To Scale</Link>
           </div>
         </div>
       </section>

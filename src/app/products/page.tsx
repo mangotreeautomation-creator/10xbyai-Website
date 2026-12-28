@@ -12,7 +12,7 @@ export default function ProductsPage() {
             Engineered by Mango Tree Technology LLP to stop 25–35% monthly revenue leakage and align your entire team — zero coding required.
           </p>
           <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/business-kundali" className="btn-white">Book 1:1 Business Kundali — ₹999</Link>
+            <Link href="/apply" className="btn-white">Ready To Scale</Link>
             <Link href="/roadmap-5dept" className="btn-outline-light">Explore 5-Dept Framework</Link>
           </div>
         </div>
@@ -48,7 +48,7 @@ export default function ProductsPage() {
                     <li key={pt}>✓ {pt}</li>
                   ))}
                 </ul>
-                <Link href="/business-kundali" className="btn-forest" style={{ padding: '10px 20px', fontSize: 13 }}>
+                <Link href="/apply" className="btn-forest" style={{ padding: '10px 20px', fontSize: 13 }}>
                   Book Live Demo →
                 </Link>
               </div>

@@ -8,19 +8,19 @@ export default function HomePage() {
       {/* Hero — Airy, Balanced, Founder (Left) + AI Robot (Right) */}
       <section className="hero">
         <div className="hero-grid">
-          <img src={BRAND.founderHero} alt="10xbyai Founder" className="hero-side-img" />
+          <img src={BRAND.founderHero} alt="10xbyai Founder" className="hero-side-img hero-img-founder" />
 
           <div className="hero-center">
             <h1 className="hero-title">Put Your Business On AI Autopilot?</h1>
             <p className="hero-sub">
               End daily firefighting, align staff execution, and protect net profit — zero coding required.
             </p>
-            <Link href="/business-kundali" className="btn-forest" style={{ padding: '16px 36px', fontSize: 15 }}>
-              BOOK 1:1 SESSION — ₹999
+            <Link href="/workshop-4b#sc-bk" className="btn-forest" style={{ padding: '16px 36px', fontSize: 15 }}>
+              I&apos;M READY TO SCALE
             </Link>
           </div>
 
-          <img src={BRAND.robotHero} alt="10xbyai AI Assistant" className="hero-side-img" />
+          <img src={BRAND.robotHero} alt="10xbyai AI Assistant" className="hero-side-img hero-img-robot" />
         </div>
       </section>
 
