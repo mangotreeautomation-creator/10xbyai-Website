@@ -1,0 +1,115 @@
+{
+  "/workshop-4b": {
+    "totalImgs": 12,
+    "images": [
+      "/images/wf/workshop_4b_0.webp",
+      "/images/wf/workshop_4b_1.webp",
+      "/images/wf/workshop_4b_2.webp",
+      "/images/wf/workshop_4b_3.webp",
+      "/images/wf/workshop_4b_4.webp",
+      "/images/wf/workshop_4b_5.png",
+      "/images/wf/workshop_4b_6.webp",
+      "/images/wf/workshop_4b_7.webp",
+      "/images/wf/workshop_4b_8.webp",
+      "/images/wf/workshop_4b_9.webp",
+      "/images/wf/workshop_4b_10.webp",
+      "/images/wf/workshop_4b_11.webp"
+    ],
+    "videos": []
+  },
+  "/workshop-marketing": {
+    "totalImgs": 6,
+    "images": [
+      "/images/wf/workshop_marketing_0.webp",
+      "/images/wf/workshop_marketing_1.webp",
+      "/images/wf/workshop_marketing_2.webp",
+      "/images/wf/workshop_marketing_3.webp",
+      "/images/wf/workshop_marketing_4.webp",
+      "/images/wf/workshop_marketing_5.png"
+    ],
+    "videos": [
+      "vidalytics:fJ7wBRNTmIufpm1N"
+    ]
+  },
+  "/workshop-sales": {
+    "totalImgs": 16,
+    "images": [
+      "/images/wf/workshop_sales_0.webp",
+      "/images/wf/workshop_sales_1.webp",
+      "/images/wf/workshop_sales_2.webp",
+      "/images/wf/workshop_sales_3.webp",
+      "/images/wf/workshop_sales_4.webp",
+      "/images/wf/workshop_sales_5.png",
+      "/images/wf/workshop_sales_6.webp",
+      "/images/wf/workshop_sales_7.webp",
+      "/images/wf/workshop_sales_8.webp",
+      "/images/wf/workshop_sales_9.webp",
+      "/images/wf/workshop_sales_10.webp",
+      "/images/wf/workshop_sales_11.webp",
+      "/images/wf/workshop_sales_12.webp",
+      "/images/wf/workshop_sales_13.webp",
+      "/images/wf/workshop_sales_14.webp",
+      "/images/wf/workshop_sales_15.webp"
+    ],
+    "videos": []
+  },
+  "/workshop-offers": {
+    "totalImgs": 13,
+    "images": [
+      "/images/wf/workshop_offers_0.webp",
+      "/images/wf/workshop_offers_1.webp",
+      "/images/wf/workshop_offers_2.webp",
+      "/images/wf/workshop_offers_3.webp",
+      "/images/wf/workshop_offers_4.webp",
+      "/images/wf/workshop_offers_5.webp",
+      "/images/wf/workshop_offers_6.webp",
+      "/images/wf/workshop_offers_7.webp",
+      "/images/wf/workshop_offers_8.png",
+      "/images/wf/workshop_offers_9.png",
+      "/images/wf/workshop_offers_10.png",
+      "/images/wf/workshop_offers_11.webp",
+      "/images/wf/workshop_offers_12.png"
+    ],
+    "videos": []
+  },
+  "/workshop-wealth": {
+    "totalImgs": 16,
+    "images": [
+      "/images/wf/workshop_wealth_0.webp",
+      "/images/wf/workshop_wealth_1.webp",
+      "/images/wf/workshop_wealth_2.webp",
+      "/images/wf/workshop_wealth_3.webp",
+      "/images/wf/workshop_wealth_4.webp",
+      "/images/wf/workshop_wealth_5.webp",
+      "/images/wf/workshop_wealth_6.png",
+      "/images/wf/workshop_wealth_7.webp",
+      "/images/wf/workshop_wealth_8.webp",
+      "/images/wf/workshop_wealth_9.webp",
+      "/images/wf/workshop_wealth_10.webp",
+      "/images/wf/workshop_wealth_11.webp",
+      "/images/wf/workshop_wealth_12.webp",
+      "/images/wf/workshop_wealth_13.webp",
+      "/images/wf/workshop_wealth_14.webp",
+      "/images/wf/workshop_wealth_15.png"
+    ],
+    "videos": [
+      "vidalytics:43EbSD59neBcfinQ"
+    ]
+  },
+  "/workshops": {
+    "totalImgs": 10,
+    "images": [
+      "/images/wf/workshops_0.webp",
+      "/images/wf/workshops_1.webp",
+      "/images/wf/workshops_2.webp",
+      "/images/wf/workshops_3.webp",
+      "/images/wf/workshops_4.webp",
+      "/images/wf/workshops_5.png",
+      "/images/wf/workshops_6.webp",
+      "/images/wf/workshops_7.webp",
+      "/images/wf/workshops_8.webp",
+      "/images/wf/workshops_9.webp"
+    ],
+    "videos": []
+  }
+}

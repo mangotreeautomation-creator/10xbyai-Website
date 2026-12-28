@@ -1,0 +1,4516 @@
+# Acquisition.com — Complete Website Media & Section Inventory
+
+> Complete page-by-page breakdown of every mirrored page from `https://www.acquisition.com/` — exact URLs, sections, required images/photos, and videos/embeds. Use this checklist to prepare your own photos & videos for each slot.
+
+## Summary Totals
+
+| Metric | Count |
+|---|---:|
+| **Total Pages Documented** | **142** |
+| **Total Unique Images / Photos Across Site** | **325** |
+| **Total Image Placements (Sum Across All Pages)** | **899** |
+| **Total Unique Videos / Embeds Across Site** | **78** |
+| **Total Video Placements (Sum Across All Pages)** | **86** |
+
+### Quick Category Overview
+
+| Category | Pages | Images (Total Slots) | Videos (Total Slots) |
+|---|---:|---:|---:|
+| 1. Home Page | 1 | 11 | 0 |
+| 2. Company, Founders & Team Pages | 8 | 113 | 23 |
+| 3. Workshops & Live Event Pages | 10 | 72 | 0 |
+| 4. Courses & Free Training Pages | 86 | 389 | 0 |
+| 5. Books & Audiobooks Pages | 4 | 11 | 0 |
+| 6. Guides & Articles Pages | 22 | 239 | 57 |
+| 7. Media, Podcast & Speaking Pages | 4 | 47 | 6 |
+| 8. Lead Generation, Apply & Roadmap Pages | 2 | 7 | 0 |
+| 9. Legal & Policy Pages | 5 | 10 | 0 |
+
+---
+
+## Page-by-Page Detailed Checklist
+
+## 1. Home Page
+
+### `/` — Acquisition.com Home
+- **URL:** https://www.acquisition.com/
+- **Media Count:** **11 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` Do You Want to Scale Your Business?
+  - `H2` Learn from the team that has scaled a portfolio to over $250m+ in annual revenue.
+  - `H1` FREE ADVANCED TRAINING
+  - `H2` $100M MONEY MODELS
+  - `H2` OFFER CREATION COURSE
+  - `H2` LEAD GENERATION COURSE
+  - `H2` SCALING WORKSHOP
+  - `H2` FAQs
+  - `H2` ABOUT OUR FOUNDERS
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/home/hero-right.webp` — Alt: "Alex"
+  - `/images/pages/home/leila-1.webp` — Alt: "Leila"
+  - `/images/pages/home/banner-img.png` — Alt: "Alex & Leila"
+  - `/images/pages/home/roadmap-stage.webp` — Alt: "$100m Scaling Roadmap"
+  - `/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp` — Alt: "$100M Money Models book cover by Alex Hormozi"
+  - `/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp` — Alt: "$100M Offers book by Alex Hormozi, free Offer Creation Course"
+  - `/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp` — Alt: "$100M Leads book by Alex Hormozi, free Lead Generation Course"
+  - `/images/pages/home/scaling-workshop.webp` — Alt: "SCALING WORKSHOP"
+  - `/images/pages/home/founders.webp` — Alt: "Founders" • Size: 452×452
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+## 2. Company, Founders & Team Pages
+
+### `/about-alex-hormozi-acquisition` — Alex Hormozi — Acquisition.com
+- **URL:** https://www.acquisition.com/about-alex-hormozi-acquisition
+- **Media Count:** **20 images** | **7 videos/embeds**
+- **Sections on Page:**
+  - `H1` Alex Hormozi. Entrepreneur. Investor. Author. Co-Founder of Acquisition.com
+  - `H2` From sleeping on a gym floor to a 9-figure portfolio.
+  - `H2` Beyond his own words.
+  - `H2` Spent a decade figuring out what works, then gave it all away. Here&#8217;s the story:
+  - `H3` A different path.
+  - `H3` From running a business to building a repeatable process.
+  - `H3` A new chapter with Leila.
+  - `H3` Making the lessons easier to share.
+  - `H3` More than a business conversation.
+  - `H2` The $100M series.
+  - `H3` $100M Offers
+  - `H3` $100M Leads
+  - `H3` $100M Money Models
+  - `H2` $100M Money Models set a Guinness World Record in August 2025.
+  - `H2` A few things Alex has shared along the way
+  - `H2` Where should you start?
+  - `H3` I&#8217;m under ~$1M or still finding my stage.
+  - `H3` I&#8217;m at $1M&#8211;$100M and stuck on one bottleneck.
+  - `H3` Let&#8217;s build something great together.
+  - `H3` I want to improve my offers, leads, or money model.
+  - `H2` Come work on your business with our team
+  - `H2` Keep building.
+  - `H3` The Game.
+  - `H3` New Show: Scale Or Fail
+  - `H2` Conversations with Alex
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/about-alex-hormozi/alex-hormozi-portrait.webp` — Alt: "Alex Hormozi, co-founder of Acquisition.com, in an Acquisition.com cap and black plaid shirt, smiling with his arms folded" • Size: 880×1021
+  - `/images/pages/about-alex-hormozi/guinness-world-records-logo.webp` — Alt: "Guinness World Records" • Size: 170×170
+  - `/images/pages/about-alex-hormozi/forbes-logo.svg` — Alt: "Forbes"
+  - `/images/pages/about-alex-hormozi/entrepreneur-logo.webp` — Alt: "Entrepreneur" • Size: 300×71
+  - `/images/pages/about-alex-hormozi/tbpn-logo.svg` — Alt: "TBPN"
+  - `/images/pages/about-alex-hormozi/aubrey-marcus-podcast-logo.webp` — Alt: "Aubrey Marcus" • Size: 280×35
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-offers-book.webp` — Alt: "$100M Offers by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-leads-book.webp` — Alt: "$100M Leads by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-money-models-book.webp` — Alt: "$100M Money Models by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-and-leila-hormozi-guinness-world-record.webp` — Alt: "Alex and Leila Hormozi holding the Guinness World Records certificate" • Size: 447×447
+  - `/images/pages/about-alex-hormozi/guinness-world-record-certificate-100m-money-models.webp` — Alt: "The Guinness World Records certificate beside green copies of $100M Money Models" • Size: 447×447
+  - `/images/pages/about-alex-hormozi/alex-hormozi-avatar.webp` — Size: 80×80
+  - `/images/pages/about-alex-hormozi/acquisition-com-workshop-las-vegas-alex-hormozi.webp` — Alt: "Alex Hormozi on stage taking questions from business owners at Acquisition.com" • Size: 1178×659
+  - `/images/pages/about-alex-hormozi/the-game-with-alex-hormozi-podcast.webp` — Alt: "The Game with Alex Hormozi official podcast artwork" • Size: 600×600
+  - `/images/pages/about-alex-hormozi/scale-or-fail-with-alex-hormozi.webp` — Alt: "Official Scale or Fail episode artwork: If You Hate Selling, Watch This" • Size: 1060×596
+  - `/images/pages/about-alex-hormozi/alex-hormozi-diary-of-a-ceo-steven-bartlett.webp` — Alt: "Official episode thumbnail featuring Alex Hormozi and Steven Bartlett" • Size: 700×394
+  - `/images/pages/about-alex-hormozi/alex-hormozi-modern-wisdom-chris-williamson.webp` — Alt: "Official Modern Wisdom episode thumbnail featuring Alex Hormozi" • Size: 700×394
+  - `/images/pages/about-alex-hormozi/alex-hormozi-school-of-greatness-lewis-howes.webp` — Alt: "Alex Hormozi and Lewis Howes seated together in The School of Greatness studio" • Size: 700×467
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/watch?v=x3e73Qn6NOo
+  - Video Link/Embed: https://www.youtube.com/watch?v=erZEpQ9K7hU
+  - Video Link/Embed: https://www.youtube.com/watch?v=F1usNw09k5o
+  - Video Link/Embed: https://www.youtube.com/watch?v=wKQiy_cA6OA
+  - Video Link/Embed: https://www.youtube.com/watch?v=21flGkcZO3A
+  - Video Link/Embed: https://www.youtube.com/watch?v=8VqSFBMMS4M
+  - Video Link/Embed: https://www.youtube.com/watch?v=ky1oHHJ5Ne8
+
+### `/about-leila-hormozi-acquisition` — Leila Hormozi — Acquisition.com
+- **URL:** https://www.acquisition.com/about-leila-hormozi-acquisition
+- **Media Count:** **11 images** | **5 videos/embeds**
+- **Sections on Page:**
+  - `H1` Leila Hormozi.
+  - `H2` An operator. A leader. Always building.
+  - `H2` Beyond her own words.
+  - `H2` From $1,000 in savings to a $100M net worth by 29. Here’s the story, in her words:
+  - `H3` Nobody’s coming to save you.
+  - `H3` Learning by selling.
+  - `H3` A business nobody planned.
+  - `H3` Three companies, three sales.
+  - `H3` The anti-private-equity firm.
+  - `H3` More than a business conversation.
+  - `H2` People. Standards. Systems.
+  - `H3` Put people in a position to win.
+  - `H3` Make the standard clear.
+  - `H3` Give ownership room to grow.
+  - `H2` A few ideas that stay with you.
+  - `H2` Where should I start?
+  - `H3` I want the systems Leila uses to scale her teams.
+  - `H3` I’m at $1M–$100M and stuck on one bottleneck.
+  - `H3` I want capital and an operating partner.
+  - `H3` I want to improve my offers, leads, or money model.
+  - `H2` Work on what’s holding you back.
+  - `H2` Keep building.
+  - `H3` BUILD.
+  - `H3` Dear Leila, and more.
+  - `H2` Conversations with Leila
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/about-leila-hormozi/leila-hormozi-portrait.webp` — Alt: "Leila Hormozi, Managing Partner and Chairwoman of Acquisition.com, in a white waistcoat, in full color" • Size: 920×1029
+  - `/images/pages/about-leila-hormozi/forbes-logo.svg` — Alt: "Forbes"
+  - `/images/pages/about-leila-hormozi/leila-hormozi-avatar.webp` — Size: 160×160
+  - `/images/pages/about-leila-hormozi/acquisition-com-workshop-las-vegas-leila-hormozi.webp` — Alt: "Leila Hormozi speaking with a microphone beside a flip chart at an Acquisition.com workshop" • Size: 1400×876
+  - `/images/pages/about-leila-hormozi/build-with-leila-hormozi-podcast.webp` — Alt: "BUILD with Leila Hormozi official podcast artwork" • Size: 600×600
+  - `/images/pages/about-leila-hormozi/leila-hormozi-youtube-episode-artwork.webp` — Alt: "Official Leila Hormozi episode artwork about leadership and decision-making" • Size: 1400×788
+  - `/images/pages/about-leila-hormozi/leila-hormozi-the-ed-mylett-show.webp` — Alt: "Official episode thumbnail: Leila Hormozi on The Ed Mylett Show" • Size: 1280×720
+  - `/images/pages/about-leila-hormozi/leila-hormozi-the-jasmine-star-show.webp` — Alt: "Official episode thumbnail: Leila Hormozi on The Jasmine Star Show" • Size: 1280×720
+  - `/images/pages/about-leila-hormozi/leila-hormozi-the-blueprint.webp` — Alt: "Official episode thumbnail: Leila Hormozi on The Blueprint" • Size: 1280×720
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/watch?v=fABX411MixY
+  - Video Link/Embed: https://www.youtube.com/watch?v=D5c2p-V3s2k
+  - Video Link/Embed: https://www.youtube.com/watch?v=EmaL_7j0uWk
+  - Video Link/Embed: https://www.youtube.com/watch?v=eIPf1s2l-TM
+  - Video Link/Embed: https://www.youtube.com/watch?v=zEQwYHmcZb4
+
+### `/about-sharran-srivatsaa-acquisition` — Sharran Srivatsaa — Acquisition.com
+- **URL:** https://www.acquisition.com/about-sharran-srivatsaa-acquisition
+- **Media Count:** **17 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Sharran Srivatsaa.
+  - `H2` An operator. An investor. A teacher at heart.
+  - `H2` Beyond his own words.
+  - `H2` Arrived at 17 with one bet from his parents. Three billion-dollar businesses later, here’s the story:
+  - `H3` One bet.
+  - `H3` From the court to Wall Street.
+  - `H3` The first billion-dollar business.
+  - `H3` Real.
+  - `H3` Third time, with his best friends.
+  - `H3` More than a business conversation.
+  - `H2` I’ve been through all 5 Money Milestones.
+  - `H2` A few ideas that stay with you.
+  - `H2` Where should I start?
+  - `H3` I want to know when I can be financially free.
+  - `H3` My business makes money. Now I need a plan for it.
+  - `H3` I want capital and an operating partner.
+  - `H3` I want to keep, grow and protect what I make.
+  - `H2` Your business makes money. Build the plan for where it goes.
+  - `H2` Keep building.
+  - `H3` Business School.
+  - `H3` Business School, on video.
+  - `H2` Conversations with Sharran
+  - `H3` From Broke to $3.4 Billion.
+  - `H3` An Inside Look.
+  - `H3` The Most Honest Video You Will Watch About Business.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-portrait.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner of Acquisition.com, seated in an orange chair, in full color" • Size: 1100×1047
+  - `/images/pages/about-sharran-srivatsaa/forbes-logo.svg` — Alt: "Forbes"
+  - `/images/pages/about-sharran-srivatsaa/entrepreneur-logo.webp` — Alt: "Entrepreneur" • Size: 1080×254
+  - `/images/pages/about-sharran-srivatsaa/acquisition-com-logo.webp` — Alt: "Acquisition.com" • Size: 439×41
+  - `/images/pages/about-sharran-srivatsaa/money-milestone-1-margin.webp` — Alt: "Young Sharran playing guitar on a balcony at night" • Size: 600×750
+  - `/images/pages/about-sharran-srivatsaa/money-milestone-2-optionality.webp` — Alt: "Sharran stringing a tennis racquet in a tennis pro shop" • Size: 600×750
+  - `/images/pages/about-sharran-srivatsaa/money-milestone-3-net-100k.webp` — Alt: "Sharran in a suit and gold tie, early in his career" • Size: 600×750
+  - `/images/pages/about-sharran-srivatsaa/money-milestone-4-equity-rich.webp` — Alt: "Sharran in front of the Teles Properties sign" • Size: 600×750
+  - `/images/pages/about-sharran-srivatsaa/money-milestone-5-your-terms.webp` — Alt: "Sharran at the Nasdaq podium for Real Brokerage" • Size: 600×750
+  - `/images/pages/about-sharran-srivatsaa/acquisition-com-workshop-las-vegas.webp` — Alt: "Business owners working together at an Acquisition.com workshop in Las Vegas" • Size: 1098×732
+  - `/images/pages/about-sharran-srivatsaa/business-school-podcast-sharran-srivatsaa.webp` — Alt: "Business School with Sharran Srivatsaa official podcast artwork" • Size: 1200×1200
+  - `/images/pages/about-sharran-srivatsaa/business-school-episode-lessons-behind-the-resume.webp` — Alt: "Official Business School episode artwork: the lessons behind the résumé" • Size: 1400×788
+  - `/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-the-passionate-few.webp` — Alt: "Official episode thumbnail featuring Sharran Srivatsaa and Omar Elattar" • Size: 480×360
+  - `/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-the-empire-show.webp` — Alt: "Official Empire Podcast Show episode thumbnail featuring Sharran Srivatsaa" • Size: 480×360
+  - `/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-working-lunch-leila-hormozi.webp` — Alt: "Official Working Lunch episode thumbnail featuring Sharran Srivatsaa and Leila Hormozi" • Size: 960×540
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/watch?v=ohZ8pRxAXZ8
+  - Video Link/Embed: https://www.youtube.com/watch?v=o367cYNUrfg
+  - Video Link/Embed: https://www.youtube.com/watch?v=XzgnD71hYrg
+
+### `/careers` — Acquisition.com Careers
+- **URL:** https://www.acquisition.com/careers
+- **Media Count:** **25 images** | **1 videos/embeds**
+- **Sections on Page:**
+  - `H2` Join a world-record breaking team
+  - `H2` We want disciplined team players who trust and win together.
+  - `H2` You build with the long game in mind.
+  - `H2` You hold a high standard.
+  - `H2` You value people over hype.
+  - `H2` You thrive in disciplined execution
+  - `H2` You grow through feedback and challenge
+  - `H2` You win together
+  - `H1` How we work together.
+  - `H2` Hybrid Work
+  - `H2` Solving for Scale
+  - `H2` Culture of growth
+  - `H2` What are our values?
+  - `H2` How we hire?
+  - `H1` Investing in High Performers
+  - `H1` Why I Love Working at ACQ:
+  - `H2` Apply for Future Roles
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/careers/hero-image.webp` — Alt: "Hero Video" • Size: 525×442
+  - `/images/pages/careers/careers-1.webp` — Alt: "careers-1" • Size: 1029×678
+  - `/images/pages/careers/careers-2.webp` — Alt: "careers-2" • Size: 1029×678
+  - `/images/pages/careers/careers-3.webp` — Alt: "careers-3" • Size: 1025×675
+  - `/images/pages/careers/careers-4.webp` — Alt: "careers-4" • Size: 1029×677
+  - `/images/pages/careers/careers-5.webp` — Alt: "careers-5" • Size: 1026×678
+  - `/images/pages/careers/careers-6.webp` — Alt: "careers-6" • Size: 1026×674
+  - `/images/pages/careers/work-together.webp` — Alt: "Working together" • Size: 1569×606
+  - `/images/pages/careers/hybrid-work.webp` — Alt: "hybrid-work" • Size: 641×456
+  - `/images/pages/careers/solving-for-scale.webp` — Alt: "solving-for-scale" • Size: 641×456
+  - `/images/pages/careers/culture-of-growth.webp` — Alt: "culture-of-growth" • Size: 641×456
+  - `/images/pages/careers/value-1.webp` — Alt: "value-1" • Size: 652×793
+  - `/images/pages/careers/sincere-candor.webp` — Alt: "sincere-candor" • Size: 652×792
+  - `/images/pages/careers/unimpeachable-character.webp` — Alt: "unimpeachable-character" • Size: 652×793
+  - `/images/pages/careers/col-1.webp` — Alt: "col-1" • Size: 652×440
+  - `/images/pages/careers/col-2.webp` — Alt: "col-2" • Size: 652×444
+  - `/images/pages/careers/col-3.webp` — Alt: "col-3" • Size: 652×440
+  - `/images/pages/careers/performers-1.webp` — Alt: "performers-1" • Size: 1008×1007
+  - `/images/pages/careers/performers-2.webp` — Alt: "performers-2" • Size: 1008×1007
+  - `/images/pages/careers/performers-3.webp` — Alt: "performers-3" • Size: 1008×1007
+  - `/images/pages/careers/performers-4.webp` — Alt: "performers-4" • Size: 1008×1007
+  - `/images/pages/careers/comments.webp` — Alt: "comments" • Size: 1909×1533
+  - `/images/pages/careers/comments-mobile.webp` — Alt: "comments-mobile" • Size: 1146×1635
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/embed/iqAtBbGr3VY
+
+### `/firm` — Meet the team
+- **URL:** https://www.acquisition.com/firm
+- **Media Count:** **13 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` MEET OUR LEADERSHIP TEAM
+  - `H2` Alex Hormozi
+  - `H2` Managing Partner,
+  - `H2` Founder
+  - `H2` Leila Hormozi
+  - `H2` Chairwoman
+  - `H2` Sharran Srivatsaa
+  - `H2` Chief Executive Officer
+  - `H2` Neil Assur
+  - `H2` Chief Operating Officer
+  - `H2` Liz Benegas
+  - `H2` General Counsel
+  - `H2` Caio Beleza
+  - `H2` Vantage President
+  - `H1` OUR EXPERIENCE
+  - `H2` 2016 — PRESENT
+  - `H2` 2018 — PRESENT
+  - `H2` 2019 — PRESENT
+  - `H2` WANT US TO HELP YOU
+  - `H2` EXPLODE PROFIT?
+  - `H2` BECOME A PORTFOLIO COMPANY
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/firm/alexhormozi.png` — Alt: "Alex Hormozi" • Size: 500×500
+  - `/images/pages/firm/leila-hormozi.png` — Alt: "Leila Hormozi" • Size: 500×500
+  - `/images/pages/firm/sharran-srivatsaa.png` — Alt: "Sharran Srivatsaa" • Size: 500×500
+  - `/images/pages/firm/neil-assur.jpg` — Alt: "Neil Assur" • Size: 500×500
+  - `/images/pages/firm/liz-benegas.png` — Alt: "Liz Benegas" • Size: 500×500
+  - `/images/pages/firm/caio-beleza.png` — Alt: "Caio Beleza" • Size: 253×253
+  - `/images/pages/firm/web-firm-gymlaunch.webp` — Alt: "ACQ_Web_Firm-GymLaunch 1" • Size: 500×300
+  - `/images/pages/firm/timeline-breadcrumb.webp` — Alt: "timeline-breadcrumb" • Size: 28×136
+  - `/images/pages/firm/web-firm-prestigelabs.webp` — Alt: "ACQ_Web_Firm-GymLaunch 1" • Size: 500×300
+  - `/images/pages/firm/web-firm-alan.webp` — Alt: "ACQ_Web_Firm-GymLaunch" • Size: 500×300
+  - `/images/pages/firm/alex-leila-hormozi.webp` — Alt: "Alex & Leila Hormozi" • Size: 435×435
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/team/bio-alex` — Alex Hormozi — Acquisition.com
+- **URL:** https://www.acquisition.com/team/bio-alex
+- **Media Count:** **20 images** | **7 videos/embeds**
+- **Sections on Page:**
+  - `H1` Alex Hormozi. Entrepreneur. Investor. Author. Co-Founder of Acquisition.com
+  - `H2` From sleeping on a gym floor to a 9-figure portfolio.
+  - `H2` Beyond his own words.
+  - `H2` Spent a decade figuring out what works, then gave it all away. Here&#8217;s the story:
+  - `H3` A different path.
+  - `H3` From running a business to building a repeatable process.
+  - `H3` A new chapter with Leila.
+  - `H3` Making the lessons easier to share.
+  - `H3` More than a business conversation.
+  - `H2` The $100M series.
+  - `H3` $100M Offers
+  - `H3` $100M Leads
+  - `H3` $100M Money Models
+  - `H2` $100M Money Models set a Guinness World Record in August 2025.
+  - `H2` A few things Alex has shared along the way
+  - `H2` Where should you start?
+  - `H3` I&#8217;m under ~$1M or still finding my stage.
+  - `H3` I&#8217;m at $1M&#8211;$100M and stuck on one bottleneck.
+  - `H3` Let&#8217;s build something great together.
+  - `H3` I want to improve my offers, leads, or money model.
+  - `H2` Come work on your business with our team
+  - `H2` Keep building.
+  - `H3` The Game.
+  - `H3` New Show: Scale Or Fail
+  - `H2` Conversations with Alex
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/about-alex-hormozi/alex-hormozi-portrait.webp` — Alt: "Alex Hormozi, co-founder of Acquisition.com, in an Acquisition.com cap and black plaid shirt, smiling with his arms folded" • Size: 880×1021
+  - `/images/pages/about-alex-hormozi/guinness-world-records-logo.webp` — Alt: "Guinness World Records" • Size: 170×170
+  - `/images/pages/about-alex-hormozi/forbes-logo.svg` — Alt: "Forbes"
+  - `/images/pages/about-alex-hormozi/entrepreneur-logo.webp` — Alt: "Entrepreneur" • Size: 300×71
+  - `/images/pages/about-alex-hormozi/tbpn-logo.svg` — Alt: "TBPN"
+  - `/images/pages/about-alex-hormozi/aubrey-marcus-podcast-logo.webp` — Alt: "Aubrey Marcus" • Size: 280×35
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-offers-book.webp` — Alt: "$100M Offers by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-leads-book.webp` — Alt: "$100M Leads by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-hormozi-100m-money-models-book.webp` — Alt: "$100M Money Models by Alex Hormozi, hardcover edition" • Size: 800×737
+  - `/images/pages/about-alex-hormozi/alex-and-leila-hormozi-guinness-world-record.webp` — Alt: "Alex and Leila Hormozi holding the Guinness World Records certificate" • Size: 447×447
+  - `/images/pages/about-alex-hormozi/guinness-world-record-certificate-100m-money-models.webp` — Alt: "The Guinness World Records certificate beside green copies of $100M Money Models" • Size: 447×447
+  - `/images/pages/about-alex-hormozi/alex-hormozi-avatar.webp` — Size: 80×80
+  - `/images/pages/about-alex-hormozi/acquisition-com-workshop-las-vegas-alex-hormozi.webp` — Alt: "Alex Hormozi on stage taking questions from business owners at Acquisition.com" • Size: 1178×659
+  - `/images/pages/about-alex-hormozi/the-game-with-alex-hormozi-podcast.webp` — Alt: "The Game with Alex Hormozi official podcast artwork" • Size: 600×600
+  - `/images/pages/about-alex-hormozi/scale-or-fail-with-alex-hormozi.webp` — Alt: "Official Scale or Fail episode artwork: If You Hate Selling, Watch This" • Size: 1060×596
+  - `/images/pages/about-alex-hormozi/alex-hormozi-diary-of-a-ceo-steven-bartlett.webp` — Alt: "Official episode thumbnail featuring Alex Hormozi and Steven Bartlett" • Size: 700×394
+  - `/images/pages/about-alex-hormozi/alex-hormozi-modern-wisdom-chris-williamson.webp` — Alt: "Official Modern Wisdom episode thumbnail featuring Alex Hormozi" • Size: 700×394
+  - `/images/pages/about-alex-hormozi/alex-hormozi-school-of-greatness-lewis-howes.webp` — Alt: "Alex Hormozi and Lewis Howes seated together in The School of Greatness studio" • Size: 700×467
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/watch?v=x3e73Qn6NOo
+  - Video Link/Embed: https://www.youtube.com/watch?v=erZEpQ9K7hU
+  - Video Link/Embed: https://www.youtube.com/watch?v=F1usNw09k5o
+  - Video Link/Embed: https://www.youtube.com/watch?v=wKQiy_cA6OA
+  - Video Link/Embed: https://www.youtube.com/watch?v=21flGkcZO3A
+  - Video Link/Embed: https://www.youtube.com/watch?v=8VqSFBMMS4M
+  - Video Link/Embed: https://www.youtube.com/watch?v=ky1oHHJ5Ne8
+
+### `/team/bio-liz` — Liz Benegas Bio
+- **URL:** https://www.acquisition.com/team/bio-liz
+- **Media Count:** **3 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Liz Benegas
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/firm/bio-liz.png` — Alt: "bio-liz" • Size: 250×250
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/team/neil` — Neil Assur Bio
+- **URL:** https://www.acquisition.com/team/neil
+- **Media Count:** **4 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Neil Assur
+  - `H2` WANT US TO HELP YOU
+  - `H2` EXPLODE PROFIT?
+  - `H2` BECOME A PORTFOLIO COMPANY
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/firm/bio-neilassur.webp` — Alt: "bio-neilassur" • Size: 250×250
+  - `/images/training-alex.webp` — Alt: "training-alex" • Size: 403×403
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+## 3. Workshops & Live Event Pages
+
+### `/o-vegas` — Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas
+- **URL:** https://www.acquisition.com/o-vegas
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a business that runs without you.
+  - `H2` You're still the best operator in your company. That's the problem.
+  - `H2` A business runs on four systems.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` Most founders who come here almost didn't.
+  - `H2` The founders
+  - `H2` Upcoming Scaling Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a business that runs without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a982b5c16bcba20f0b02e87_fw-next-steps.webp` — Alt: "Roundtable of founders at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshop` — Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas
+- **URL:** https://www.acquisition.com/workshop
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a business that runs without you.
+  - `H2` You're still the best operator in your company. That's the problem.
+  - `H2` A business runs on four systems.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` Most founders who come here almost didn't.
+  - `H2` The founders
+  - `H2` Upcoming Scaling Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a business that runs without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a982b5c16bcba20f0b02e87_fw-next-steps.webp` — Alt: "Roundtable of founders at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshop-4b` — Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas
+- **URL:** https://www.acquisition.com/workshop-4b
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a business that runs without you.
+  - `H2` You're still the best operator in your company. That's the problem.
+  - `H2` A business runs on four systems.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` Most founders who come here almost didn't.
+  - `H2` The founders
+  - `H2` Upcoming Scaling Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a business that runs without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a982b5c16bcba20f0b02e87_fw-next-steps.webp` — Alt: "Roundtable of founders at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshop-5-proof-wealth` — Wealth Workshop | Sharran Srivatsaa | Acquisition.com
+- **URL:** https://www.acquisition.com/workshop-5-proof-wealth
+- **Media Count:** **14 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` $1M+ Business Owners: How to scale to $10M+?
+  - `H2` Results from business owners we’ve helped.
+  - `H2` In 2 days you can completely change your business.
+  - `H3` Right now
+  - `H3` After the workshop
+  - `H2` What happens when our team runs this process on a business
+  - `H2` Here’s what we go over during the 2 days
+  - `H3` How you get customers
+  - `H3` How you sell
+  - `H3` How you deliver
+  - `H3` How it all runs
+  - `H3` Tactical business advice for 2 full days.
+  - `H2` Day 1: What you will learn
+  - `H2` Day 2: How our advisor sessions work
+  - `H3` Marketing
+  - `H3` Sales
+  - `H3` Operations
+  - `H3` Leadership
+  - `H3` Scaling
+  - `H2` Be in the right room
+  - `H2` If you can’t take 2 days off your business, that’s exactly why you should come.
+  - `H2` The founders: Alex and Leila Hormozi
+  - `H3` 3 different businesses past $100,000,000.
+  - `H2` Everything you get in the 2 days.
+  - `H3` Day 1: you score your business the way an investor does and leave with your own number
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6afca3ef0a80083cce305e27_social-proof-v2-min.png` — Alt: "Messages from business owners about their results"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4e419d58e6bb12826b_keys-roofing-founder.jpg` — Alt: "Keys Roofing founder"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4e50eff8e07946bd50_joey-goone.jpg` — Alt: "Joey Goone"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4e37608b7328459e42_nas-elakkad.jpg` — Alt: "Nas Elakkad"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4e460c8c8ac56fd989_hi-mama-coaching-founder.jpg` — Alt: "Hi Mama Coaching founder"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4ed2d288f717db1828_mim-jenkinson.jpg` — Alt: "Mim Jenkinson"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6a9cba4fd8e53577ddf9665f_hasee-nazir.jpg` — Alt: "Hasee Nazir"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "A founder working through Day 1 with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6afca412d190b8a9b0948e18_dyb-proof-google-reviews-workshops.png` — Alt: "Google reviews of Acquisition.com workshops"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+  - `https://cdn.prod.website-files.com/69b9f21f0883607f67dd4664/6afcce1dba65f4121f79ef0b_alex-hormozi-yt.jpg` — Alt: "Alex Hormozi"
+  - `https://yt3.googleusercontent.com/kW3IBBCqYDJwnML9rubaYEZZsxQ0SFmSXPNj5lHyHbQ8IYuRyevOwVXvVAfoq71FdI7HTHicxA=s120-c-k-c0x00ffffff-no-rj` — Alt: "Leila Hormozi"
+- **Videos / Embeds Needed:** None
+
+### `/workshop-marketing` — Marketing Workshop | Acquisition.com
+- **URL:** https://www.acquisition.com/workshop-marketing
+- **Media Count:** **1 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Is your marketing the thing limiting your business?
+  - `H2` Join our first ever Marketing Workshop - Build a Consistent Marketing Engine with the help&nbsp;of AI.
+  - `H2` What people are saying about our past workshops
+  - `H2` Upcoming Marketing workshops in Las Vegas
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ac657071fcff3cc1ee64473_mw-footer-logo.png` — Alt: "ACQ_Web_Global-NavLogo 3" • Size: 278×26
+- **Videos / Embeds Needed:** None
+
+### `/workshop-offers` — Offers Workshop | Acquisition.com
+- **URL:** https://www.acquisition.com/workshop-offers
+- **Media Count:** **6 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build OFFERS SO GOOD THEY SCALE WITHOUT YOU
+  - `H2` A 2-day, in-person workshop where you rebuild the single most valuable asset in your business... your offer.
+  - `H2` WANT THE NEXT ONE? JOIN THE WAITLIST
+  - `H2` Tell us where your business is at. When the next date opens, our team reaches out in priority order - largest constraint first.
+  - `H2` What people are saying about our past workshops
+  - `H2` Right now, you might be selling a commodity.
+  - `H2` What you will get at the in-person workshop:
+  - `H2` FAQ
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7ac34dc5a8aec6063340e_offers-soldout-v2.webp` — Alt: "Sold out" • Size: 550×384
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7ac37abe71974120afeca_offers-book-2.webp` — Alt: "$100M Offers book" • Size: 504×504
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae341808deded03f6d05e57_offers-advisors-v2.png` — Alt: "How we build offers across our portfolio, with real examples"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7ac40678987f5cff43d6a_offers-framework.png` — Alt: "Roundtables with our advisors, grouped by revenue"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7ac467519ba8d49c5d11b_offers-next-steps.webp` — Alt: "founders"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ac657071fcff3cc1ee64473_mw-footer-logo.png` — Alt: "Acquisition.com" • Size: 278×26
+- **Videos / Embeds Needed:** None
+
+### `/workshop-roadmap` — Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas
+- **URL:** https://www.acquisition.com/workshop-roadmap
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a business that runs without you.
+  - `H2` You're still the best operator in your company. That's the problem.
+  - `H2` A business runs on four systems.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` Most founders who come here almost didn't.
+  - `H2` The founders
+  - `H2` Upcoming Scaling Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a business that runs without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a982b5c16bcba20f0b02e87_fw-next-steps.webp` — Alt: "Roundtable of founders at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshop-sales` — Sales Workshop | Acquisition.com
+- **URL:** https://www.acquisition.com/workshop-sales
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a sales team that closes without you.
+  - `H2` You're still the best closer in your company. That's the problem.
+  - `H2` A sales team runs on four systems.
+  - `H2` You leave with the playbook.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` The founders
+  - `H2` Upcoming Sales Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a sales team that closes without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "Founders working in small groups at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82e8d44cb3774b808_fw-grid-4.webp` — Alt: "Roundtable of founders at the workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshop-wealth` — Wealth Workshop | Sharran Srivatsaa | Acquisition.com
+- **URL:** https://www.acquisition.com/workshop-wealth
+- **Media Count:** **11 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` You won the money game. The wealth game has different rules.
+  - `H2` Leave with a plan for the money your business produces.
+  - `H2` Most entrepreneurs never build the structure underneath the income.
+  - `H2` Two days at Acquisition.com HQ
+  - `H2` Learn from a billion dollar founder who has been through five exits
+  - `H2` Built for owners already taking real cash out of a business
+  - `H2` See whether Wealth is the right workshop for your business
+  - `H2` What founders say about Acquisition.com workshops
+  - `H2` Frequently asked questions
+  - `H2` Your next step. Find your way in.
+  - `H3` Your seat in the room.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6abff2a8f463260fa97f15f1_ww-hero.webp` — Alt: "The Wealth Workshop with Sharran Srivatsaa"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da714076c4468e07bc1e_checkmark-1.svg`
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae5e775573ca3f23777516a_ww-stage-sharran-33.webp` — Alt: "Sharran Srivatsaa teaching on stage at Acquisition.com HQ"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da7d29fe6ff1dab9632b_icon1.svg` — Alt: "icon1"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da7e3c4ef6451268b73b_icon2.svg` — Alt: "icon2"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da7fac3b024e22fb657b_icon3.svg` — Alt: "icon3"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da803cd36dd6b7f1e92b_icon4.svg` — Alt: "icon4"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da812fb40fd764a9839b_icon5.svg` — Alt: "icon5"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a96da82b70660726263ac28_icon6.svg` — Alt: "icon6"
+  - `/images/10xbyai-logo-light.png` — Alt: "Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/workshops` — Acquisition.com Workshops | 2 Days | In Person | Las Vegas
+- **URL:** https://www.acquisition.com/workshops
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` PICK THE ROOM THAT FIXES YOUR CONSTRAINT.
+  - `H2` All workshops
+  - `H3` Scaling Workshop
+  - `H3` Marketing Workshop
+  - `H3` Sales Workshop
+  - `H3` Offers Workshop
+  - `H2` Founders who sat in the room.
+  - `H2` Verified Google reviews. Real names, real businesses.
+  - `H2` Still not sure which workshop to come to?
+  - `H2` Frequently asked questions
+  - `H2` Book your call
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adb5f3519692550f714d0ce_wsc-card-scaling.webp` — Alt: "Scaling Workshop: find your one constraint"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adba1194314ff524704ce75_wsc-card-marketing-v2.webp` — Alt: "Marketing Workshop: build your lead engine"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adb5f355be7c1df0bc8e277_wsc-card-sales.webp` — Alt: "Sales Workshop: sold out, waitlist open"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adb5f36651851a45761da73_wsc-card-offers.webp` — Alt: "Offers Workshop: sold out, waitlist open"
+- **Videos / Embeds Needed:** None
+
+## 4. Courses & Free Training Pages
+
+### `/alexhormoziandtheoryofconstraints` — Theory of Constraints | Alex Hormozi
+- **URL:** https://www.acquisition.com/alexhormoziandtheoryofconstraints
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` Behind the Scenes Workshop Content:
+  - `H2` Alex Hormozi on the Theory of Constraints
+  - `H3` Click or Tap 🔊 To Turn on Sound
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/em` — Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas
+- **URL:** https://www.acquisition.com/em
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Build a business that runs without you.
+  - `H2` You're still the best operator in your company. That's the problem.
+  - `H2` A business runs on four systems.
+  - `H2` What the two days actually cover
+  - `H2` Fewer than 1 in 20 businesses ever pass $1M a year.
+  - `H2` Most founders who come here almost didn't.
+  - `H2` The founders
+  - `H2` Upcoming Scaling Workshops in Las Vegas
+  - `H2` Owners at your level, in industries like yours
+  - `H2` Where it happens
+  - `H2` See what founders are saying
+  - `H2` Questions founders ask before they come
+  - `H2` Ready to build a business that runs without you?
+  - `H2` Your next step. Find your way in.
+  - `H3` New to the room.
+  - `H3` Back for more.
+  - `H3` Check your access.
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com" • Size: 439×41
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a982b5c16bcba20f0b02e87_fw-next-steps.webp` — Alt: "Roundtable of founders at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ae3417f4689182a226df79a_fw-grid-1-v2.webp` — Alt: "Workshop session at Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd55e0d79b993382593_fw-grid-2.webp` — Alt: "Speaker on stage at the Acquisition.com workshop"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd59721ed333aed806f_fw-grid-3.webp` — Alt: "Founders in the workshop room"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd4a6be51c4a0d2846e_fw-founders-talking.webp` — Alt: "A founder working with an Acquisition.com advisor"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6a9addd82752c1ddbe1396c7_fw-alex-leila.webp` — Alt: "Alex and Leila Hormozi, co-founders of Acquisition.com"
+- **Videos / Embeds Needed:** None
+
+### `/salesstart` — Start Here | $100M Sales Teams Course | Acquisition.com
+- **URL:** https://www.acquisition.com/salesstart
+- **Media Count:** **0 images** | **0 videos/embeds**
+- **Sections on Page:** *(Redirect / form / minimal layout)*
+- **Images / Photos Needed:** None
+- **Videos / Embeds Needed:** None
+
+### `/salesteams` — Free Course: $100M Sales Teams | Acquisition.com
+- **URL:** https://www.acquisition.com/salesteams
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Get Alex’s free $100M Sales Teams course
+  - `H1` How ACQ recruits, trains and manages a $100M+ sales team. Tell us where to send it and start watching today.
+  - `H2` What's your name?
+  - `H2` Where should we email it?
+  - `H2` What is your phone number?
+  - `H2` Last one: tell us about your business.
+  - `H2` What’s inside
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7a27f22c36bd59801ad91_st-agenda.jpg`
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7a27ec0cd48b8bae50bfb_st-cover.jpg` — Alt: "$100M Sales Teams by Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6ad7a27f22c36bd59801adc8_st-machine.jpg`
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adfcd22249b98740f5d6c66_stw-recruiting.webp` — Size: 600×600
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adfcd228d64903c8fc2ddbf_stw-training.webp` — Size: 600×600
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6adfcd22f7560cc7763aa956_stw-managing.webp` — Size: 600×600
+- **Videos / Embeds Needed:** None
+
+### `/training` — Free Training | Acquisition.com
+- **URL:** https://www.acquisition.com/training
+- **Media Count:** **10 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` FREE ADVANCED TRAINING
+  - `H2` $100M Sales Teams Course
+  - `H2` The Scaling Roadmap Course
+  - `H2` $100M Offers Course
+  - `H2` $100M Leads Course
+  - `H2` $100M Money Models Course
+  - `H2` The Wealth Roadmap Course
+  - `H2` Get your personalized $100M Scaling Roadmap
+  - `H2` Acquisition.com Workshops
+  - `H2` FAQs
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/popups/alex-sales-teams.webp` — Alt: "Alex Hormozi with the $100M Sales Teams playbook, free Sales Teams course" • Size: 800×800
+  - `/images/pages/training/scaling-roadmap-guide.webp` — Alt: "The $100M Scaling Roadmap personalized guide by Acquisition.com, free Scaling Roadmap course" • Size: 800×800
+  - `/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp` — Alt: "$100M Offers book by Alex Hormozi, free Offer Creation Course" • Size: 800×800
+  - `/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp` — Alt: "$100M Leads book by Alex Hormozi, free Lead Generation Course" • Size: 800×800
+  - `/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp` — Alt: "$100M Money Models book by Alex Hormozi" • Size: 800×800
+  - `/images/pages/training/wealth-roadmap-stack.webp` — Alt: "The Wealth Roadmap guides by Sharran Srivatsaa" • Size: 800×800
+  - `/images/pages/training/ACQ_100MScalingRoadmap-Roadmap-Stage.png` — Alt: "$100M Scaling Roadmap" • Size: 1776×609
+  - `/images/pages/training/redone1.webp` — Alt: "Acquisition.com Workshop in Las Vegas" • Size: 781×800
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/advertise` — How to Advertise Your Business | Stage 2: Advertise
+- **URL:** https://www.acquisition.com/training/advertise
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Advertise
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you advertise your business when you work alone?
+  - `H2` Key points from the Advertise lesson
+  - `H2` What to fix in each business function at the Advertise stage
+  - `H2` How do you advertise every day with the Rule of 100?
+  - `H2` How do you write a sales script with the CLOSER framework?
+  - `H2` How do you handle a customer complaint?
+  - `H2` How do you get testimonials from happy customers?
+  - `H2` When do you hire full-time, and what changes for payroll and taxes?
+  - `H3` Signs you've got too much work for part-timers and freelancers
+  - `H3` Employee status
+  - `H3` Money habits
+  - `H2` Worksheet: write your daily advertising plan with the Rule of 100
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Advertise stage
+  - `H3` What are four ways to attract customers?
+  - `H3` What is the Rule of 100?
+  - `H3` How much should a new business spend on ads each day?
+  - `H3` Should I make my product scalable at this stage?
+  - `H3` Do I need a website and a CRM at this stage?
+  - `H3` When should I hire my first full-time employee?
+  - `H3` Acquisition.com Dictionary
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/capitalize` — Prepare a Business for Sale, Even if You Keep It: Capitalize
+- **URL:** https://www.acquisition.com/training/capitalize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Capitalize
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you prepare a business for sale at 250 to 500 employees?
+  - `H2` Key points from the Capitalize lesson
+  - `H2` What to fix in each business function at the Capitalize stage
+  - `H2` How to prepare a business for sale, even if you keep it
+  - `H2` How do you choose the next product to bet on?
+  - `H2` Should you buy a company or build the product in-house?
+  - `H2` How do you move to brand-first advertising and measure it?
+  - `H2` How do you get the people for the next stage?
+  - `H3` Recruit the top talent yourself
+  - `H3` Plan the workforce for 12 to 18 months
+  - `H2` Worksheet: select your big bet and check that you are sale-ready
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Capitalize stage
+  - `H3` Do you have to sell the company after you prepare it for sale?
+  - `H3` How do you fund a big bet if you do not want to sell?
+  - `H3` What does the chairman do at the Capitalize stage?
+  - `H3` How do you keep advertising compliant at this size?
+  - `H3` How do you triage customer support at this stage?
+  - `H3` How do you hand off a customer between support reps?
+  - `H3` How do you keep the IT team on work that matters?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/categorize` — Organize a Business With 50–99 Employees | Categorize
+- **URL:** https://www.acquisition.com/training/categorize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Categorize
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you organize a business with 50 to 99 employees?
+  - `H2` Key points from the Categorize lesson
+  - `H2` What to fix in each business function at the Categorize stage
+  - `H2` What are the levels of management at 50 to 99 employees?
+  - `H2` How do you organize a company where everything is disorganized?
+  - `H2` How do you select an ATS, an HRIS, and a recruiting firm?
+  - `H2` How do you control expenses when you cannot approve each one?
+  - `H2` How do you add a second customer acquisition channel?
+  - `H2` Worksheet: triage your business into groups
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Categorize stage
+  - `H3` How many priorities should a company with 50 to 99 employees have?
+  - `H3` How long does a second acquisition channel take to work?
+  - `H3` Who should run the second acquisition channel?
+  - `H3` How should a sales team follow up with scheduled leads?
+  - `H3` What are the four R's of customer service?
+  - `H3` Why does company culture weaken at 50 to 100 employees?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Stage 7: headcount, role, and leadership layers
+  - `H3` Product: fix one problem at a time
+  - `H3` Marketing: fund a second acquisition channel
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/context` — Business Growth Stages: Hormozi's 10-Stage Roadmap
+- **URL:** https://www.acquisition.com/training/context
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Context
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What are the stages of business growth in the $100M Scaling Roadmap?
+  - `H2` Key points from the Context lesson
+  - `H2` The 10 stages of business growth, from Improvise to Capitalize
+  - `H2` How do you find your stage of business growth?
+  - `H2` What do you fix in product and marketing at each stage?
+  - `H2` What do you fix in sales and customer service at each stage?
+  - `H2` What do you fix in recruiting and HR at each stage?
+  - `H2` What do you fix in IT and finance at each stage?
+  - `H2` Worksheet: find your stage and your next action
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the 10 stages
+  - `H3` What are the 10 stages of business growth in the $100M Scaling Roadmap?
+  - `H3` How do I know which stage my business is in?
+  - `H3` What is the difference between the Improvise and Monetize stages?
+  - `H3` When should a business add a second product?
+  - `H3` When should a business add a second advertising channel?
+  - `H3` How do you scale a business with this roadmap?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why this overview comes first
+  - `H3` Stage 0, Improvise: no company yet
+  - `H3` Stage 1, Monetize: the first sale
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/free-bonus` — Free Bonus - $100M Scaling Roadmap Course - Alex Hormozi
+- **URL:** https://www.acquisition.com/training/free-bonus
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Free Bonus The $100M Scaling Roadmap with Alex Hormozi
+  - `H2` The Scaling Roadmap
+  - `H2` Free Bonus
+  - `H2` Tell Us Your Story and Get a Chance to Come out to Acquisition.com HQ
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/improvise` — How to Start a Business With No Money | Stage 0: Improvise
+- **URL:** https://www.acquisition.com/training/improvise
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Improvise
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you start a business with no money?
+  - `H2` Key points from the Improvise lesson
+  - `H2` What to fix in each business function at the Improvise stage
+  - `H2` What can you give away for free when you have nothing to sell?
+  - `H2` How do you get the first people to try your free offer?
+  - `H2` What do you ask for when the work is free?
+  - `H2` How do you serve free customers and build work capacity?
+  - `H3` Recruit yourself to work
+  - `H2` What setup do you need before you have customers?
+  - `H3` Hardware
+  - `H3` Business entity
+  - `H3` Business bank account
+  - `H2` Worksheet: plan your free offer and your first warm outreach
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Improvise stage
+  - `H3` Can you start a business with no money?
+  - `H3` What equipment do you need to start a business?
+  - `H3` How do you get your first customers?
+  - `H3` What is warm outreach?
+  - `H3` Do you need an LLC to start a business?
+  - `H3` Acquisition.com Dictionary
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads` — $100M Leads Course: Context and Why Leads Come First
+- **URL:** https://www.acquisition.com/training/leads
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads10` — More, Better, New Framework: Hormozi on Scaling Leads
+- **URL:** https://www.acquisition.com/training/leads10
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` More Better New
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is the More, Better, New framework?
+  - `H2` Key points from this lesson
+  - `H2` More vs. Better vs. New at a glance
+  - `H2` How do you scale volume with the Rule of 100?
+  - `H2` How do you run Better tests to fix constraints?
+  - `H2` Which order should you optimize, and when does it flip?
+  - `H2` How do you know if a market is truly saturated?
+  - `H2` What is the safest order for adding new channels?
+  - `H2` Worksheet: More, Better, New Channel Planner
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about More, Better, New
+  - `H3` When should I flip More, Better, New to Better, More, New?
+  - `H3` What if I cannot afford $100 per day for paid ads under the Rule of 100?
+  - `H3` Can I run multiple split tests at the same time across different platforms?
+  - `H3` Why should I focus on a 5% step instead of a 50% step in my funnel?
+  - `H3` How do I know when it is finally time to add a New channel?
+  - `H3` What is the lowest-risk way to start the New stage?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Recap and framework origin
+  - `H3` Why start with More volume
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads11` — Customer Referral Program Playbook: 7 Ways to Ask
+- **URL:** https://www.acquisition.com/training/leads11
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Referral Playbook
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you build a compounding customer referral program?
+  - `H2` Key points from this lesson
+  - `H2` Seven ways to ask for referrals
+  - `H2` Why do Lead Getters multiply output beyond personal effort?
+  - `H2` How do referrals, churn, and goodwill drive compounding growth?
+  - `H2` What are the six steps to make your product worth referring?
+  - `H2` How do you ask for referrals and match the incentive?
+  - `H2` How does the gift card referral play combine these tactics?
+  - `H2` Worksheet: Customer Referral Program Builder
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about customer referral programs
+  - `H3` Should I use a one-sided or two-sided referral incentive?
+  - `H3` How much should I spend on a customer referral reward?
+  - `H3` Why should I ask for referrals right when someone buys instead of waiting months?
+  - `H3` What if my customers feel uncomfortable accepting cash for referring friends?
+  - `H3` What kind of product updates raise referrals fastest without inventing a whole new offer?
+  - `H3` Are referral bonuses and incentivized testimonials legal in every industry?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Intro to Lead Getters and leverage
+  - `H3` Four scenarios of increasing leverage
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads12` — Hiring a Lead Generation Team: Train and Measure ROI
+- **URL:** https://www.acquisition.com/training/leads12
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Employees
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you hire and manage a lead generation team?
+  - `H2` Key points from this lesson
+  - `H2` Customer acquisition vs. employee recruiting mirror
+  - `H2` Why do lead-getting employees build wealth instead of just income?
+  - `H2` How do you generate employee leads using the Core Four?
+  - `H2` How do you train employees with Document, Demonstrate, Duplicate?
+  - `H2` How do you calculate ROI on lead-getting employees?
+  - `H2` How do you diagnose high CAC and decide whether to build or buy talent?
+  - `H2` Worksheet: Frontline Lead-Getter Hiring Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about hiring a lead generation team
+  - `H3` When should I hire frontline staff to do lead generation instead of doing it myself?
+  - `H3` How do group interviews help when hiring entry-level outbound reps?
+  - `H3` How do I know when an employee has mastered a trained task?
+  - `H3` How do I calculate cost per engaged lead for a paid-ads media buyer?
+  - `H3` What if my CAC is under 3x the industry average, yet my business still loses money?
+  - `H3` Can I use a strict three-week termination rule in every location?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Lesson roadmap: hiring lead getters
+  - `H3` Missed goals and group interview story
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads13` — Hiring a Marketing Agency to Transfer Skills In-House
+- **URL:** https://www.acquisition.com/training/leads13
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Agencies
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How should you approach hiring a marketing agency?
+  - `H2` Key points from this lesson
+  - `H2` Comparing three ways to build a new marketing channel
+  - `H2` Why does the traditional agency model often disappoint?
+  - `H2` How do you structure a six-month learning agreement?
+  - `H2` How do you manage deadlines, overlap costs, and fit?
+  - `H2` What ten signs help you pick the right agency?
+  - `H2` How do you interview agencies and complete the handoff?
+  - `H2` Worksheet: Six-Month Agency Transfer Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about hiring a marketing agency
+  - `H3` When should I hire a marketing agency instead of doing it myself?
+  - `H3` Will good agencies actually agree to train my internal team?
+  - `H3` Why should I pay both an agency and an internal team at the same time?
+  - `H3` Does an expensive agency guarantee better marketing results?
+  - `H3` Why should I keep interviewing agencies after one says yes?
+  - `H3` Are traditional full-service agency retainers ever the right choice?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Agencies as the third lead getter
+  - `H3` Hiring a solo expert to teach ads
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads14` — Affiliate Lead Generation: 6 Steps to Scale Partners
+- **URL:** https://www.acquisition.com/training/leads14
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Affiliate Playbook
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you build a compounding affiliate lead generation program?
+  - `H2` Key points from this lesson
+  - `H2` Three ongoing models to keep affiliates promoting
+  - `H2` How do affiliates create compounding business growth?
+  - `H2` How do you find, pitch, and qualify ideal affiliates?
+  - `H3` Step 1: Find your ideal affiliate
+  - `H3` Step 2: Make an irresistible affiliate offer
+  - `H3` Step 3: Qualify before granting access
+  - `H2` How should you structure affiliate payouts and product rewards?
+  - `H2` How do you launch affiliates and keep them promoting?
+  - `H2` How do you calculate and improve affiliate unit economics?
+  - `H2` Worksheet: Six-Step Affiliate Program Blueprint
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about affiliate marketing programs
+  - `H3` How is an affiliate different from a customer referral?
+  - `H3` Why should I use three affiliate commission tiers instead of two or five?
+  - `H3` Should affiliates keep 100% of the revenue when selling my lead magnet?
+  - `H3` Can local direct-to-consumer businesses use affiliates too?
+  - `H3` What should I fix first if my affiliate LTGP to CAC is under 3:1?
+  - `H3` Do affiliates have to disclose commissions or free products?
+  - `H3` Acquisition.com Dictionary
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads15` — Lead Generation Strategy: Open to Goal Daily System
+- **URL:** https://www.acquisition.com/training/leads15
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Open To Goal
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you execute a lead generation strategy consistently?
+  - `H2` Key points from this lesson
+  - `H2` Rule of 100 vs. Open to Goal vs. Learning Budget
+  - `H2` How does a learning budget drive advertising innovation?
+  - `H2` Why do strong lead generation strategies stall from low volume?
+  - `H2` How does Open to Goal upgrade the Rule of 100?
+  - `H2` How do you structure your calendar for high daily output?
+  - `H2` How do you run the five-step one-page advertising checklist?
+  - `H2` Worksheet: One-Page Open to Goal Execution Sheet
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about Open to Goal execution
+  - `H3` What is the difference between the Rule of 100 and Open to Goal?
+  - `H3` How big should my advertising learning budget be?
+  - `H3` How do I know whether a marketing channel failed or my test was too small?
+  - `H3` Do I have to wake up at 5:00 a.m. to make Open to Goal work?
+  - `H3` What does scheduling meetings back to front mean?
+  - `H3` Can I require employees to work unlimited hours Open to Goal?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Moving from Core Four to execution
+  - `H3` The eight-figure mastermind story
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads16` — Advertising Roadmap: 7 Levels to Scale Your Leads
+- **URL:** https://www.acquisition.com/training/leads16
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` The Roadmap
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is the seven-level advertising roadmap?
+  - `H2` Key points from this lesson
+  - `H2` The Seven Levels of the Advertising Roadmap
+  - `H2` How do levels 1 through 3 build initial lead flow?
+  - `H2` Why must you improve your product before expanding channels?
+  - `H2` How do you expand channels and hire veteran leaders?
+  - `H2` What does the mature leads machine look like at scale?
+  - `H2` Worksheet: Locate Your Current Level and Next Constraint
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the advertising roadmap
+  - `H3` Should I run paid ads or free content at Level 2?
+  - `H3` How do I know when my product is ready to move past Level 4?
+  - `H3` When should I add a second advertising platform?
+  - `H3` Why did Alex's first two cold outreach hires fail?
+  - `H3` What is inside Level 7 of the advertising roadmap?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Roadmap Overview and Goal
+  - `H3` Level 1 and Level 2 Solo Outreach
+  - `H3` Free Content and Level 3 Hiring
+  - `H3` Level 4 Product and Referral Target
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads17` — Hormozi's Core Four Recap: $100M Leads Summary
+- **URL:** https://www.acquisition.com/training/leads17
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Recap
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is inside the $100M Leads course recap?
+  - `H2` Key points from this lesson
+  - `H2` Complete $100M Leads System: Core Four and Four Lead Getters
+  - `H2` How do leads, lead magnets, and the Core Four fit together?
+  - `H2` How do the Four Lead Getters and daily plans scale volume?
+  - `H2` What does the Many-Sided Die parable teach about advertising?
+  - `H2` Which next-step resources match your current bottleneck?
+  - `H2` Worksheet: Build Your Personal Recap and Roll Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the $100M Leads recap
+  - `H3` What is the difference between a lead and an engaged lead?
+  - `H3` What are Alex Hormozi's Core Four advertising methods?
+  - `H3` How do the Four Lead Getters differ from the Core Four?
+  - `H3` Should every business use More, Better, New in that exact order?
+  - `H3` What is the main lesson of the Many-Sided Die parable?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Final Lesson Overview
+  - `H3` Leads, Engaged Leads, and Lead Magnets
+  - `H3` The Core Four Recap
+  - `H3` Maximizing Output with More Better New
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads2` — What Is Lead Generation? Leads vs. Engaged Leads
+- **URL:** https://www.acquisition.com/training/leads2
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Problem & Definition
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is lead generation, and how do leads differ from engaged leads?
+  - `H2` Key points from this lesson
+  - `H2` Leads vs. engaged leads
+  - `H2` Why are most businesses short on leads, and what fixes it?
+  - `H2` What makes someone an engaged lead instead of just a lead?
+  - `H2` How do common prospect scenarios classify?
+  - `H2` Why is this training free, and what criteria does Acquisition.com use?
+  - `H2` Worksheet: Audit Your Leads vs. Engaged Leads
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about lead generation definitions
+  - `H3` Is someone who clicks my ad considered a lead?
+  - `H3` If I buy a list of emails or phone numbers, are those engaged leads?
+  - `H3` Do social media followers count as engaged leads?
+  - `H3` Does doubling my leads automatically double my business?
+  - `H3` What types of companies does Acquisition.com invest in?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` The core problem: not advertising enough
+  - `H3` The solution: more, better, and new
+  - `H3` Why doubling leads scales the business
+  - `H3` Companion book, audio, and podcast formats
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads3` — Lead Magnet Ideas: 9 Steps to Get Engaged Leads
+- **URL:** https://www.acquisition.com/training/leads3
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Lead Magnet Mastery
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is a lead magnet, and how do you build one?
+  - `H2` Key points from this lesson
+  - `H2` Three lead magnet solution types compared
+  - `H2` Why use a lead magnet instead of pitching your core offer?
+  - `H2` How do you combine solution types and delivery methods?
+  - `H2` How should you name and test your lead magnet?
+  - `H2` How do you make a lead magnet easy to consume and genuinely valuable?
+  - `H2` How do you build the call to action and evaluate quality?
+  - `H2` Worksheet: Design Your Lead Magnet in 6 Steps
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about lead magnets
+  - `H3` Won't giving away my best information stop people from paying me?
+  - `H3` Does a lead magnet always have to be 100% free?
+  - `H3` How do I test lead magnet names if I have a small audience?
+  - `H3` What is the difference between scarcity and urgency in a call to action?
+  - `H3` Should a lead magnet try to attract everyone?
+  - `H3` What if doing free service work feels unscalable?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Nine-step lead magnet mastery roadmap
+  - `H3` Webinar flop vs. short case study
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads4` — Warm Outreach Strategy: First 5 Clients Framework
+- **URL:** https://www.acquisition.com/training/leads4
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` First 5 Clients Framework
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is the warm outreach strategy in $100M Leads?
+  - `H2` Key points from this lesson
+  - `H2` The Core Four advertising matrix
+  - `H2` What are the Core Four ways to advertise?
+  - `H2` How do you build a list and start conversations?
+  - `H2` How do you invite people without feeling pushy?
+  - `H3` Eleven ways to raise perceived likelihood
+  - `H2` Why offer your first five spots for free?
+  - `H2` When do you start charging and what results should you expect?
+  - `H2` Worksheet: First 5 Clients Warm Outreach Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about warm outreach
+  - `H3` What if I feel like I do not have any leads or followers?
+  - `H3` Is sending a mass email to my list considered inbound or outbound?
+  - `H3` How many times should I follow up with someone who does not reply?
+  - `H3` How do I avoid feeling pushy or spammy when messaging friends?
+  - `H3` When should I stop working for free and transition early clients to paid?
+  - `H3` Why would someone say no to a completely free offer?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` The Core Four advertising framework
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads5` — Content Marketing Framework: Mozi Media Method Pt I
+- **URL:** https://www.acquisition.com/training/leads5
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Mozi Media Content Method Pt I
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is the Mozi Media content marketing framework?
+  - `H2` Key points from this lesson
+  - `H2` The three stages of a Content Unit
+  - `H2` Why does posting content multiply other advertising?
+  - `H2` How do you hook attention with topics, headlines, and format?
+  - `H3` Five topic sources
+  - `H2` How do lists, steps, and stories retain viewers?
+  - `H2` How do you reward an audience so they come back?
+  - `H2` How do you expand into long form and attract new viewers?
+  - `H2` Worksheet: Design One Complete Content Unit
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the content method
+  - `H3` Should I start with short-form or long-form content?
+  - `H3` What is the main difference between a list and steps?
+  - `H3` How do I find good content topics if my business feels ordinary?
+  - `H3` Should I comment on trending news to grow faster?
+  - `H3` How do I know if my content is actually good enough?
+  - `H3` Why does Alex say to make all content for strangers?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Posting content in the Core Four
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads6` — Free Content Lead Generation: Mozi Media Method Pt II
+- **URL:** https://www.acquisition.com/training/leads6
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Mozi Media Content Method Pt II
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you turn free content into leads without hurting growth?
+  - `H2` Key points from this lesson
+  - `H2` Give-to-ask ratios by growth stage
+  - `H2` How much should you give before asking for a sale?
+  - `H2` Should you use integrated or intermittent asks?
+  - `H2` How do you scale across platforms without burning out?
+  - `H2` Why does content lift ads, sales, and customer retention?
+  - `H2` What should your first post say, and how should you measure progress?
+  - `H2` Worksheet: Content Monetization & Cadence Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about monetizing free content
+  - `H3` What is the best give-to-ask ratio for a growing business?
+  - `H3` Should I link my content CTA to a lead magnet or my core offer?
+  - `H3` Will giving away too much free content upset my paying customers?
+  - `H3` Should beginners master one platform or post everywhere at once?
+  - `H3` Can I repeat the same topics if I already posted about them?
+  - `H3` Why does Alex suggest avoiding pre-scheduled posts?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Eight parts of monetizing free content
+  - `H3` Reciprocity and the give-to-ask ratio
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads7` — Cold Outreach Strategy: Scripts, Volume & Benchmarks
+- **URL:** https://www.acquisition.com/training/leads7
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Cold Outreach Playbook
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` What is a cold outreach strategy?
+  - `H2` Key points from this lesson
+  - `H2` How the four cold list-building methods compare
+  - `H2` How do you build a targeted cold outreach list?
+  - `H2` What should you say to get strangers to reply?
+  - `H2` How do you scale outreach volume without burning your list?
+  - `H2` What benchmarks and compliance rules apply to cold outreach?
+  - `H2` Why is cold outreach worth building long term?
+  - `H2` Worksheet: Cold Outreach Playbook Builder
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about cold outreach strategy
+  - `H3` Should I start with cold outreach before warm outreach?
+  - `H3` How do I choose between heavy personalization and mass automation?
+  - `H3` What makes a cold outreach lead magnet actually get replies?
+  - `H3` How many times should I follow up with a cold prospect?
+  - `H3` Why should I assign reps fewer leads than their maximum capacity?
+  - `H3` Is cold emailing, cold calling, or voicemail dropping legal everywhere?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Cold outreach in the Core Four
+  - `H3` Trust and three stranger problems
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads8` — Paid Ads Lead Generation: Targeting, Hooks & Landing Pages
+- **URL:** https://www.acquisition.com/training/leads8
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Paid Ads Playbook Pt I
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How does paid ads lead generation work?
+  - `H2` Key points from this lesson
+  - `H2` Seven verbal and visual ad call-out types
+  - `H2` How do paid ads work and where should you start?
+  - `H2` How do you target the right cold audience?
+  - `H2` How do you hook prospects in the first five seconds?
+  - `H2` How do you write ad value and clear calls to action?
+  - `H2` How do you capture contact info with a simple landing page?
+  - `H2` Worksheet: First Paid Ad & Landing Page Blueprint
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about paid ads lead generation
+  - `H3` How do I know if a paid ads platform is capping my ad spend?
+  - `H3` Should a local business use lots of targeting filters on paid ads?
+  - `H3` What is the best list to upload for a lookalike audience?
+  - `H3` How can I create hundreds of ad tests without filming hundreds of full videos?
+  - `H3` Why should my landing page repeat the exact words and look of my ad?
+  - `H3` How many fields should I put on my lead capture form?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Paid ads as the fourth Core Four
+  - `H3` Alex's first $1,000 Facebook ad
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leads9` — How to Scale Paid Ads: Budget, LTGP & CAC Playbook
+- **URL:** https://www.acquisition.com/training/leads9
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Leads Course
+  - `H2` Paid Ads Playbook Pt II
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+  - `H2` How do you scale paid ads profitably?
+  - `H2` Key points from this lesson
+  - `H2` The three phases of paid ad spend plus rapid payback
+  - `H2` What matters most and how do the three spend phases work?
+  - `H2` How do you measure paid ads with LTGP and CAC?
+  - `H2` How does client-financed acquisition fix cash flow?
+  - `H2` What three mistakes hold back growing advertisers?
+  - `H2` How do you set your budget and testing checklist?
+  - `H2` Worksheet: Paid Ads Unit Economics & Payback Planner
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about scaling paid ads
+  - `H3` Why should I measure LTGP instead of customer lifetime value (CLV) revenue?
+  - `H3` Why does the lesson recommend quitting fixed monthly marketing budgets?
+  - `H3` How is a 3-to-1 LTGP to CAC ratio still able to cause a cash crunch?
+  - `H3` How do I tell whether I have an advertising problem or a sales problem?
+  - `H3` How long does it realistically take to make a paid ad funnel profitable?
+  - `H3` Can I use customer testimonial or unboxing videos directly as paid ads?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Monetizing paid ads overview
+  - `H3` Why efficiency beats creativity
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/leadsfreebonus` — Free Bonus - $100M Leads Course - Alex Hormozi
+- **URL:** https://www.acquisition.com/training/leadsfreebonus
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Free Bonus The $100M Leads Course with Alex Hormozi
+  - `H2` $100M Leads Course
+  - `H2` Free Bonus
+  - `H3` ** Business Owners **
+  - `H2` Meet the Acquisition.com Team at our marketing workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/monetize` — How to Get Your First Paying Clients | Stage 1: Monetize
+- **URL:** https://www.acquisition.com/training/monetize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Monetize: How to Get Your First Paying Clients For the solo founder who gave work away free and now wants the first paid sale.
+  - `H2` The Scaling Roadmap
+  - `H2` Monetize
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you get your first paying clients?
+  - `H2` Key points from the Monetize lesson
+  - `H2` What to fix in each business function at the Monetize stage
+  - `H2` Why do people say no to your product?
+  - `H3` The magic question
+  - `H3` Price and scale
+  - `H2` How do you make the product worth the price?
+  - `H2` What proof helps you get clients?
+  - `H2` What do you say to get your first paying clients?
+  - `H3` Raise the price every five sales
+  - `H2` How do you hire help and collect money at this stage?
+  - `H3` Set up two ways to get paid
+  - `H2` Worksheet: plan your first paid sale
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Monetize stage
+  - `H3` How many testimonials do I need before I sell?
+  - `H3` How do I price my services when I start?
+  - `H3` What do I do if people say no to my offer?
+  - `H3` What do I do when free customers don't use my product?
+  - `H3` How do I collect money from my first clients?
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/anchor-upsell` — Price Anchoring Upsell: How to Offer Premium Tiers First
+- **URL:** https://www.acquisition.com/training/money/anchor-upsell
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Anchor Upsell: Present a Premium Tier First How to position a genuine 5x to 10x offer first so your core offer feels like a strong deal.
+  - `H2` $100M Money Models Course
+  - `H2` Anchor Upsell
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is an anchor upsell?
+  - `H2` Key points from this lesson
+  - `H2` Anchor upsell examples across four business types
+  - `H2` Why does showing a 5x to 10x price first lift main-offer sales?
+  - `H2` What are the five steps to run an anchor upsell?
+  - `H2` How should primary and secondary features differ between tiers?
+  - `H2` What rules keep an anchor upsell effective and truthful?
+  - `H2` Worksheet: Design Your Anchor Upsell
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about anchor upsells
+  - `H3` How much more expensive should an anchor offer be than my main offer?
+  - `H3` What if a prospect actually wants to buy the expensive anchor?
+  - `H3` Won't showing a huge price first scare customers away?
+  - `H3` Why does an anchor fail if nobody gasps at the price?
+  - `H3` Can I create a fake high-priced offer just to make my core tier look discounted?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction to the anchor upsell
+  - `H3` The suit shop story and price shock
+  - `H3` The second suit and five-times spend
+  - `H3` Rolls-Royce and relative price positioning
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/attraction-offers` — Attraction Offer Basics: Turn Advertising Into Money
+- **URL:** https://www.acquisition.com/training/money/attraction-offers
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Attraction Offers
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is an attraction offer?
+  - `H2` Key points from this lesson
+  - `H2` Why do discounts and free offers drive demand?
+  - `H2` Which six attraction offers make up this module?
+  - `H2` Worksheet: Audit Your Front-End Position
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about attraction offers
+  - `H3` What is the main difference between an attraction offer and a full-price offer?
+  - `H3` Why does moving toward free increase demand?
+  - `H3` Does this short lesson explain how to build each of the six plays?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` What an Attraction Offer Does
+  - `H3` Price Clarity and the Discount Continuum
+  - `H3` The Six Attraction Offer Plays
+  - `H2` Related free training
+  - `H2` Next: Win Your Money Back
+  - `H2` Work on your business with the Acquisition.com team.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/audiobook` — $100M Money Models Audiobook - $100M Money Models Course - Alex Hormozi
+- **URL:** https://www.acquisition.com/training/money/audiobook
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` $100M Money Models Audiobook The $100M Money Models Course with Alex Hormozi
+  - `H2` $100M Money Models Course
+  - `H2` $100M Money Models Audiobook
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/buy-x-get-y` — Buy One Get One Free Strategy: Buy X Get Y Offers
+- **URL:** https://www.acquisition.com/training/money/buy-x-get-y
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Buy X Get Y
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a Buy X Get Y free offer?
+  - `H2` Key points from this lesson
+  - `H2` Five ways to structure a Buy X Get Y free offer
+  - `H2` Why do Buy X Get Y free offers work, and when are they ethical?
+  - `H2` How do you turn discounts into Buy X Get Y free offers?
+  - `H2` How do free-to-paid ratios and bonus pairings lift conversion?
+  - `H2` How do you manage prepayment cash and keep selling prepaid buyers?
+  - `H2` Worksheet: Design a Safe Buy X Get Y Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about Buy X Get Y free offers
+  - `H3` Why does Buy X Get Y free outperform a standard percentage discount?
+  - `H3` Is it better to offer buy one, get two free or buy two, get one free?
+  - `H3` Can I raise my regular price just to run a Buy X Get Y free promotion?
+  - `H3` Do the free items have to be identical to what the customer buys?
+  - `H3` Why cap recurring customer prepayment deals at 10%?
+  - `H3` Should I avoid pitching new offers to clients who already prepaid for a year?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Ethical selling: education versus deception
+  - `H3` The Boot Factory story in Nashville
+  - `H3` Why free beats percentage discounts
+  - `H3` Turning 33% off into buy two, get one
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/cac` — Customer Acquisition Cost: Formula & How to Lower CAC
+- **URL:** https://www.acquisition.com/training/money/cac
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` CAC
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is customer acquisition cost (CAC) and how do you calculate it?
+  - `H2` Key points from this lesson
+  - `H2` Worked fully loaded CAC examples by acquisition channel
+  - `H2` What belongs inside fully loaded customer acquisition cost?
+  - `H2` Which levers lower CAC the fastest?
+  - `H2` Why do free offers work, and how do you handle lead quality?
+  - `H3` Three diagnostic reasons a free offer gets ignored
+  - `H3` Testing the 'free brings broke people' myth
+  - `H2` How should you structure and display deep discounts?
+  - `H2` What are the pros and cons of discounted front-end offers?
+  - `H2` Customer Acquisition Cost (CAC)
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about customer acquisition cost (CAC)
+  - `H3` What is the difference between media CAC and fully loaded CAC?
+  - `H3` How do I calculate CAC if I only get clients from content or cold outreach?
+  - `H3` Do free front-end offers attract low-quality, broke prospects?
+  - `H3` Why does Alex advise against 10% or 20% discounts?
+  - `H3` Should I use a free offer or a small paid discount for high-hourly appointments?
+  - `H3` What should I calculate if I spent money on ads and closed zero new customers?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Defining media vs. fully loaded CAC
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/cfa` — Client-Financed Acquisition: 3 Levels & Calculator
+- **URL:** https://www.acquisition.com/training/money/cfa
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` CFA
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is Client-Financed Acquisition (CFA)?
+  - `H2` Key points from this lesson
+  - `H2` The three levels of advertising compared
+  - `H2` Why is positive lifetime contribution only the starting line?
+  - `H2` How does the 30-day window work at Level 2?
+  - `H2` Why does 2x CAC in 30 days change the growth math?
+  - `H2` What lessons come from Alex's historical examples?
+  - `H2` 30-Day Client-Financed Acquisition (CFA) Check
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about client-financed acquisition
+  - `H3` What is the difference between Level 2 and Level 3 advertising?
+  - `H3` Does Level 2 CFA require borrowing on a credit card?
+  - `H3` Why doesn't every 2x CFA business automatically hit 4,000 customers in a year?
+  - `H3` Can I reach Level 3 by lowering CAC instead of raising 30-day gross profit?
+  - `H3` What happens to a business once it achieves Level 3 CFA?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Triangulating CAC, gross profit, and payback
+  - `H3` Level 1: Lifetime gross profit above CAC
+  - `H3` Level 2: 30-day gross profit above CAC
+  - `H3` Why the 30-day financing window matters
+  - `H3` Worked $160 CAC Level 2 example
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/classic-upsell` — Classic Upsell Examples: How the X Without Y Model Works
+- **URL:** https://www.acquisition.com/training/money/classic-upsell
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Classic Upsell
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the Classic Upsell?
+  - `H2` Key points from this lesson
+  - `H2` Six classic upsell examples from the lesson
+  - `H2` What do the furrier and gym stories teach about classic upsells?
+  - `H2` What are the three ways to structure a classic upsell?
+  - `H2` How does a 'free month of storage' turn into $127 upfront?
+  - `H2` What rules and benchmarks make a classic upsell work?
+  - `H2` Worksheet: Build Your 'Cannot Have X Without Y' Upsell
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Classic Upsell
+  - `H3` What does 'you cannot have X without Y' mean in the Classic Upsell?
+  - `H3` Can I require buyers to purchase the upsell to get the free offer?
+  - `H3` What is the 'no-sale sale' from Alex's gym story?
+  - `H3` Does the Classic Upsell only work with a free entry offer?
+  - `H3` What uptake rate should I aim for on a classic upsell?
+  - `H3` Why focus on add-ons with low operational drag?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction and summer furrier story
+  - `H3` Free earmuffs and 'X without Y'
+  - `H3` The verbal 'no-sale sale' tactic
+  - `H3` Turning gym non-buyers into supplement clients
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/context` — $100M Money Models Course: Context & Why Speed Matters
+- **URL:** https://www.acquisition.com/training/money/context
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/continuity-bonus` — Subscription Sign Up Bonus: Continuity Bonus Offers
+- **URL:** https://www.acquisition.com/training/money/continuity-bonus
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Continuity Bonus Offers
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a continuity bonus offer?
+  - `H2` Key points from this lesson
+  - `H2` Continuity bonus structures across business types
+  - `H2` How does a continuity bonus offer convert more subscribers?
+  - `H2` What types of bonuses work across products and services?
+  - `H2` How should you choose and anchor your subscription bonus?
+  - `H2` How do you present and stack the bonus in a sales conversation?
+  - `H2` How do you price the standalone bonus for upfront cash vs. recurring buyers?
+  - `H2` Worksheet: Build Your Subscription Sign Up Bonus
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about subscription sign up bonuses
+  - `H3` How valuable should a subscription sign up bonus be?
+  - `H3` What if people take the free bonus and cancel right away?
+  - `H3` Why should I still let people buy the bonus as a standalone offer?
+  - `H3` How does a buy-five-get-one-free upsell lift 30-day cash by 50%?
+  - `H3` Should I require a 6- or 12-month commitment to receive the bonus?
+  - `H3` What subscription disclosures should accompany a free sign-up bonus or trial?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction and the $24,000 newsletter ad
+  - `H3` Mixing and matching money model pieces
+  - `H3` Gym owner story: gifting the challenge
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/continuity-discounts` — Annual Subscription Discount: 4 Continuity Models
+- **URL:** https://www.acquisition.com/training/money/continuity-discounts
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Continuity Discounts
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a continuity discount offer?
+  - `H2` Key points from this lesson
+  - `H2` Four ways to apply a continuity discount
+  - `H2` How do you structure and frame a continuity discount without losing cash?
+  - `H2` Which billing adjustments raise recurring revenue and reduce involuntary churn?
+  - `H2` How do discount gift cards and earned lifetime discounts improve retention?
+  - `H3` 1. Deliver the discount as a physical gift card
+  - `H3` 2. Place an earned lifetime discount at your peak churn month
+  - `H2` How should you choose an early cancellation policy?
+  - `H2` Why make canceling easy and offer a fee-or-feedback exit interview?
+  - `H2` Worksheet: Design Your Annual Subscription Discount
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about continuity discounts
+  - `H3` Should three free months on a 12-month plan mean 12 total months or 15 total months?
+  - `H3` Which of the four continuity discount timing models is safest for cash flow?
+  - `H3` Why does billing every four weeks increase revenue over monthly billing?
+  - `H3` Why should I make it easy for subscribers to cancel?
+  - `H3` How do earned lifetime discounts reduce subscription churn?
+  - `H3` Are 3% card processing fees, gift card rules, and breakup fees allowed everywhere?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction and waste-management contract story
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/continuity-offers` — Continuity Offer Strategy: Build Recurring Revenue
+- **URL:** https://www.acquisition.com/training/money/continuity-offers
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Continuity Offers
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a continuity offer?
+  - `H2` Key points from this lesson
+  - `H2` One-time vs. pure continuity vs. big head, long tail
+  - `H2` Why do continuity offers usually come last in a money model?
+  - `H2` How do you downsell your upsell into continuity?
+  - `H2` How do you calculate back-of-napkin LTV and LTGP?
+  - `H2` How does the big head, long tail structure prevent churn?
+  - `H3` Fixing price-to-value mismatch in education and media
+  - `H2` How do recurring and reoccurring revenue affect company value?
+  - `H2` Worksheet: Design Your Continuity Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about continuity offers
+  - `H3` Why should I put a continuity offer last instead of advertising it first?
+  - `H3` How do I calculate back-of-napkin lifetime gross profit (LTGP)?
+  - `H3` Why do education and coaching memberships often suffer high churn?
+  - `H3` What is the difference between recurring and reoccurring revenue?
+  - `H3` Can I use a continuity offer if I sell one-time physical products?
+  - `H3` What billing disclosures do I need for an auto-renewing continuity offer?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction to continuity offers
+  - `H3` $1,000 one-time vs. $50 monthly math
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/decoy-offers` — Decoy Pricing Offers: Contrast Free and Premium Tiers
+- **URL:** https://www.acquisition.com/training/money/decoy-offers
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Decoy Offers
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a decoy offer in pricing?
+  - `H2` Key points from this lesson
+  - `H2` Decoy versus premium offer examples from the lesson
+  - `H2` How does a decoy offer turn low-cost leads into premium buyers?
+  - `H2` How do you build contrast and frame discounts clearly?
+  - `H2` How do you present both options without bait-and-switch risk?
+  - `H2` How do you profit from buyers who pick the decoy option?
+  - `H2` Worksheet: Build Your Decoy and Premium Contrast
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about decoy pricing
+  - `H3` Is a decoy offer the same as an illegal bait-and-switch?
+  - `H3` What percentage of leads should pick the premium offer?
+  - `H3` Should my decoy offer be free or a low paid discount?
+  - `H3` Which option should I present first during a sales call?
+  - `H3` Can any type of business run a decoy offer?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction to Decoy Offers
+  - `H3` The Tanning Salon Five-Dollar VIP Story
+  - `H3` Adapting the Model at Gym Launch
+  - `H3` Upselling Ethically and Target Take Rates
+  - `H3` Core Mechanics of Decoy Pricing
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/downsells` — Downsell Strategy: Close Lost Sales Without Discounts
+- **URL:** https://www.acquisition.com/training/money/downsells
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Downsells
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a downsell strategy?
+  - `H2` Key points from this lesson
+  - `H2` Downselling levers vs. raw discounting
+  - `H2` Why cutting price on the same offer backfires
+  - `H2` What rules guide an effective downsell conversation?
+  - `H2` Which three downsell offers make up this prong?
+  - `H2` Worksheet: Replace a Price Discount With a Real Downsell
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about downsell strategy
+  - `H3` What is the difference between a downsell and a discount?
+  - `H3` Where in a sales process can I use a downsell offer?
+  - `H3` Is offering a downsell pushy or offensive to customers?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Third prong of the money model
+  - `H3` Two ways to structure a downsell
+  - `H3` Why dropping price destroys buyer trust
+  - `H3` Core rules for trading and personalizing
+  - `H3` Three downsell types in this module
+  - `H2` Related free training
+  - `H2` Next: Payment Plans
+  - `H2` Work on your business with the Acquisition.com team.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/feature-downsells` — Feature Downsell: Lower Prices by Adjusting Scope
+- **URL:** https://www.acquisition.com/training/money/feature-downsells
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Feature Downsells
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a feature downsell?
+  - `H2` Key points from this lesson
+  - `H2` Four ways to execute a feature downsell
+  - `H2` Why removing a guarantee can raise full-price sales
+  - `H2` Which service features can you dial down to lower price?
+  - `H2` How do you script and sequence feature downsells?
+  - `H2` How do you downsell existing customers or use barter?
+  - `H3` Proactively downselling current customers
+  - `H3` Price plus barter: the sole price-only exception
+  - `H2` Worksheet: Build Your Feature Downsell Menu
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about feature downsells
+  - `H3` Which feature should I remove first in a feature downsell?
+  - `H3` When should I switch from feature downsells to payment plans?
+  - `H3` Why would I proactively offer an existing customer a cheaper plan?
+  - `H3` What if a prospect says no to every done-for-you service downsell?
+  - `H3` Can I ever lower my price without removing features?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` What a feature downsell does
+  - `H3` Removing a guarantee to triple closes
+  - `H3` Price-to-value ratio and re-upselling
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/final-words` — What to Do After Money Models: Final Words & Next Steps
+- **URL:** https://www.acquisition.com/training/money/final-words
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Final Words
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How does the $100M Money Models Course wrap up?
+  - `H2` Key points from this lesson
+  - `H2` Recommended next paths after $100M Money Models
+  - `H2` How does the failure-to-principles learning cycle work?
+  - `H2` What mindset keeps founders moving through doubt?
+  - `H2` Why share these business frameworks for free?
+  - `H2` Which Acquisition.com path matches your current stage?
+  - `H2` Worksheet: Post-Course Principles & Action Plan
+  - `H2` Chapters in this lesson
+  - `H2` Common questions after finishing $100M Money Models
+  - `H3` What is the learning framework Alex shares at the end of the course?
+  - `H3` Does the course claim these money models work all the way to $1 billion?
+  - `H3` What should I study next if I have $0 to spend?
+  - `H3` How do I choose between the avatar guide, $100M Offers, and $100M Leads?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course wrap-up and intro
+  - `H3` Ray Dalio failure-to-principles loop
+  - `H3` Scope of tested $100M principles
+  - `H3` Early Gym Launch photo backstory
+  - `H3` Three rules when facing doubt
+  - `H3` Confidence, doubt, and one more step
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/free-giveaways` — Giveaway Marketing Strategy: Turn Entries Into Buyers
+- **URL:** https://www.acquisition.com/training/money/free-giveaways
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Free Giveaways
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How does a giveaway marketing strategy work?
+  - `H2` Key points from this lesson
+  - `H2` Four industry giveaway examples from the lesson
+  - `H2` How do you pick a grand prize that converts?
+  - `H2` What entry rules and referral incentives grow qualified leads?
+  - `H2` How do you run countdowns, deadlines, and winner outreach?
+  - `H2` How do you price promotional offers and stay legally compliant?
+  - `H2` Worksheet: Design Your Free Giveaway Campaign
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about giveaway marketing
+  - `H3` Why shouldn't I give away cash or a small cheap prize?
+  - `H3` Is a free giveaway the same as a lottery?
+  - `H3` How big should the promotional discount be for non-winners?
+  - `H3` How long should a giveaway entry window stay open?
+  - `H3` How do I reduce no-shows on promotional redemption calls?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Origin Story of the Giveaway Framework
+  - `H3` Legal Regulation and Illegal Lotteries
+  - `H3` Five Core Steps of a Giveaway
+  - `H3` Setting the Grand Prize Value Anchor
+  - `H3` Entry Criteria and Qualification Friction
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/free-trials` — Trial With Penalty: Conditional Free Trial Strategy
+- **URL:** https://www.acquisition.com/training/money/free-trials
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Free Trials
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a trial-with-penalty conditional free trial strategy?
+  - `H2` Key points from this lesson
+  - `H2` Comparing trial, rebate, and payment downsell structures
+  - `H2` What is a trial with penalty and when should you use it?
+  - `H2` Which completion requirements and fees fit your trial?
+  - `H2` How do you present a conditional free trial as a downsell?
+  - `H2` How do you handle the three possible trial outcomes?
+  - `H3` Quick troubleshooting checklist
+  - `H2` What billing and disclosure rules apply before taking a card?
+  - `H2` Worksheet: Build Your Conditional Free Trial
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about conditional free trial strategy
+  - `H3` Should I call this offer a 'trial with penalty' to customers?
+  - `H3` Should I charge a missed-action fee the very first time someone skips a task?
+  - `H3` When is a $1 or $10 trial better than a $0 free trial?
+  - `H3` Can I use a trial with penalty for physical products or one-time services?
+  - `H3` Is it safe to explain conditional fees only after taking a buyer's card?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why free trials work as downsells
+  - `H3` The HR software rebate origin story
+  - `H3` Trial with penalty versus rebate offers
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/free-with-consumption` — Free with Consumption: Free Marketing Before Purchase
+- **URL:** https://www.acquisition.com/training/money/free-with-consumption
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Free with Consumption
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a Free with Consumption offer?
+  - `H2` Key points from this lesson
+  - `H2` Free with Consumption formats and lesson benchmarks
+  - `H2` How does free education reverse-engineer buyer trust?
+  - `H2` How do you structure a 5-day challenge, webinar, or beginner sprint?
+  - `H2` Which three beliefs must your free content break?
+  - `H2` Where should you place free assets in your sales process?
+  - `H2` Worksheet: Outline a 5-Day Free Consumption Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about Free with Consumption offers
+  - `H3` How does Free with Consumption fit into free with purchase marketing?
+  - `H3` How long should a Free with Consumption asset be?
+  - `H3` Why should I teach concepts instead of step-by-step tactics for free?
+  - `H3` What should I disclose when advertising a free workshop, dinner, or call?
+  - `H3` What if some people drop off during my free five-day challenge?
+  - `H3` How can a beginner run this without complex webinar software?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why Free with Consumption is a bonus offer
+  - `H3` How Alex discovered the webinar model
+  - `H3` Value-first selling tools and embedded CTAs
+  - `H3` Price relative to buying power and trust runway
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/gross-profit` — Gross Profit vs Revenue: Formula, Margin & Examples
+- **URL:** https://www.acquisition.com/training/money/gross-profit
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Gross Profit
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the difference between gross profit and revenue?
+  - `H2` Key points from this lesson
+  - `H2` Revenue vs. gross profit vs. gross margin vs. net profit
+  - `H2` Why does gross profit matter more than slightly cheaper leads?
+  - `H2` Why can you cut costs only to zero while customer value climbs far higher?
+  - `H2` How do you calculate gross profit and gross margin for products vs. services?
+  - `H3` The 80% service gross margin rule of thumb
+  - `H3` Variable delivery costs vs. fixed overhead
+  - `H2` How do you increase gross profit without changing unit price or cost?
+  - `H2` Gross Profit & Gross Margin
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about gross profit vs. revenue
+  - `H3` What is the exact difference between gross profit and gross margin?
+  - `H3` Why does Alex target an 80% gross margin for service businesses?
+  - `H3` Should salaried account managers be counted in gross profit if I pay them anyway?
+  - `H3` Does rent, advertising, or an administrative assistant go into COGS?
+  - `H3` Can I increase gross profit without raising my main price?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Defining gross profit and COGS
+  - `H3` Why competitor CAC stays tightly clustered
+  - `H3` Same units sold, 56x more profit
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/how-businesses-make-money` — How Businesses Make Money: The 3 Metrics That Matter
+- **URL:** https://www.acquisition.com/training/money/how-businesses-make-money
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` How Businesses Make Money
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do businesses actually make money acquiring customers?
+  - `H2` Key points from this lesson
+  - `H2` The three acquisition numbers that matter
+  - `H2` Why must lifetime gross profit exceed acquisition cost?
+  - `H2` How a 5-to-1 revenue ratio actually lost money in Alex's meals business
+  - `H2` What is the minimum LTGP-to-CAC ratio for a healthy business?
+  - `H2` Which three numbers triangulate customer acquisition?
+  - `H2` Worksheet: Run the 3-to-1 Revenue vs. Gross Profit Audit
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about how businesses make money
+  - `H3` Why is a 5-to-1 revenue-to-CAC ratio sometimes unprofitable?
+  - `H3` Is a 3-to-1 LTGP-to-CAC ratio the ideal goal?
+  - `H3` Why did Alex need $1,500 instead of $500 in the meals example?
+  - `H3` Why does Alex shut down a weak business line instead of fixing it?
+  - `H3` Why didn't the printed book include these three core metrics?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Rule one: LTGP must exceed CAC
+  - `H3` The meals company revenue illusion
+  - `H3` Gross margin reality on meal sales
+  - `H3` Complaints vs. profits and shutting down
+  - `H3` The minimum 3-to-1 LTGP-to-CAC floor
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/make-your-money-model` — Business Revenue Model: Build Your 4-Part Money Model
+- **URL:** https://www.acquisition.com/training/money/make-your-money-model
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Make Your Own Money Model
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you build your own money model?
+  - `H2` Key points from this lesson
+  - `H2` Three real money model examples compared
+  - `H2` How do the four offer types fit into a revenue model?
+  - `H2` How do three real businesses stack offers together?
+  - `H3` 1. Fitness gyms (five offers combined)
+  - `H3` 2. Gym Launch (six structures combined)
+  - `H3` 3. Newsletter and consulting (matching prepay math to LTV)
+  - `H2` What are the four steps to assemble your own model?
+  - `H2` How do you keep a revenue model simple and adaptable?
+  - `H2` Worksheet: Draft Your Four-Part Business Revenue Model
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about building a money model
+  - `H3` Do I need all four offer types before launching my money model?
+  - `H3` Can I use a free trial or continuity offer as my attraction offer?
+  - `H3` When does a buy X, get Y free prepay offer hurt instead of help?
+  - `H3` How do I know when my money model has enough pieces?
+  - `H3` How can affiliate products fit inside a money model?
+  - `H3` How should I set prices when launching a new offer in the sequence?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Transition from individual offers to model
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/menu-upsell` — Menu Upsell: 4-Step Framework to Close More Add-Ons
+- **URL:** https://www.acquisition.com/training/money/menu-upsell
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Menu Upsell
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a menu upsell?
+  - `H2` Key points from this lesson
+  - `H2` The four steps of the menu upsell
+  - `H2` What are the four steps of the menu upsell?
+  - `H2` How does the menu upsell work outside a gym?
+  - `H2` How do you turn any single offer into an A or B choice with a nudge?
+  - `H2` How do you handle stockouts and train staff to unsell?
+  - `H2` How do you add a decoy option when you want buyers to take both?
+  - `H2` Worksheet: Build Your Four-Step Menu Upsell Script
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Menu Upsell
+  - `H3` When should I use a menu upsell instead of a single upsell?
+  - `H3` Why would I tell a customer to buy a product from a competitor down the street?
+  - `H3` What if I run out of physical inventory during an upsell consultation?
+  - `H3` Is it permissible to charge a customer's card on file automatically after prescribing?
+  - `H3` How do I design a three-option menu without wrecking profit margins?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introducing the four-step menu upsell
+  - `H3` Learning A or B from 0-for-19
+  - `H3` Discovering the written prescription close
+  - `H3` Stockout story and learning to unsell
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/money-models-offer-stacks` — Offer Stack & Money Models: How to Sequence Offers
+- **URL:** https://www.acquisition.com/training/money/money-models-offer-stacks
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Money Models and Offer Stacks
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a money model and offer stack?
+  - `H2` Key points from this lesson
+  - `H2` Rental car counter vs. Gym Launch offer stack
+  - `H2` How does a money model differ from a single offer?
+  - `H2` How did a $19-per-day rental car become a $400 receipt?
+  - `H2` How was the Gym Launch offer stack structured?
+  - `H2` How do you borrow across industries without overcomplicating?
+  - `H2` Worksheet: Sketch Your Lean Offer Stack
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about offer stacks and money models
+  - `H3` What is the difference between an offer and an offer stack?
+  - `H3` Is the rental car "minimum" insurance tactic legal to copy verbatim?
+  - `H3` Why did Gym Launch tell prospects to "leave your card at home" on the first call?
+  - `H3` Why did Alex pitch continuity at week 8 instead of week 16?
+  - `H3` How many offers should a small business include in its offer stack?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Defining a money model versus one offer
+  - `H3` The Colorado rental car counter story
+  - `H3` Counter upsells: upgrade, late return, insurance, fuel
+  - `H3` From $19 a day to a $400 receipt
+  - `H3` How invented policies create convenience fees
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/offer-types` — 4 Types of Marketing Offers That Build a Money Model
+- **URL:** https://www.acquisition.com/training/money/offer-types
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Offer Types
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What are the four types of marketing offers?
+  - `H2` Key points from this lesson
+  - `H2` The four types of marketing offers compared
+  - `H2` How do the four offer types work together?
+  - `H2` How did multi-layer offers change gym unit economics?
+  - `H2` What does a complete downsell flow look like?
+  - `H2` Why should you layer offers slowly but innovate fast?
+  - `H2` Worksheet: Audit Your Four Offer Types and Next Layer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about types of marketing offers
+  - `H3` What are the four main types of marketing offers in a money model?
+  - `H3` Do I need all four offer types before running paid ads?
+  - `H3` Why did low-barrier gym trials struggle compared to higher-ticket packages?
+  - `H3` Can one business run multiple offers of the same type?
+  - `H3` Can competitors legally copy my marketing offer structure?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction to the four offer types
+  - `H3` Opening local gyms at full capacity
+  - `H3` The old Low-Barrier Offer (LBO) gym model
+  - `H3` The new multi-layer 30-day gym model
+  - `H3` $600 vs. $9,644 gross profit comparison
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/pay-less-now` — Pay in Full Discount: Pay Less Now or Pay More Later
+- **URL:** https://www.acquisition.com/training/money/pay-less-now
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Pay Less Now Or...
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the Pay Less Now or Pay More Later model?
+  - `H2` Key points from this lesson
+  - `H2` Illustrative Pay Less Now examples across five business models
+  - `H2` How does the pay less now or pay more later model work?
+  - `H2` How do you balance pay-now discounts against pay-later revenue?
+  - `H2` How do you keep pay-later cancellations at or below 10%?
+  - `H2` How do you present the pay-now offer across sales channels?
+  - `H2` Why should you seed the next offer before you pitch it?
+  - `H2` Worksheet: Design Your Pay Less Now Offer Stack
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about Pay Less Now offers
+  - `H3` Should I push every buyer to take the pay in full discount instead of paying later?
+  - `H3` Does the pay-now buyer still keep the satisfaction guarantee?
+  - `H3` What cancellation rate should I expect on the pay-later option?
+  - `H3` Can I use a Pay Less Now offer in a subscription or recurring revenue business?
+  - `H3` What legal disclosures matter when advertising $0 down and comparative discounts?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Recap of attraction offers so far
+  - `H3` The speed-reading workshop origin story
+  - `H3` Core mechanics of pay less now
+  - `H3` Card on file and discount ranges
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/payback-period` — CAC Payback Period: Formula, Timing & Calculator
+- **URL:** https://www.acquisition.com/training/money/payback-period
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Payback Period
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is CAC payback period?
+  - `H2` Key points from this lesson
+  - `H2` Five windows to present additional offers
+  - `H2` How do you calculate CAC payback period using gross profit?
+  - `H2` Why do businesses leave cash on the table after the first sale?
+  - `H2` When should you pitch additional offers in the first 30 days?
+  - `H2` What simple pricing changes pull cash forward today?
+  - `H2` CAC Payback Period
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about CAC payback period
+  - `H3` Why must CAC payback period use gross profit instead of revenue?
+  - `H3` Is CAC payback period the same as a cash conversion cycle?
+  - `H3` Will making multiple offers right away annoy new customers?
+  - `H3` Why do strong upsells fail right after a customer signs up?
+  - `H3` Why should upsells happen before the end of a service package?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Three acquisition metrics and payback definition
+  - `H3` Why shorter payback enables faster scaling
+  - `H3` Two problems behind slow break-even times
+  - `H3` The bike-shop hyper-buying cycle story
+  - `H3` Making offers available versus hard selling
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/payment-plans` — Payment Plan Pricing: 7-Step Downsell Offer Guide
+- **URL:** https://www.acquisition.com/training/money/payment-plans
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Payment Plans
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How does payment plan pricing work as a downsell?
+  - `H2` Key points from this lesson
+  - `H2` The seven-step payment plan downsell ladder
+  - `H2` Why payment plans work, and when they lose money
+  - `H2` How do you run the seven-step payment plan ladder?
+  - `H3` Steps 1 and 2: Prepayment, financing, cards, and layaway
+  - `H3` Steps 3 through 7: In-house plans and the temperature check
+  - `H2` When should you use seesaw downselling and prepayment upsells?
+  - `H2` How do you manage metrics, commissions, and recurring billing?
+  - `H2` Worksheet: Map Your Payment Plan Downsell Ladder
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about payment plan pricing
+  - `H3` Should I pitch the paid-in-full price first and add interest for payment plans?
+  - `H3` What should I do if a prospect scores 7 or below on the 1-to-10 check?
+  - `H3` How does layaway differ from a normal payment plan?
+  - `H3` How do I structure payment plan downsells for a monthly recurring business?
+  - `H3` How do I know if payment plans are hurting my cash buyers?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` First payment plan story before rent
+  - `H3` Why payment plans beat dropping prices
+  - `H3` Step 1: Anchor and reward prepayment
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/ride-along-apprenticeship` — Business Skill Apprenticeship: Ride-Along Money Models
+- **URL:** https://www.acquisition.com/training/money/ride-along-apprenticeship
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Ride Along Apprenticeship
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the Ride-Along Apprenticeship in the $100M Money Models framework?
+  - `H2` Key points from this lesson
+  - `H2` The three-step teaching method inside this course
+  - `H2` Why do money models take pattern recognition to learn?
+  - `H2` How is each money model structured across the course?
+  - `H2` What legal and reputation rules govern these models?
+  - `H2` Worksheet: Set Up Your Money Models Study Log
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Ride-Along Apprenticeship
+  - `H3` Why does this lesson focus on mindset and stories before giving specific offers?
+  - `H3` What are the three steps of teaching covered in this lesson?
+  - `H3` Can every business really use every single money model in the course?
+  - `H3` Are all tactics in the $100M Money Models course automatically legal everywhere?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course recap and ride-along transition
+  - `H3` Why complex skills need pattern recognition
+  - `H3` Document, demonstrate, and duplicate method
+  - `H3` Why offer sequencing bridges leads and profit
+  - `H3` Inside the private money models journal
+  - `H3` Five-part structure for every lesson
+  - `H3` Adapting models to your own business
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/rollover-upsell` — Credit Toward Upgrade Offer: Rollover Upsell Guide
+- **URL:** https://www.acquisition.com/training/money/rollover-upsell
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Rollover Upsell
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a rollover upsell (credit toward upgrade offer)?
+  - `H2` Key points from this lesson
+  - `H2` Four rollover upsell audiences and how to apply credit
+  - `H2` Why crediting a past purchase beats free months upfront
+  - `H2` Who should receive a credit toward an upgrade offer?
+  - `H2` How do you price a rollover upsell without hurting profit?
+  - `H2` How does the seasonal gift card rollover play work?
+  - `H2` Worksheet: Design Your Credit Toward Upgrade Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about rollover upsells
+  - `H3` How high should the upgrade price be compared to the rollover credit?
+  - `H3` Should I apply the rollover credit upfront or spread it over time?
+  - `H3` Do I have to credit everything a past customer ever spent with me?
+  - `H3` Can a rollover upsell be offered when an upset customer requests a refund?
+  - `H3` Why does the gift card play sell a $200 card for $20 instead of discounting the main offer?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Origin of the rollover upsell
+  - `H3` What a rollover upsell does
+  - `H3` Four audiences to target (who)
+  - `H3` What to sell and how to credit
+  - `H3` Chiropractor win-back campaign example
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/ten-years-ten-minutes` — Alex Hormozi Money Models Summary: 15 Core + 1 Bonus Offer
+- **URL:** https://www.acquisition.com/training/money/ten-years-ten-minutes
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Ten Years, Ten Minutes
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the complete $100M Money Models framework?
+  - `H2` Key points from this lesson
+  - `H2` 15 core offer types + 1 bonus (Free with Consumption)
+  - `H2` Where do money models fit in the $100M trilogy?
+  - `H2` How do attraction offers and upsells bring in early cash?
+  - `H3` Attraction offers (5 core types + 1 bonus: Free with Consumption)
+  - `H3` Upsell offers (4 core types)
+  - `H2` How do downsells and continuity protect lifetime value?
+  - `H3` Downsell offers (3 core types)
+  - `H3` Continuity offers (3 core types)
+  - `H2` In what order should you build a money model?
+  - `H2` Worksheet: Map Your One-Page Money Model
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the $100M Money Models summary
+  - `H3` How many offer types are in Alex Hormozi's $100M Money Models course?
+  - `H3` What is the difference between a good money model and a $100M money model?
+  - `H3` Do I need to use all 15 core offer types + 1 bonus in my business?
+  - `H3` Why were 'pick your price' and 'freemium' left out of the course?
+  - `H3` How does $100M Money Models relate to $100M Offers and $100M Leads?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` The $100M book trilogy in context
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/upsell-offers` — Upsell Strategy: Maximize 30-Day Profit Per Customer
+- **URL:** https://www.acquisition.com/training/money/upsell-offers
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Upsell Offers
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is an upsell offer in a money model?
+  - `H2` Key points from this lesson
+  - `H2` Why do upsells make up the majority of profit?
+  - `H2` What can you offer as an upsell?
+  - `H2` Why do upsells fail, and which four models come next?
+  - `H2` Worksheet: Sketch Your First Upsell Map
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about upsell strategy
+  - `H3` When should I present an upsell offer after the first purchase?
+  - `H3` Do upsells have to outsell my front-end offer in unit volume?
+  - `H3` What are the three types of upsell offers?
+  - `H3` Can upsell offer structures also be used on the front end?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` From attraction offers to step-two upsells
+  - `H3` Why solving one problem creates the next
+  - `H3` Burger, fries, and soda profit math
+  - `H3` Three reasons upsell offers fail
+  - `H3` What to sell and the 4-offer lineup
+  - `H2` Related free training
+  - `H2` Next: Classic Upsell
+  - `H2` Work on your business with the Acquisition.com team.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/waived-fee` — Waived Setup Fee Offers: Structure Annual Commitments
+- **URL:** https://www.acquisition.com/training/money/waived-fee
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Waived Fee
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a waived setup fee offer?
+  - `H2` Key points from this lesson
+  - `H2` Comparing waived fee offer structures ($1,000/month example)
+  - `H2` How does a waived setup fee offer work?
+  - `H2` What variables and formats can you combine?
+  - `H3` 1. Clean waived fee with commitment
+  - `H3` 2. Accrued monthly rate-difference option
+  - `H3` 3. Tuning fee size for retention versus cash
+  - `H2` How should you present, justify, and disclose the fee?
+  - `H2` When does a waived fee fit, and what are the limits?
+  - `H2` Worksheet: Design Your Waived Setup Fee Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about waived setup fees
+  - `H3` How big should a waived setup fee be compared to the monthly price?
+  - `H3` How long should the commitment period be?
+  - `H3` Does the customer still owe the setup fee if they cancel after finishing the term?
+  - `H3` What is the difference between a waived fee and billing the rate difference?
+  - `H3` Are early-termination or waived setup fees enforceable everywhere?
+  - `H3` What if many customers try to cancel before their year ends?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Where waived fee fits in continuity
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/money/win-your-money-back` — Win Your Money Back Offer: Structure, Rules, and Upsells
+- **URL:** https://www.acquisition.com/training/money/win-your-money-back
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Money Models Course
+  - `H2` Win Your Money Back
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is a win your money back offer?
+  - `H2` Key points from this lesson
+  - `H2` Three win your money back structures compared
+  - `H2` Where did this offer come from, and which businesses fit it?
+  - `H2` How do you write effective refund criteria?
+  - `H2` How do store credit math and midpoint upsells work?
+  - `H2` How should you handle guarantees, refunds, and compliance?
+  - `H2` Worksheet: Draft Your Win Your Money Back Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about win your money back offers
+  - `H3` Do businesses make money from customers who fail the challenge?
+  - `H3` Should I require results, actions, or both?
+  - `H3` Why avoid giving free upfront months when applying store credit?
+  - `H3` When should I offer the 'everyone is a winner' upgrade?
+  - `H3` Can I legally advertise a win your money back offer as 'free'?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Origin Story of the Offer
+  - `H3` Three Win Your Money Back Models
+  - `H3` Onboarding and Midpoint Conversion Math
+  - `H3` Industry Fit and Business Examples
+  - `H3` Pricing the Backend for Credit
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers` — $100M Offers Course: Start Here to Build Better Offers
+- **URL:** https://www.acquisition.com/training/offers
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers10` — How to Name a Product: The MAGIC Naming Formula
+- **URL:** https://www.acquisition.com/training/offers10
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Naming Products
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the MAGIC formula for naming offers?
+  - `H2` Key points from this lesson
+  - `H2` Six-step order for refreshing fatigued promotions
+  - `H2` Why do strong offers fail without clear naming?
+  - `H2` What are the five parts of the MAGIC naming formula?
+  - `H2` How should you frame time intervals for programs and bonuses?
+  - `H2` How do you refresh fatigued promotions without rebuilding your business?
+  - `H2` Worksheet: Name your offer and plan low-drag refreshes
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about naming offers with MAGIC
+  - `H3` Do I have to include all five MAGIC letters in every offer name?
+  - `H3` Should every product I sell use the MAGIC naming formula?
+  - `H3` How should I set time intervals for bonuses versus core programs?
+  - `H3` Why does Alex avoid 10% or 20% discounts when refreshing promotions?
+  - `H3` What should I change first when my local ads stop working?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course Recap and Naming Goal
+  - `H3` Three Reasons Offers Get Ignored
+  - `H3` Fitness Example and Perceived Wallets
+  - `H3` The MAGIC Naming Formula Breakdown
+  - `H3` Wellness Offer Naming Examples
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers2` — How to Pick a Market Niche: Find a Starving Crowd
+- **URL:** https://www.acquisition.com/training/offers2
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Picking Markets
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you pick a profitable market niche?
+  - `H2` Key points from this lesson
+  - `H2` Four variables for picking a market
+  - `H2` Why does your market matter more than your offer or persuasion?
+  - `H2` What four variables prove you have a starving crowd?
+  - `H2` How do you turn health, wealth, or relationships into a sub-market?
+  - `H2` How can niching down lift pricing on the same core product?
+  - `H2` Worksheet: Pick and Niche Your Market
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about picking a market
+  - `H3` Do I need a booming market like COVID-era masks to succeed?
+  - `H3` Can you ever sell to an unemployed or low-budget audience?
+  - `H3` Where do IT services or executive communication coaching fit among the three markets?
+  - `H3` Will niching down shrink my audience too much?
+  - `H3` How do I know if my current market is shrinking?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course intro and starving crowd overview
+  - `H3` Three levers: market, offer, persuasion
+  - `H3` Variables one and two: pain and money
+  - `H3` Variable three: easy buyer targeting
+  - `H3` Variable four: growing versus shrinking markets
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers3` — Value-Based Pricing: How to Charge What It's Worth
+- **URL:** https://www.acquisition.com/training/offers3
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Charge What It's Worth - Pricing
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How should you price your offer?
+  - `H2` Key points from this lesson
+  - `H2` Commodity price cutting versus premium value pricing
+  - `H2` What is the price-to-value discrepancy, and why do buyers leave?
+  - `H2` Why does copying competitor pricing push margins toward zero?
+  - `H2` How do higher prices improve results for both clients and your team?
+  - `H2` How does price change perceived quality before a customer buys?
+  - `H2` Worksheet: Audit and Reset Your Offer Price
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about offer pricing
+  - `H3` Should I just double my price without changing anything?
+  - `H3` How do I know if a buyer is only shopping on price?
+  - `H3` What if my product is a DIY or coaching service where clients do the work?
+  - `H3` Why not drop prices temporarily to get more clients in the door?
+  - `H3` Can every industry raise prices 5% to 6% every year like See's Candies?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course context and why pricing matters
+  - `H3` Understanding the price-to-value discrepancy
+  - `H3` Lowering price versus raising value
+  - `H3` The $50,000 burger perspective shift
+  - `H3` The more-for-less commodity pricing trap
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers4` — Hormozi Value Equation: 4 Levers for Stronger Offers
+- **URL:** https://www.acquisition.com/training/offers4
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` The Value Equation
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the Value Equation?
+  - `H2` Key points from this lesson
+  - `H2` The four variables of the Value Equation
+  - `H2` How does the Value Equation work?
+  - `H2` How do you increase dream outcome and perceived likelihood?
+  - `H3` 1. Dream Outcome: solve a meaningful gap
+  - `H3` 2. Perceived Likelihood of Achievement: lower perceived risk
+  - `H2` How do you cut time delay, effort, and sacrifice?
+  - `H3` 3. Time Delay: compress initial and final waits
+  - `H3` 4. Effort and Sacrifice: strip away friction and sweat
+  - `H2` Why do two offers with the same outcome sell at very different prices?
+  - `H2` Why should you push the bottom of the equation toward zero?
+  - `H2` Value Equation Offer Test Planner
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Value Equation
+  - `H3` What is the exact formula for Alex Hormozi's Value Equation?
+  - `H3` Which part of the Value Equation should you improve first?
+  - `H3` Do I need a completely unique product to build a high-value offer?
+  - `H3` What if my product delivers great results, yet prospects still hesitate?
+  - `H3` How can I lower Time Delay if the final result takes months?
+  - `H3` Does driving the bottom of the equation to zero guarantee higher prices?
+  - `H3` Acquisition.com Dictionary
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers5` — Grand Slam Offer Pt 1: Map Problems to Solutions
+- **URL:** https://www.acquisition.com/training/offers5
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` The Offer Creation Part 1
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you start building a Grand Slam Offer?
+  - `H2` Key points from this lesson
+  - `H2` Reversing the Value Equation on one customer step
+  - `H2` Why do offers fail to convert before fulfillment starts?
+  - `H2` How do you define a specific dream outcome?
+  - `H2` How do you list every perceived problem along the journey?
+  - `H2` How do you turn every problem into a solution set?
+  - `H2` Worksheet: Build Your Problem-to-Solution Map
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about Offer Creation Pt 1
+  - `H3` Why should I list perceived problems instead of only actual problems?
+  - `H3` How many problems should I list when designing an offer?
+  - `H3` Do I need to turn every problem into a separate product feature?
+  - `H3` What if I have not personally solved my target market's problem before?
+  - `H3` How should I handle bold timeframes or 'without risk' phrasing in my outcome statement?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Introduction and portfolio context
+  - `H3` Why offers fail to solve real problems
+  - `H3` Step 1: Identify the dream outcome
+  - `H3` Solving problems you already fixed yourself
+  - `H3` Articulating a clear outcome example
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers6` — How to Create an Irresistible Offer: Trim and Stack
+- **URL:** https://www.acquisition.com/training/offers6
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` The Offer Creation Part 2
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is the Trim and Stack offer framework?
+  - `H2` Key points from this lesson
+  - `H2` Trim and Stack: The Four Value-to-Cost Quadrants
+  - `H2` Where should you start on the sales-to-fulfillment continuum?
+  - `H2` How does the Delivery Cube expand your solution options?
+  - `H3` One problem across three attention levels
+  - `H2` How do you trim and stack solutions without bloating delivery?
+  - `H2` What gross margin should a service offer target?
+  - `H2` Worksheet: Trim and Stack Your Core Offer
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about trimming and stacking offers
+  - `H3` Should a new business start with a scalable do-it-yourself course?
+  - `H3` Why remove low-value deliverables if they cost almost nothing to include?
+  - `H3` How many high-cost items belong in one core offer stack?
+  - `H3` What counts as direct cost when calculating the 80% gross margin rule?
+  - `H3` Does the 80% gross margin benchmark apply to physical products?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why Margin and Value Matter
+  - `H3` The Sales-to-Fulfillment Continuum
+  - `H3` Top-Down Positioning: The Tesla Pyramid
+  - `H3` Create Flow Before Adding Friction
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers7` — How to Create Offer Bonuses That Increase Conversions
+- **URL:** https://www.acquisition.com/training/offers7
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Bonuses: How to Stack Offer Value Without Discounting Structure, name, and pitch bonuses that solve obstacles and protect your price.
+  - `H2` $100M Offers Course
+  - `H2` Bonus Creation
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you create offer bonuses that drive conversions?
+  - `H2` Key points from this lesson
+  - `H2` The 9 Rules for Creating and Presenting Offer Bonuses
+  - `H2` Why do bonuses outperform discounts when closing sales?
+  - `H2` How should you format and pitch each bonus?
+  - `H2` How do you layer scarcity and urgency onto bonuses?
+  - `H2` How do you bundle other people's products for extra profit?
+  - `H3` Coaching business case study
+  - `H2` Worksheet: Build Your High-Value Bonus Stack
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about offer bonuses
+  - `H3` Should bonus value really be higher than the core offer price?
+  - `H3` Do I have to create brand-new deliverables to offer bonuses?
+  - `H3` Should sales reps show every bonus to every prospect?
+  - `H3` What is the difference between bonus scarcity and bonus urgency?
+  - `H3` Do I need all four partner bonus checkboxes on every vendor deal?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why Bonuses Close Sales Today
+  - `H3` Price Anchors and Concession Stacking
+  - `H3` Unbundling Core Offers Into Bonuses
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers8` — Money-Back Guarantee Examples: 4 Ways to Reverse Risk
+- **URL:** https://www.acquisition.com/training/offers8
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Guarantee Creation
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What are the main types of business guarantees?
+  - `H2` Key points from this lesson
+  - `H2` The Four Business Guarantee Types Compared
+  - `H2` How do unconditional guarantees frame a specific refundable fee under stated terms?
+  - `H3` Evaluate refunds with net-sales math
+  - `H2` What are 10 conditional business guarantee examples?
+  - `H2` When should you use an anti-guarantee or performance guarantee?
+  - `H2` How do you name and stack guarantees for better retention?
+  - `H3` Stacking guarantees and future pacing
+  - `H2` Worksheet: Draft and Stress-Test Your Guarantee
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about business guarantees
+  - `H3` Won't a money-back guarantee trigger a wave of refund abusers?
+  - `H3` Do I have to include an unconditional guarantee on every single sale?
+  - `H3` How do I choose fair conditions for a conditional guarantee?
+  - `H3` Can I combine multiple guarantees in a single offer?
+  - `H3` Should a lawyer review my guarantee before I run ads or publish it?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Why Risk Reversal Drives Sales
+  - `H3` Four Core Types of Guarantees
+  - `H3` Owning Your Guarantee Position Boldly
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offers9` — Scarcity and Urgency in Marketing: Ethical Offer Caps
+- **URL:** https://www.acquisition.com/training/offers9
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` $100M Offers Course
+  - `H2` Scarcity & Urgency
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What are scarcity and urgency in marketing?
+  - `H2` Key points from this lesson
+  - `H2` Seven ways to add urgency and scarcity
+  - `H2` Why do scarcity and urgency matter for offers?
+  - `H2` How do you build four types of ethical urgency?
+  - `H2` How do you apply three types of scarcity?
+  - `H2` How do luxury brands and service businesses cap supply?
+  - `H2` Worksheet: Define your real scarcity and urgency limits
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about scarcity and urgency
+  - `H3` What is the difference between scarcity and urgency?
+  - `H3` How do I use scarcity if I sell a service with no physical inventory?
+  - `H3` Can I use a recurring seasonal promo or fake countdown timer?
+  - `H3` What if I want to rotate bonuses across a small local audience?
+  - `H3` How does a total client cap help with customer retention?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` Course Recap and Lesson Goal
+  - `H3` Urgency vs. Scarcity Basics
+  - `H3` Four Types of Ethical Urgency
+  - `H3` Rolling Cohorts for Weekly Starts
+  - `H3` Rolling Seasonal Promotions
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/offersfreebonus` — Free Bonus - $100M Offers Course - Alex Hormozi
+- **URL:** https://www.acquisition.com/training/offersfreebonus
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Free Bonus The $100M Offers Course with Alex Hormozi
+  - `H2` $100M Offers Course
+  - `H2` Free Bonus
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/optimize` — Business Optimization at 20-49 Employees | Stage 6: Optimize
+- **URL:** https://www.acquisition.com/training/optimize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Optimize
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` What is business optimization for a company with 20 to 49 employees?
+  - `H2` Key points from the Optimize lesson
+  - `H2` What to fix in each business function at the Optimize stage
+  - `H2` How do you decide which problem to fix first?
+  - `H3` Remove features that customers don't value
+  - `H2` How does the ad assembly process work?
+  - `H3` Where to find hooks, from most to least likely to work
+  - `H3` Five themes for the middle of the ad
+  - `H2` How do you find why customers leave and what makes them stay?
+  - `H3` The five Ms of activation
+  - `H2` How do you hire higher-level talent and select benefits?
+  - `H3` How to select benefits: five steps
+  - `H2` How do you make decisions with data and not with intuition?
+  - `H3` Collections and vendor payments
+  - `H2` Worksheet: choose the one problem to fix first
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Optimize stage
+  - `H3` How do you optimize a business with 20 to 49 employees?
+  - `H3` How do you train a sales team at this stage?
+  - `H3` How often should you coach a new sales rep?
+  - `H3` What are the five basic cybersecurity protocols for a team of 20 to 49?
+  - `H3` How should you structure pay for managers and directors?
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/prioritize` — Niche Down to Your Best Customers | Stage 4: Prioritize
+- **URL:** https://www.acquisition.com/training/prioritize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Prioritize
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you niche down a business with 5 to 9 employees?
+  - `H2` Key points from the Prioritize lesson
+  - `H2` What to fix in each business function at the Prioritize stage
+  - `H2` How to niche down: find your best 20% of customers
+  - `H2` How do you set a price when you niche down?
+  - `H2` How do you get qualified leads to book a call and show up?
+  - `H3` Marketing: four changes
+  - `H3` Sales: lead nurture steps
+  - `H2` Which KPIs does a small business track at this stage?
+  - `H3` Sales KPIs
+  - `H3` Customer KPIs
+  - `H2` How do you manage employees when the team is 5 to 9 people?
+  - `H3` Shared tools
+  - `H3` A two-step interview
+  - `H3` Employee handbook
+  - `H3` Finance and insurance
+  - `H2` Worksheet: find your best customers and write your niche
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Prioritize stage
+  - `H3` What does niche down mean?
+  - `H3` How can I find a niche for my business?
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/productize` — Increase Customer Lifetime Value | Stage 5: Productize
+- **URL:** https://www.acquisition.com/training/productize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Productize
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you increase customer lifetime value at 10 to 19 employees?
+  - `H2` Key points from the Productize lesson
+  - `H2` What to fix in each business function at the Productize stage
+  - `H2` What second product should you upsell to existing customers?
+  - `H2` How does a second product change your LTV to CAC ratio?
+  - `H3` Score each lead on three things
+  - `H3` Our rough order for split tests
+  - `H2` How do you make sure that sales sets the right expectations?
+  - `H3` Put the repeated pitch into a sales aid
+  - `H3` Review game tape with the five A's
+  - `H3` Track results for each sales rep
+  - `H2` When should you offer the next product to a customer?
+  - `H2` How do you promote, recruit, and fire people at this stage?
+  - `H3` Test a promotion first
+  - `H3` Pay employees for referrals
+  - `H3` Fire with a process
+  - `H2` Worksheet: select your second product and plan when to offer it
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Productize stage
+  - `H3` How do I reduce customer churn at this stage?
+  - `H3` What is a good LTV to CAC ratio?
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/scalingstart` — $100M Scaling Roadmap: Free Course by Alex Hormozi
+- **URL:** https://www.acquisition.com/training/scalingstart
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` The $100M Scaling Roadmap: Start Here Our free course on scaling. Find your stage by team size and see what to fix next.
+  - `H2` The Scaling Roadmap
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/specialize` — Build Specialized Teams at 100–249 Employees | Specialize
+- **URL:** https://www.acquisition.com/training/specialize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Specialize
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you build specialized teams at 100 to 249 employees?
+  - `H2` Key points from the Specialize lesson
+  - `H2` What to fix in each business function at the Specialize stage
+  - `H2` What does it mean to specialize at this stage?
+  - `H2` How do you decide which product features to keep?
+  - `H2` How do you route the best leads to the best closers?
+  - `H2` When does each department need its own software and IT staff?
+  - `H2` How do you keep hiring and culture standards consistent?
+  - `H3` Keep the values visible after the hire
+  - `H2` Worksheet: choose where your company must specialize first
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Specialize stage
+  - `H3` Why is job specialization needed?
+  - `H3` How do you keep a brand consistent as the company grows?
+  - `H3` What free value should a company give to grow its brand?
+  - `H3` How do you manage customers who buy more than one product?
+  - `H3` How does a president keep track of performance across many teams?
+  - `H3` What does the founder review in finance each month?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+  - `H3` The Specialize stage and your role
+  - `H3` Product: improve through deletion
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/stabilize` — Hire Your First Employees: Job Ads, Resumes | Stabilize
+- **URL:** https://www.acquisition.com/training/stabilize
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` The Scaling Roadmap
+  - `H2` Stabilize
+  - `H3` RELEVANT RESOURCES
+  - `H2` Meet the Acquisition.com Team for a private workshop in Vegas.
+  - `H2` How do you hire your first employee?
+  - `H2` Key points from the Stabilize lesson
+  - `H2` What to fix in each business function at the Stabilize stage
+  - `H2` How do you write a job description for your first hire?
+  - `H2` How do you review resumes and select the right first employees?
+  - `H2` What do you fix first when volume creates cracks?
+  - `H2` How do you sell to leads who are colder than your first customers?
+  - `H3` The nurture email structure
+  - `H3` Basic qualifications
+  - `H2` How do you onboard new customers so they do not feel lost?
+  - `H2` Worksheet: write the job description and resume criteria for your first hire
+  - `H2` Chapters in this lesson
+  - `H2` Common questions about the Stabilize stage
+  - `H3` When should you hire your first employee?
+  - `H3` How do you handle payroll for your first employees?
+  - `H3` What changes for payroll when your employees work in different states?
+  - `H3` How do you make sure customers get billed and pay?
+  - `H3` How do you make sure your own bills get paid?
+  - `H3` What should a basic sales pipeline track?
+  - `H3` Acquisition.com Dictionary
+  - `H2` Full transcript
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-doodles/worksheet-clipboard.webp` — Size: 160×176
+  - `/images/training-doodles/next-lesson-door.webp` — Size: 260×140
+  - `/images/training-doodles/workshop-alex.webp` — Size: 460×241
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealth-equity-rich` — Equity Rich | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealth-equity-rich
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Equity Rich
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealth-margin` — Margin | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealth-margin
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Margin
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealth-net-financial-assets` — Net Financial Assets | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealth-net-financial-assets
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Net Financial Assets
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealth-optionality` — Optionality | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealth-optionality
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Optionality
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealth-your-terms` — Your Terms | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealth-your-terms
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Your Terms
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+### `/training/wealthstart` — Start Here | The Wealth Roadmap | Acquisition.com
+- **URL:** https://www.acquisition.com/training/wealthstart
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Start Here
+  - `H3` Build your wealth plan live with Sharran
+- **Images / Photos Needed:**
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6aa9882bf51fa678d4b02755_acq-wordmark-white.png` — Alt: "Acquisition.com"
+  - `https://cdn.prod.website-files.com/6a95cace81e69394f2234720/6acd22292fee3697b6ff3f54_ww-sharran-blue.webp` — Alt: "Sharran Srivatsaa"
+- **Videos / Embeds Needed:** None
+
+## 5. Books & Audiobooks Pages
+
+### `/audiobooks` — Free $100m Audiobooks
+- **URL:** https://www.acquisition.com/audiobooks
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` Where Should I Send Your Free Audiobooks?
+  - `H1` Get Your Free $100m Book Bundle Audiobooks
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "ACQ_Web_Global-NavLogo 3" • Size: 717×67
+  - `https://www.acquisition.com/hs-fs/hubfs/books.png` — Alt: "books" • Size: 452×340
+- **Videos / Embeds Needed:** None
+
+### `/books` — Alex Hormozi Books: The $100M Series | Acquisition.com
+- **URL:** https://www.acquisition.com/books
+- **Media Count:** **7 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` THE $100M BOOK SERIES
+  - `H2` $100M Offers
+  - `H2` $100M Leads
+  - `H2` $100M Money Models
+  - `H2` Get the audiobooks free
+  - `H2` Acquisition.com Workshops
+  - `H2` Alex Hormozi
+  - `H2` FAQs
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/books/alex-hormozi-100m-offers-book-cover.webp` — Alt: "$100M Offers book cover by Alex Hormozi" • Size: 900×1406
+  - `/images/pages/books/alex-hormozi-100m-leads-book-cover.webp` — Alt: "$100M Leads book cover by Alex Hormozi" • Size: 900×1406
+  - `/images/pages/books/alex-hormozi-100m-money-models-book-cover.webp` — Alt: "$100M Money Models book cover by Alex Hormozi" • Size: 900×1406
+  - `/images/pages/training/redone1.webp` — Alt: "Acquisition.com Workshop in Las Vegas" • Size: 781×800
+  - `/images/pages/books/alexphoto-1.jpg` — Alt: "Alex Hormozi" • Size: 400×400
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/leads-audiobook` — Start Here
+- **URL:** https://www.acquisition.com/leads-audiobook
+- **Media Count:** **1 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` Recap
+  - `H3` &nbsp;** Business Owners **&nbsp;
+  - `H2` Meet the Acquisition.com Team for a&nbsp;private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "ACQ_Web_Global-NavLogo 3" • Size: 717×67
+- **Videos / Embeds Needed:** None
+
+### `/offers-audiobook` — Start Here
+- **URL:** https://www.acquisition.com/offers-audiobook
+- **Media Count:** **1 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` Audiobook
+  - `H3` &nbsp;** Business Owners **&nbsp;
+  - `H2` Meet the Acquisition.com Team for a&nbsp;private workshop in Vegas.
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "ACQ_Web_Global-NavLogo 3" • Size: 717×67
+- **Videos / Embeds Needed:** None
+
+## 6. Guides & Articles Pages
+
+### `/guides` — Guides & Tools | Acquisition.com
+- **URL:** https://www.acquisition.com/guides
+- **Media Count:** **34 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Guides & Tools
+  - `H2` Owners after two days at the Scaling Workshop
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/thumbs/how-to-grow-a-business.jpg` — Size: 1536×864
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 24×24
+  - `/guides/assets/thumbs/hiring-strategies.jpg` — Size: 1536×864
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 24×24
+  - `/guides/assets/thumbs/buy-borrow-die.jpg` — Size: 1536×864
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 24×24
+  - `/guides/assets/downloads/scaling-roadmap.jpg` — Size: 1280×720
+  - `/guides/assets/thumbs/how-to-close-a-sale.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-build-business-systems.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-buy-a-business-with-no-money.jpg` — Size: 1536×864
+  - `/guides/assets/downloads/leila-frameworks.jpg` — Size: 1280×720
+  - `/guides/assets/thumbs/ai-for-small-business.jpg` — Size: 1536×864
+  - `/images/pages/workshop/Workshop-1.webp` — Size: 1098×732
+  - `/guides/assets/thumbs/how-to-fire-an-employee.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/financial-freedom-milestones.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-build-a-sales-team.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/decision-making-framework.jpg` — Size: 1536×864
+  - `/guides/assets/downloads/wealth-roadmap.jpg` — Size: 1280×720
+  - `/guides/assets/thumbs/generational-wealth.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/small-business-marketing-strategy.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-be-a-better-leader.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-build-wealth.jpg` — Size: 1536×864
+  - `/guides/assets/offers/sharran-on-stage.webp` — Size: 1200×800
+  - `/guides/assets/thumbs/customer-retention-strategies.jpg` — Size: 1536×864
+  - `/guides/assets/downloads/vibe-editing.jpg` — Size: 1280×720
+  - `/guides/assets/thumbs/how-to-handle-angry-customers.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/passive-income-strategies.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/how-to-build-a-personal-brand.jpg` — Size: 1536×864
+  - `/guides/assets/thumbs/founder-burnout.jpg` — Size: 1536×864
+  - `/guides/assets/downloads/sales-ai-skills.jpg` — Size: 1280×720
+  - `/guides/assets/thumbs/small-business-tax-strategies.jpg` — Size: 1536×864
+  - `/images/pages/workshop/img-2_68b8c443878ab.webp` — Size: 636×426
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/guides/ai-for-small-business` — AI for Small Business: Playbook & ROI | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/ai-for-small-business
+- **Media Count:** **11 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to use AI in your business without becoming a tech company
+  - `H2` Short answer
+  - `H2` Treat AI like the internet, not a new business model
+  - `H2` Why Cloud-to-Dirt knowledge beats handing AI off to tech
+  - `H2` Stop comparing half-built AI to 10-year human systems
+  - `H2` Automate one workflow click-to-close (and keep real proof)
+  - `H2` Real small-business AI workflows by department
+  - `H3` Explore ACQ AI
+  - `H2` One-Workflow AI Automation Brief
+  - `H2` Small-Business AI Rollout Checklist
+  - `H3` 1. Pick the Right First Workflow
+  - `H3` 2. Build, Consent & Train Fairly
+  - `H3` 3. Measure & Expand Across Departments
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/ai-for-small-business.jpg` — Size: 1280×720
+  - `/guides/assets/posters/ai-for-small-business.jpg` — Alt: "Alex Hormozi speaking directly to camera explaining how small businesses should use AI" • Size: 1280×720
+  - `/guides/assets/doodles/aibiz-four-outcomes.jpg` — Alt: "Hand-drawn 2x2 grid reading Customers Don't Care About AI, They Care About: Better, Cheaper, Faster, Less Risky" • Size: 1264×848
+  - `/guides/assets/stills/aibiz-2-365s.jpg` — Alt: "Alex Hormozi explaining why customers care about outcomes rather than tools" • Size: 1600×900
+  - `/guides/assets/doodles/aibiz-cloud-to-dirt.jpg` — Alt: "Hand-drawn vertical stack diagram showing Cloud (Strategy, People, Marketing) connected down to Dirt (APIs, Workflows, Execution) with Business Acumen overlaid on Technical Acumen" • Size: 1264×848
+  - `/guides/assets/stills/aibiz-1-85s.jpg` — Alt: "Alex Hormozi defining Cloud-to-Dirt vertical integration of business and technical knowledge" • Size: 1600×900
+  - `/guides/assets/stills/aibiz-3-565s.jpg` — Alt: "Alex Hormozi breaking intuition down into observable behaviors that can be automated" • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/fr78adfAnuA?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/fr78adfAnuA
+  - Video Link/Embed: https://www.youtube.com/watch?v=fr78adfAnuA
+
+### `/guides/buy-borrow-die` — Buy, Borrow, Die: How It Works & Risks | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/buy-borrow-die
+- **Media Count:** **11 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How Buy, Borrow, Die works (and the risks that can break it)
+  - `H2` Short answer
+  - `H2` Step 1: Buy assets lenders actually accept as collateral
+  - `H2` Step 2: Borrow against collateral instead of selling
+  - `H2` How my family used policy loans on a land deal
+  - `H2` The three risks that break this strategy
+  - `H2` Step 3: Estate transfer, basis reset, and debt payoff
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` Questions to Bring to Your CPA, Estate Attorney, and Private Banker
+  - `H2` Buy, Borrow, Die Preparation Checklist
+  - `H3` 1. Inventory Existing Accounts & Debts
+  - `H3` 2. Obtain Written Borrowing & Policy Terms
+  - `H3` 3. Verify Tax & Estate Mechanics With Professionals
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/buy-borrow-die.jpg` — Size: 1280×720
+  - `/guides/assets/posters/buy-borrow-die.jpg` — Alt: "Sharran Srivatsaa speaking at a studio desk explaining Buy, Borrow, Die mechanics" • Size: 1280×720
+  - `/guides/assets/doodles/bbd-legacy-loop.jpg` — Alt: "Hand-drawn Legacy Loop diagram showing 1. Buy eligible assets, 2. Borrow loan proceeds while assets stay invested, and 3. Estate basis reset and debt settled" • Size: 1200×800
+  - `/guides/assets/stills/bbd-1-190s.jpg` — Alt: "On-screen slide showing Sharran Srivatsaa's 3-step Legacy Loop cycle" • Size: 1600×900
+  - `/guides/assets/stills/bbd-2-320s.jpg` — Alt: "Sharran Srivatsaa at a studio desk explaining why bona fide loan draws are not taxed as income" • Size: 1600×900
+  - `/guides/assets/stills/bbd-3-645s.jpg` — Alt: "On-screen chart titled How to Transfer Your Wealth showing a $35K cost basis growing to $100K ($65K profit)" • Size: 1600×900
+  - `/guides/assets/doodles/bbd-stepup-basis.jpg` — Alt: "Hand-drawn comparison showing Lifetime Sale ($35K basis to $100K value, $65K taxable gain) versus Hold Until Death (basis resets to $100K, $0 capital gain on $100K sale, with separate estate debt settlement note)" • Size: 1200×800
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/9EF3R3JR5Wk?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/9EF3R3JR5Wk
+  - Video Link/Embed: https://www.youtube.com/watch?v=9EF3R3JR5Wk
+
+### `/guides/customer-retention-strategies` — Customer Retention Strategies Playbook | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/customer-retention-strategies
+- **Media Count:** **11 images** | **1 videos/embeds**
+- **Sections on Page:**
+  - `H1` Customer retention strategies to keep buyers longer
+  - `H2` Short answer
+  - `H2` Think of churn like a leaky bucket
+  - `H3` Look at churn by month since signup
+  - `H2` Ask why people leave and why longtime members stay
+  - `H2` What would members actually miss?
+  - `H2` Move the ladder to day one and design for the extremes
+  - `H2` Price on evidence, add an annual plan, and build 10 regulars
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Retention & growth ceiling calculator
+  - `H2` 16-Point Retention Audit
+  - `H3` Numbers & Feedback
+  - `H3` Subtraction & Overwhelm
+  - `H3` Day 1 & Owner Habits
+  - `H3` Pricing, Standards & Connections
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source recordings
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/customer-retention-strategies.jpg` — Size: 1280×720
+  - `/guides/assets/posters/customer-retention-strategies.jpg` — Alt: "Alex Hormozi speaking at the studio desk in How to Get Your Customers to Stay FOREVER" • Size: 1280×720
+  - `/guides/assets/doodles/retention-leaky-bucket.webp` — Alt: "Hand-drawn leaky bucket diagram showing new customers pouring in, churn leaking out, and a growth ceiling until leaks are fixed." • Size: 1100×738
+  - `/guides/assets/doodles/cohort-churn-doodle.webp` — Alt: "Hand-drawn cohort retention curve showing steep churn in months 1 to 3, dropping roughly in half at day 90, and flattening around 2% by month 6." • Size: 1100×738
+  - `/guides/assets/stills/retention-studio.jpg` — Alt: "Alex Hormozi gesturing at the studio desk while explaining why adding unused features increases customer churn." • Size: 1600×900
+  - `/guides/assets/doodles/retention-snakes-ladders.webp` — Alt: "Hand-drawn Snakes and Ladders timeline showing a fast win ladder on day one and friction snakes crossed out before day 90." • Size: 1100×738
+  - `/guides/assets/stills/retention-direct.jpg` — Alt: "Alex Hormozi speaking directly to camera about what real compounding growth looks like on a retention curve." • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/embed/-j8_YCWZ05Q
+
+### `/guides/decision-making-framework` — Decision Making Framework: 4 Multipliers | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/decision-making-framework
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to make faster, better business decisions with my 4-multiplier framework
+  - `H2` Short answer
+  - `H2` Why decision-making creates more leverage than doing tasks yourself
+  - `H2` The four multipliers: reach, repetition, duration, and reversibility
+  - `H2` Skill 1: Create options beyond either/or choices
+  - `H2` Skill 2: Set deadlines and batch decisions out of execution mode
+  - `H2` Skill 3: Step outside emotion and cut sunk-cost traps
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Decision Speed & Delegation Picker
+  - `H3` Delegate Now (Low leverage, easy to reverse)
+  - `H3` Test Fast (High leverage, easy to reverse)
+  - `H3` Standardize Once (Low leverage, hard to reverse)
+  - `H3` Schedule Deep Block (High leverage, hard to reverse)
+  - `H3` Special case: Precedent-setting call
+  - `H3` Special case: Stuck on sunk cost
+  - `H2` Executive Decision-Making Checklist
+  - `H3` 1. Weigh the Four Dimensions
+  - `H3` 2. Expand Options & Set a Deadline
+  - `H3` 3. Check Objectivity & Close the Loop
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/decision-making-framework.jpg` — Size: 1280×720
+  - `/guides/assets/posters/decision-making-framework.jpg` — Alt: "Leila Hormozi on the Build podcast explaining her four-multiplier decision making framework" • Size: 1280×720
+  - `/guides/assets/doodles/decide-speed-matrix.jpg` — Alt: "Hand-drawn qualitative 2x2 Decision Speed Matrix comparing Leverage (Reach, Repetition, Duration) against Reversibility across four actions: Test Fast, Schedule Deep Block, Delegate Now, and Standardize Once" • Size: 1200×800
+  - `/guides/assets/stills/decide-1-187s.jpg` — Alt: "Leila Hormozi explaining how repeatable decision frameworks scale across a leadership team" • Size: 1600×900
+  - `/guides/assets/stills/decide-2-616s.jpg` — Alt: "Leila Hormozi discussing reversibility and load-bearing leadership decisions" • Size: 1600×900
+  - `/guides/assets/stills/decide-3-1019s.jpg` — Alt: "Leila Hormozi emphasizing decision speed, deadlines, and self-trust under risk" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/KscKn4fS-rI?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/KscKn4fS-rI
+  - Video Link/Embed: https://www.youtube.com/watch?v=KscKn4fS-rI
+
+### `/guides/financial-freedom-milestones` — Financial Freedom: 5 Money Milestones | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/financial-freedom-milestones
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Financial freedom milestones: the 5-stage M.O.N.E.Y. framework
+  - `H2` Short answer
+  - `H2` Milestones 1 and 2: Margin and Optionality (building a transition fund)
+  - `H2` Milestone 3: Reaching $100,000 in net assets without lifestyle inflation
+  - `H2` Milestone 4: Equity rich, accredited investor rules, and private-deal risk
+  - `H2` Milestone 5: Living on Your Terms and sizing your monthly target
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` Map Your Milestone Numbers
+  - `H2` Money Milestones Planning Checklist
+  - `H3` 1. Lock Down Margin & Transition Liquidity
+  - `H3` 2. Track Net Financial Assets & Guard Against Lifestyle Creep
+  - `H3` 3. Evaluate Accreditation, Risk & Long-Term Expenses
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/financial-freedom-milestones.jpg` — Size: 1280×720
+  - `/guides/assets/posters/financial-freedom-milestones.jpg` — Alt: "Sharran Srivatsaa smiling in front of a green studio wall while explaining the five M.O.N.E.Y. financial freedom milestones" • Size: 1280×720
+  - `/guides/assets/doodles/freedom-money-staircase.jpg` — Alt: "Hand-drawn 5-step ascending M.O.N.E.Y. staircase diagram showing Margin, Optionality, Net Financial Assets, Equity Rich, and Your Terms" • Size: 1200×800
+  - `/guides/assets/stills/freedom-1-137s.jpg` — Alt: "On-screen dark graphic reading EMERGENCY FUND $1,000, which Sharran contrasts with a six-to-twelve-month transition fund" • Size: 1600×900
+  - `/guides/assets/stills/freedom-2-451s.jpg` — Alt: "Sharran Srivatsaa smiling and gesturing in front of a green studio wall while explaining how freezing living costs widens monthly margin" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/aetr9LovwE4?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/aetr9LovwE4
+  - Video Link/Embed: https://www.youtube.com/watch?v=aetr9LovwE4
+
+### `/guides/founder-burnout` — Founder Priorities, Ambition & Seasons | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/founder-burnout
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Founder priorities, ambition, and seasons: navigating growth trade-offs
+  - `H2` Short answer
+  - `H2` Push or pivot: the two-level constraint and alignment check
+  - `H2` Why priority guilt drains ambitious founders
+  - `H2` Why forcing short-term balance and certainty backfires
+  - `H2` Switch hats outside work and protect your support system
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Founder Priority, Constraint & Operating Frame Worksheet
+  - `H2` Founder Priority & Season Reset Checklist
+  - `H3` 1. Clarify Frame & Assess Bottlenecks
+  - `H3` 2. Simplify Priorities & Remove Overload
+  - `H3` 3. Protect Role Boundaries & Support Systems
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/founder-burnout.jpg` — Size: 1280×720
+  - `/guides/assets/posters/founder-burnout.jpg` — Alt: "Leila Hormozi smiling beside her podcast microphone in her studio during a Dear Leila Q&A on ambition, priorities, and seasons of growth" • Size: 1280×720
+  - `/guides/assets/stills/burnout-2-1182s.jpg` — Alt: "Leila Hormozi smiling at her studio microphone while explaining how founders align business models with their intended frame" • Size: 1600×900
+  - `/guides/assets/stills/burnout-1-359s.jpg` — Alt: "Leila Hormozi speaking at her studio desk beside her microphone on ambition, family time, and priority guilt" • Size: 1600×900
+  - `/guides/assets/stills/burnout-3-1953s.jpg` — Alt: "Leila Hormozi speaking thoughtfully beside her studio microphone during a Dear Leila Q&A" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/9SUB33ph1pw?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/9SUB33ph1pw
+  - Video Link/Embed: https://www.youtube.com/watch?v=9SUB33ph1pw
+
+### `/guides/generational-wealth` — Generational Wealth: 9 Systems to Build It | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/generational-wealth
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Generational wealth: the 9 systems that keep family fortunes alive
+  - `H2` Short answer
+  - `H2` Legal ownership structures: dynasty trusts, holding companies, and liquidity
+  - `H2` Family governance: constitutions, trust boards, and transfer restrictions
+  - `H2` Long-hold capital design and liquidity reserves
+  - `H2` Next-generation training: separating family habits from legal gifting
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` Family Governance & Estate-Counsel Prep Worksheet
+  - `H2` Generational Wealth Preparation Checklist
+  - `H3` 1. Map Ownership, Beneficiaries & Estate Exposure
+  - `H3` 2. Separate Cultural Governance From Binding Legal Agreements
+  - `H3` 3. Build Liquid Reserves & Next-Generation Skills
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/generational-wealth.jpg` — Size: 1280×720
+  - `/guides/assets/posters/generational-wealth.jpg` — Alt: "Sharran Srivatsaa seated at his studio desk explaining the nine systems behind generational wealth" • Size: 1280×720
+  - `/guides/assets/doodles/genwealth-three-rings.jpg` — Alt: "Hand-drawn concentric 3-layer Generational Wealth Architecture diagram placing Operating Asset inside Legal and Governance and Family Literacy and Values" • Size: 1200×800
+  - `/guides/assets/stills/genwealth-1-151s.jpg` — Alt: "On-screen graphic highlighting the quote Planning for it is really important against a dark background" • Size: 1600×900
+  - `/guides/assets/stills/genwealth-2-496s.jpg` — Alt: "Split screen showing Sharran Srivatsaa beside a hand-drawn Asset Board chart connecting Family, Independent, and Corporate Trustee members to Follow Agreements" • Size: 1600×900
+  - `/guides/assets/stills/genwealth-3-820s.jpg` — Alt: "Sharran Srivatsaa gesturing with a black marker at his studio desk while discussing long-term compounding" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/UMiAzkNEM4U?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/UMiAzkNEM4U
+  - Video Link/Embed: https://www.youtube.com/watch?v=UMiAzkNEM4U
+
+### `/guides/hiring-strategies` — 5 Hiring Strategies to Attract Top Talent | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/hiring-strategies
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` 5 hiring strategies to win top talent when you can't outbid big companies
+  - `H2` Short answer
+  - `H2` Why panic hiring fails and how a company-talent match works
+  - `H2` Strategy 1: Structure compensation around market value, upside, and clear milestones
+  - `H2` Strategy 2: Use benefits to prove your values (PTO, flexibility, and education)
+  - `H2` Strategy 3: Nail career-talent fit with visible development paths
+  - `H2` Strategy 4: Define your work environment clearly before you recruit
+  - `H2` Strategy 5: Audit external culture proof and separate mismatch from red flags
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Role EVP & Structured Hiring Brief Builder
+  - `H2` Hiring Strategy & EVP Action Checklist
+  - `H3` 1. Define Compensation & Benefits Clearly
+  - `H3` 2. Clarify Career Growth & Environment
+  - `H3` 3. Standardize Objective Selection & Legal Review
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/hiring-strategies.jpg` — Size: 1280×720
+  - `/guides/assets/posters/hiring-strategies.jpg` — Alt: "Leila Hormozi explaining employee value proposition benefits and hiring strategies for top talent" • Size: 1280×720
+  - `/guides/assets/stills/hiring-1-188s.jpg` — Alt: "Leila Hormozi breaking down compensation structures for attracting top talent" • Size: 1600×900
+  - `/guides/assets/stills/hiring-2-620s.jpg` — Alt: "Leila Hormozi detailing paid time off, flexibility, and ongoing education benefits" • Size: 1600×900
+  - `/guides/assets/stills/hiring-3-1025s.jpg` — Alt: "Leila Hormozi contrasting intense and lighthearted workplace environments" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/mDtlGNDGyuI?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/mDtlGNDGyuI
+  - Video Link/Embed: https://www.youtube.com/watch?v=mDtlGNDGyuI
+
+### `/guides/how-to-be-a-better-leader` — How to Be a Better Leader: 5 Habits | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-be-a-better-leader
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to be a better leader through five daily habits your team notices
+  - `H2` Short answer
+  - `H2` Action 1: Practice emotional regulation before anyone else reacts
+  - `H2` Action 2: Use sincere candor (critique behavior, never insult character)
+  - `H2` Action 3: Build trust through predictable honesty
+  - `H2` Action 4: Deliver plain-language clarity in third-grade terms
+  - `H2` Action 5: Model decentralized ownership by fixing problems you did not cause
+  - `H3` Get the free Scaling Roadmap
+  - `H2` 5-Habit Leadership Self-Audit
+  - `H2` Daily Leadership Habits Checklist
+  - `H3` 1. Stay Regulated & Communicate Candidly
+  - `H3` 2. Model Predictable Honesty & Plain-Language Clarity
+  - `H3` 3. Listen Clearly & Model Decentralized Ownership
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-be-a-better-leader.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-be-a-better-leader.jpg` — Alt: "Leila Hormozi breaking down five daily leadership habits that build team trust" • Size: 1280×720
+  - `/guides/assets/stills/leader-1-156s.jpg` — Alt: "Leila Hormozi seated in her studio gesturing calmly as she distinguishes emotional regulation from suppression" • Size: 1600×900
+  - `/guides/assets/stills/leader-2-513s.jpg` — Alt: "Leila Hormozi explaining why predictable honesty builds stronger trust than raw competence" • Size: 1600×900
+  - `/guides/assets/stills/leader-3-848s.jpg` — Alt: "Leila Hormozi explaining why clarity must be paired with decentralized team ownership" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/hT4ilfJVZeQ?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/hT4ilfJVZeQ
+  - Video Link/Embed: https://www.youtube.com/watch?v=hT4ilfJVZeQ
+
+### `/guides/how-to-build-a-personal-brand` — How to Build a Personal Brand in 3 Stages | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-build-a-personal-brand
+- **Media Count:** **12 images** | **1 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to build a personal brand from scratch
+  - `H2` Short answer
+  - `H2` Stage 1: Do epic sh*t first
+  - `H2` Know who you're going after before you pair
+  - `H2` Stage 2: Associate yourself with what your buyer likes
+  - `H2` Content is the trailer. Your product is the movie.
+  - `H2` Stage 3: Defend the belt
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Turn real work into your next post
+  - `H2` Personal Brand Checklist
+  - `H3` Stage 1: Proof & Work
+  - `H3` Stage 2: Market, Pairings & Product
+  - `H3` Stage 3: Staying Relevant
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source recordings
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-build-a-personal-brand.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-build-a-personal-brand.jpg` — Alt: "Alex Hormozi speaking at his desk in How I Would Build a Personal Brand in 2027" • Size: 1280×720
+  - `/guides/assets/stills/brand-decade.jpg` — Alt: "Alex Hormozi leaning forward at his desk explaining why real-world experience beats posting volume." • Size: 1600×900
+  - `/guides/assets/doodles/brand-three-stages.webp` — Alt: "Hand-drawn three-step staircase showing Stage 1 Do Epic Sh*t, Stage 2 Pair and Repeat, and Stage 3 Defend the Belt." • Size: 1100×738
+  - `/guides/assets/doodles/brand-market-fit.webp` — Alt: "Hand-drawn checklist titled Pick Your Market First: 1. Growing, 2. In Pain, 3. Can Afford You, 4. Easy to Find, then pair your brand." • Size: 1100×738
+  - `/guides/assets/stills/brand-flannel.jpg` — Alt: "Alex Hormozi in his signature flannel and Acquisition.com tank top gesturing with open hands." • Size: 1600×900
+  - `/guides/assets/doodles/brand-movie-loop.webp` — Alt: "Hand-drawn cycle connecting The Trailer (your content), The Movie (your product), and The Reviews (word of mouth) around Deliver the Promise." • Size: 1100×738
+  - `/guides/assets/stills/brand-belt.jpg` — Alt: "Alex Hormozi leaning forward explaining why big external goals with real stakes keep a brand relevant." • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/embed/5rOIS7GHD5Y
+
+### `/guides/how-to-build-a-sales-team` — How to Build a Sales Team: Train & Manage | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-build-a-sales-team
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to build, train, and manage a high-performing sales team
+  - `H2` Short answer
+  - `H2` Prove the frame and script before you hire anyone
+  - `H2` Build a recruiting machine, a farm system, and aligned pay
+  - `H2` Train through a 14-day isolated bootcamp and gated ramps
+  - `H2` Manage through themed daily huddles, game tape, and KPI 1-on-1s
+  - `H2` Turn weekly KPIs into one observable behavior fix
+  - `H3` Get the free $100M Sales Teams course
+  - `H2` Sales Team Operating Plan & HR Prep Worksheet
+  - `H2` Sales Team Build & Management Checklist
+  - `H3` 1. Foundation & Recruiting Machine
+  - `H3` 2. 14-Day Bootcamp & Gated Ramps
+  - `H3` 3. Daily & Weekly Management Rhythm
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-build-a-sales-team.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-build-a-sales-team.jpg` — Alt: "Alex Hormozi standing beside a flipchart outlining a sales team career path and compensation progression" • Size: 1280×720
+  - `/guides/assets/doodles/salesteam-operating-system.jpg` — Alt: "Hand-drawn Sharpie diagram of Alex Hormozi's four-stage Sales Team Operating System: Frame and Script, Recruit and Farm, 14-Day Bootcamp with 30 connects and 60 percent show ramp gates, and Daily Huddles" • Size: 1376×768
+  - `/guides/assets/stills/salesteam-1-1694s.jpg` — Alt: "Slide showing Alex Hormozi's VSL Sandwich diagram for placing education and qualification steps in a sales motion" • Size: 1600×900
+  - `/guides/assets/stills/salesteam-2-5568s.jpg` — Alt: "Slide detailing Alex Hormozi's 50/50 OTE compensation equation, flat rate per close, and monthly accelerator tiers" • Size: 1600×900
+  - `/guides/assets/stills/salesteam-3-9199s.jpg` — Alt: "Alex Hormozi standing next to a flipchart breaking down sales team progression and performance standards" • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/oVPXgRs0IdI?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/oVPXgRs0IdI
+  - Video Link/Embed: https://www.youtube.com/watch?v=oVPXgRs0IdI
+
+### `/guides/how-to-build-business-systems` — How to Build Business Systems (5 Systems) | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-build-business-systems
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to build business systems so your company runs without you
+  - `H2` Short answer
+  - `H2` Which workflow to systematize first before building everything
+  - `H2` System 1: Turn culture into an observable, enforceable operating procedure
+  - `H2` System 2: Remove the founder bottleneck upstream
+  - `H2` System 3: Build the people flywheel and Accountability Dial
+  - `H2` System 4: Treat your talent engine like your customer acquisition funnel
+  - `H2` System 5: Run a four-part operating system so standards stick
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Business Systems & SOP Audit Builder
+  - `H2` 5-System Business Operations Checklist
+  - `H3` 1. Culture
+  - `H3` 2. Founder Bottleneck
+  - `H3` 3. People Flywheel
+  - `H3` 4. Talent Engine
+  - `H3` 5. Operating System
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-build-business-systems.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-build-business-systems.jpg` — Alt: "Leila Hormozi explaining the five business systems required to scale without founder bottlenecks" • Size: 1280×720
+  - `/guides/assets/stills/systems-thumb-2.jpg` — Alt: "Leila Hormozi explaining why company culture is defined by what leaders enforce" • Size: 1600×900
+  - `/guides/assets/stills/systems-thumb-3.jpg` — Alt: "Leila Hormozi describing how founder habits create upstream operational bottlenecks" • Size: 1600×900
+  - `/guides/assets/doodles/systems-accountability-dial.jpg` — Alt: "Hand-drawn Sharpie diagram of the 5-Level Accountability Dial moving from Level 1 Directed through Level 5 Autonomous over Functions, People, and Operations" • Size: 1200×800
+  - `/guides/assets/stills/systems-thumb-4.jpg` — Alt: "Leila Hormozi illustrating the compounding people flywheel diagram on screen" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/9OkBN4uor5M?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/9OkBN4uor5M
+  - Video Link/Embed: https://www.youtube.com/watch?v=9OkBN4uor5M
+
+### `/guides/how-to-build-wealth` — How to Build Wealth: Portfolio Reviews | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-build-wealth
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to build wealth with weekly, monthly, and quarterly portfolio reviews
+  - `H2` Short answer
+  - `H2` My three portfolio rules (and why one system never fits everyone)
+  - `H2` Which of 3 investors are you? Active, thematic, or passive
+  - `H2` Asset location versus asset allocation (and IRS guardrails)
+  - `H2` My weekly, monthly, and quarterly portfolio review cadence
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` Portfolio Review Cadence Worksheet
+  - `H2` Portfolio System & Review Cadence Checklist
+  - `H3` 1. Define Guardrails Before Choosing Holdings
+  - `H3` 2. Audit Account Location & Tax Compliance
+  - `H3` 3. Run a Calm, Scheduled Review Calendar
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-build-wealth.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-build-wealth.jpg` — Alt: "Sharran Srivatsaa in a navy blazer seated in the back seat of a vehicle during a Business School Podcast episode explaining his portfolio system" • Size: 1280×720
+  - `/guides/assets/stills/wealth-1-179s.jpg` — Alt: "Sharran Srivatsaa in a navy blazer seated in the back seat of a vehicle explaining his 20% opportunistic cash rule" • Size: 1600×900
+  - `/guides/assets/stills/wealth-2-589s.jpg` — Alt: "Sharran Srivatsaa in a navy blazer seated in a vehicle gesturing while distinguishing active, thematic, and passive investor buckets" • Size: 1600×900
+  - `/guides/assets/stills/wealth-3-973s.jpg` — Alt: "Sharran Srivatsaa in a navy blazer seated in a vehicle explaining his weekly, monthly, and quarterly review cadence" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/e7jNOBjblwk?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/e7jNOBjblwk
+  - Video Link/Embed: https://www.youtube.com/watch?v=e7jNOBjblwk
+
+### `/guides/how-to-buy-a-business-with-no-money` — How to Buy a Business With No Money | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-buy-a-business-with-no-money
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to buy a business with no money upfront: deal structure and real risks
+  - `H2` Short answer
+  - `H2` Before the 1803 case study: who pays what, and which targets fit?
+  - `H2` Why the 1803 Louisiana Purchase is a case study in deal structure
+  - `H2` Our six-part Deal DNA: price chain, capital stack, and X factor
+  - `H2` What the 1803 risk profile reveals about leveraged acquisitions
+  - `H2` Seller financing, SBA loans, and what '$0 upfront' actually means
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` M&A Deal-Structure & Counsel Prep Worksheet
+  - `H2` Business Acquisition Deal-Structure Checklist
+  - `H3` 1. Verify Seller Motivation & Business Cash Flow
+  - `H3` 2. Confirm Lender Rules, Equity Injection & Debt Risk
+  - `H3` 3. Lock Legal Protections & Post-Close Transition
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-buy-a-business-with-no-money.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-buy-a-business-with-no-money.jpg` — Alt: "Sharran Srivatsaa standing beside a whiteboard outlining the six-part Deal DNA framework and capital stack for the Louisiana Purchase" • Size: 1280×720
+  - `/guides/assets/stills/buybiz-1-181s.jpg` — Alt: "Sharran Srivatsaa speaking to camera in a navy blazer explaining the geopolitical pressures behind the 1803 Louisiana Purchase" • Size: 1600×900
+  - `/guides/assets/stills/buybiz-2-597s.jpg` — Alt: "On-screen negotiation graphic titled The Louisiana Purchase showing France's $22.5M opening offer, U.S. counters of $8M and $12.7M, and the $15M closing price" • Size: 1600×900
+  - `/guides/assets/stills/buybiz-3-986s.jpg` — Alt: "Sharran Srivatsaa gesturing beside a whiteboard diagramming the Deal DNA capital stack and three-circle risk model" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/Bd7nAa1jckw?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/Bd7nAa1jckw
+  - Video Link/Embed: https://www.youtube.com/watch?v=Bd7nAa1jckw
+
+### `/guides/how-to-close-a-sale` — How to Close a Sale & Handle Objections | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-close-a-sale
+- **Media Count:** **10 images** | **1 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to close more sales without cutting your price
+  - `H2` Short answer
+  - `H2` Get off price-only calls before you quote a number
+  - `H2` Shift the buyer from local to global
+  - `H2` The 6-step CLOSER call order
+  - `H2` The 3A framework for handling concerns
+  - `H2` Be like smoke and keep the human number one
+  - `H3` Get the free Scaling Roadmap
+  - `H2` What did the buyer say?
+  - `H3` “I got a cheaper quote / It’s too expensive”
+  - `H3` “I need to think about it”
+  - `H3` “I need to talk to my spouse or partner”
+  - `H3` “Now isn’t a good time”
+  - `H3` “I already have someone doing this”
+  - `H3` “What certifications or credentials do you have?”
+  - `H3` “I don’t like [specific part of the offer]”
+  - `H3` “I’ve been burned before. What if it doesn’t work?”
+  - `H2` 12-Point Sales Call Review
+  - `H3` Clarify, Label & Overview
+  - `H3` Offer & Pricing Frame
+  - `H3` 3A Concerns & Close
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source recordings
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-close-a-sale.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-close-a-sale.jpg` — Alt: "Alex Hormozi coaching Nass during Scale or Fail Episode 1" • Size: 1280×720
+  - `/guides/assets/stills/sales-scale.jpg` — Alt: "Alex Hormozi coaching Nass during Scale or Fail Episode 1 on why customers default to price." • Size: 1600×900
+  - `/guides/assets/doodles/sales-local-to-global.webp` — Alt: "Hand-drawn diagram showing a Local Frame focused only on price shifting to a Global Frame weighing price, risk, speed, guarantee, and proof." • Size: 1100×738
+  - `/guides/assets/doodles/sales-closer-steps.webp` — Alt: "Hand-drawn 6-step CLOSER sequence: Clarify, Label Problem, Overview Pain, Sell Vacation, Explain Away Concerns (3A Framework), Reinforce." • Size: 1100×614
+  - `/guides/assets/doodles/3a-reframing-doodle.webp` — Alt: "Hand-drawn 3A framework diagram showing Acknowledge, Associate, and Ask looping back to keep rapport." • Size: 1100×738
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/embed/zzleYxkf39k
+
+### `/guides/how-to-fire-an-employee` — When to Fire an Employee: 3 Checks | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-fire-an-employee
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` When to fire an employee: 3 checks before letting someone go
+  - `H2` Short answer
+  - `H2` Why more coaching cannot fix a misalignment problem
+  - `H2` Check 1: Right person in the wrong seat
+  - `H2` Check 2: Right person in the wrong company growth stage
+  - `H2` Check 3: Right person under the wrong boss
+  - `H2` Making the final call only after exhausting viable options
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Role-Alignment & HR Consultation Prep Worksheet
+  - `H2` Role-fit review checklist
+  - `H3` 1. Verify Expectations, Values & Job Design
+  - `H3` 2. Evaluate Company Stage & Reporting Fit
+  - `H3` 3. Confirm Fair Standards & HR Review
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-fire-an-employee.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-fire-an-employee.jpg` — Alt: "Leila Hormozi on the Build podcast discussing the three checks before firing a loyal employee" • Size: 1280×720
+  - `/guides/assets/doodles/fire-three-checks.jpg` — Alt: "Hand-drawn diagram showing 3 Checks Before Firing: 1 Wrong Seat (Skills vs Job Description), 2 Wrong Season (Company Growth Stage), 3 Wrong Boss (Manager Fit)" • Size: 1200×800
+  - `/guides/assets/stills/fire-1-165s.jpg` — Alt: "Leila Hormozi speaking at her desk on Build about why coaching harder does not fix role misalignment" • Size: 1600×900
+  - `/guides/assets/stills/fire-2-610s.jpg` — Alt: "Leila Hormozi discussing how separating specialized roles unlocks stronger team execution" • Size: 1600×900
+  - `/guides/assets/stills/fire-3-1260s.jpg` — Alt: "Leila Hormozi asking leaders to anchor difficult people decisions in service of the business" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/I0WoAw2Wn4o?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/I0WoAw2Wn4o
+  - Video Link/Embed: https://www.youtube.com/watch?v=I0WoAw2Wn4o
+
+### `/guides/how-to-grow-a-business` — How to Grow a Business: 90-Day Case Study | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-grow-a-business
+- **Media Count:** **10 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to grow a business by fixing bottlenecks, pricing, and speed-to-lead
+  - `H2` Short answer
+  - `H2` Step 1: Unclog the single delivery bottleneck before adding marketing
+  - `H2` Step 2: Raise prices into the virtuous cycle and pull cash upfront
+  - `H2` Step 3: Add pre-close education and remove checkout friction
+  - `H2` Step 4: Nail unit one, slash speed-to-lead, and sequence organic proof
+  - `H2` The 90-day results and how this maps to the Scaling Roadmap
+  - `H3` Get the free Scaling Roadmap
+  - `H2` 90-Day Operating Constraint & Growth Prep Worksheet
+  - `H2` 90-Day Business Growth Execution Checklist
+  - `H3` 1. Unclog Delivery & Unit-One Capacity
+  - `H3` 2. Unlock Pricing Power & Upfront Cash
+  - `H3` 3. Tighten Sales Motion, Speed & Organic Proof
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-grow-a-business.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-grow-a-business.jpg` — Alt: "Alex Hormozi coaching the CEO of Smile Magic Dentistry during a 90-day business growth breakdown" • Size: 1280×720
+  - `/guides/assets/stills/grow-1-312s.jpg` — Alt: "Alex Hormozi leaning forward while diagnosing the delivery bottleneck with the Smile Magic Dentistry CEO" • Size: 1600×900
+  - `/guides/assets/doodles/grow-pricing-cycle.jpg` — Alt: "Hand-drawn Sharpie flywheel showing the Virtuous Cycle of Pricing: higher price attracts better customers, producing higher margin, better talent and delivery, and higher close rates" • Size: 1376×768
+  - `/guides/assets/stills/grow-2-1027s.jpg` — Alt: "Overhead view of Alex Hormozi writing the five core business growth levers on butcher paper" • Size: 1600×900
+  - `/guides/assets/stills/grow-3-1697s.jpg` — Alt: "Alex Hormozi and the Smile Magic Dentistry CEO sitting across the butcher-paper table finalizing the 90-day growth plan" • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/uaLNfijnp-8?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/uaLNfijnp-8
+  - Video Link/Embed: https://www.youtube.com/watch?v=uaLNfijnp-8
+
+### `/guides/how-to-handle-angry-customers` — How to Handle Angry Customers Guide | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/how-to-handle-angry-customers
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to handle angry customers and turn service misses into loyalty
+  - `H2` Short answer
+  - `H2` Why customer service recovery beats price and product alone
+  - `H2` Framework 1: Make customers feel heard with the H.E.A.R. script
+  - `H2` Framework 2: Only one person can sit in the angry boat
+  - `H2` Framework 3: Overcorrect to move customers from negative to promoter
+  - `H2` Framework 4: Treat complaints as free secret shoppers to fix root causes
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Customer De-Escalation & Escalation Script Picker
+  - `H3` Threats, harassment, or safety risk
+  - `H3` First complaint (H.E.A.R. script)
+  - `H3` Heated venting (Angry boat)
+  - `H3` Major miss (Negative to promoter)
+  - `H3` Recurring bug or product gap
+  - `H2` Customer Recovery & Escalation Checklist
+  - `H3` 1. Run Clean Frontline De-Escalation
+  - `H3` 2. Enforce Safety Boundaries & Overcorrection Tiers
+  - `H3` 3. Turn Complaints Into Product Fixes
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/leila-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/how-to-handle-angry-customers.jpg` — Size: 1280×720
+  - `/guides/assets/posters/how-to-handle-angry-customers.jpg` — Alt: "Leila Hormozi discussing how to handle angry customers and customer service recovery frameworks" • Size: 1280×720
+  - `/guides/assets/stills/angry-1-323s.jpg` — Alt: "Leila Hormozi explaining why great customer service treats buyers as relationships rather than transactions" • Size: 1600×900
+  - `/guides/assets/stills/angry-2-1064s.jpg` — Alt: "Leila Hormozi sharing the angry boat principle for de-escalating frustrated customers" • Size: 1600×900
+  - `/guides/assets/stills/angry-3-1758s.jpg` — Alt: "Leila Hormozi detailing how stacking recovery gestures turns service failures into brand loyalty" • Size: 1600×900
+  - `/guides/assets/authors/leila-hormozi.webp` — Alt: "Leila Hormozi, Co-Founder, Managing Partner and Chairwoman, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/7zAMYtzs5CY?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/7zAMYtzs5CY
+  - Video Link/Embed: https://www.youtube.com/watch?v=7zAMYtzs5CY
+
+### `/guides/passive-income-strategies` — How to Build Passive Income: Plan & Risks | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/passive-income-strategies
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` How to build passive income: pre-funded assets, TIGAs, and real risks
+  - `H2` Short answer
+  - `H2` How to start with little cash: three TIGA paths compared
+  - `H2` Why I call passive income 'pre-funded income'
+  - `H2` The two-lane merge and tiny income-generating assets (TIGAs)
+  - `H2` My three TIGA examples (and where each one breaks)
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` Cash-Flow & Asset-Risk Review Worksheet
+  - `H2` Passive Income & Asset-Risk Checklist
+  - `H3` 1. Separate Safety Reserves From Investable Surplus
+  - `H3` 2. Audit Capital Risk, Liquidity & Ongoing Oversight
+  - `H3` 3. Confirm Tax Drag & Legal Protections
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/passive-income-strategies.jpg` — Size: 1280×720
+  - `/guides/assets/posters/passive-income-strategies.jpg` — Alt: "Sharran Srivatsaa seated in a car during a Business School Podcast episode explaining inflation and pre-funded passive income" • Size: 1280×720
+  - `/guides/assets/stills/passive-1-72s.jpg` — Alt: "Sharran Srivatsaa seated in a car gesturing during a Business School Podcast episode while explaining how inflation erodes idle cash" • Size: 1600×900
+  - `/guides/assets/stills/passive-2-236s.jpg` — Alt: "Sharran Srivatsaa seated in a car gesturing while explaining why passive income requires upfront work or capital" • Size: 1600×900
+  - `/guides/assets/stills/passive-3-391s.jpg` — Alt: "Sharran Srivatsaa seated in a car holding up four fingers while introducing tiny income-generating assets (TIGAs)" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/qi4gqXD4t-g?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/qi4gqXD4t-g
+  - Video Link/Embed: https://www.youtube.com/watch?v=qi4gqXD4t-g
+
+### `/guides/small-business-marketing-strategy` — Small Business Marketing Strategy Guide | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/small-business-marketing-strategy
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Small business marketing strategy: how I'd grow a $3M clinic before cold ads
+  - `H2` Short answer
+  - `H2` The starting situation: a $3M practice stuck on marketing
+  - `H2` Lever 1: Turn passive word of mouth into a systematic referral engine
+  - `H2` Lever 2: Audit warm vs. cold sales motion and attack weekly events
+  - `H2` Lever 3: Sequence paid workshops after proven local events
+  - `H2` Stage 5 scaling constraints and what actually happened after filming
+  - `H3` Get the free Scaling Roadmap
+  - `H2` Small-Business Marketing Diagnostic & Compliance Prep Worksheet
+  - `H2` Small-Business Marketing Diagnostic Checklist
+  - `H3` 1. Audit Baseline & Warm Referrals
+  - `H3` 2. Launch Weekly Event or Live-Education Demand
+  - `H3` 3. Lock Permanent Winners & Prepare Operations
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/alex-hormozi-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/small-business-marketing-strategy.jpg` — Size: 1280×720
+  - `/guides/assets/posters/small-business-marketing-strategy.jpg` — Alt: "Alex Hormozi and Dr. Z engaged across the table during a Scale or Fail marketing strategy breakdown" • Size: 1280×720
+  - `/guides/assets/stills/mktg-1-264s.jpg` — Alt: "Alex Hormozi and Dr. Z engaged across the table discussing a year-of-service grand prize giveaway" • Size: 1600×900
+  - `/guides/assets/stills/mktg-2-869s.jpg` — Alt: "Alex Hormozi gesturing while mapping out repeatable weekly event marketing with Dr. Z" • Size: 1600×900
+  - `/guides/assets/stills/mktg-3-1436s.jpg` — Alt: "Stage 5 Productize slide from the $100M Scaling Roadmap showing constraints and graduation steps for a 10-to-19-person company" • Size: 1600×900
+  - `/guides/assets/authors/alex-hormozi.webp` — Alt: "Alex Hormozi, Co-Founder, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/B-ogfFiQpXg?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/B-ogfFiQpXg
+  - Video Link/Embed: https://www.youtube.com/watch?v=B-ogfFiQpXg
+
+### `/guides/small-business-tax-strategies` — Small Business Tax Strategies: 10 Moves | Acquisition.com
+- **URL:** https://www.acquisition.com/guides/small-business-tax-strategies
+- **Media Count:** **9 images** | **3 videos/embeds**
+- **Sections on Page:**
+  - `H1` Small business tax strategies: 10 legal U.S. moves I explain
+  - `H2` Short answer
+  - `H2` Which strategies fit your situation? All 10 moves at a glance
+  - `H2` Strategies 1 to 4: Loss harvesting, HSAs, S-Corps, and QSBS
+  - `H2` Strategies 5 to 8: 401(k) match, home office, long-term gains, and stock gifts
+  - `H2` Strategies 9 and 10: Bonus depreciation, short-term rentals, and year-end timing
+  - `H3` Explore the free Wealth Roadmap
+  - `H2` CPA Tax-Planning Meeting Prep Worksheet
+  - `H2` Small Business Tax Review Checklist
+  - `H3` 1. Verify Entity & Compensation Compliance
+  - `H3` 2. Audit Portfolio, HSA & Charitable Timing
+  - `H3` 3. Substantiate Deductions & Depreciation Claims
+  - `H2` Common questions
+  - `H2` Full transcript
+  - `H3` Source talk
+  - `H3` Keep going on Acquisition.com
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/guides/assets/authors/sharran-srivatsaa-avatar.webp` — Size: 40×40
+  - `/guides/assets/thumbs/small-business-tax-strategies.jpg` — Size: 1280×720
+  - `/guides/assets/posters/small-business-tax-strategies.jpg` — Alt: "Sharran Srivatsaa standing beside a four-quadrant whiteboard summarizing tax-loss harvesting, HSA, partnership S-Corp, and QSBS rules" • Size: 1280×720
+  - `/guides/assets/stills/taxes-1-147s.jpg` — Alt: "Sharran Srivatsaa in a green polo writing tax-loss harvesting and pair-trade mechanics on a studio whiteboard" • Size: 1600×900
+  - `/guides/assets/stills/taxes-2-483s.jpg` — Alt: "Sharran Srivatsaa facing camera beside a whiteboard featuring Quadrant 4 labeled QSBS with 10M and 10x notation" • Size: 1600×900
+  - `/guides/assets/stills/taxes-3-799s.jpg` — Alt: "Sharran Srivatsaa standing beside a whiteboard titled 9 Bonus Dep. while explaining federal depreciation rules" • Size: 1600×900
+  - `/guides/assets/authors/sharran-srivatsaa.webp` — Alt: "Sharran Srivatsaa, CEO and Managing Partner, Acquisition.com" • Size: 192×192
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:**
+  - Iframe Video: https://www.youtube.com/embed/jJzLMva6CQI?rel=0
+  - Video Link/Embed: https://www.youtube.com/embed/jJzLMva6CQI
+  - Video Link/Embed: https://www.youtube.com/watch?v=jJzLMva6CQI
+
+## 7. Media, Podcast & Speaking Pages
+
+### `/media` — Media
+- **URL:** https://www.acquisition.com/media
+- **Media Count:** **29 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` OUR MEDIA .
+  - `H2` ALEX HORMOZI
+  - `H2` LEILA HORMOZI
+  - `H2` SHARRAN SRIVATSAA
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/media/ink-blue/twitter.png` — Alt: "twitter" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/Instagram.png` — Alt: "Instagram" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/you-tube.png` — Alt: "you-tube" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/threads.png` — Alt: "threads" • Size: 1080×1080
+  - `/images/pages/media/ink-blue/100mbooks.png` — Alt: "100mbooks" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/podcast.png` — Alt: "podcast" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/facebook.png` — Alt: "facebook" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/tiktok.png` — Alt: "tiktok" • Size: 1500×1500
+  - `/images/pages/media/ink-blue/linkedIn.png` — Alt: "linkedIn" • Size: 1500×1500
+  - `/images/pages/media/purple/youtube.png` — Alt: "youtube" • Size: 1500×1500
+  - `/images/pages/media/purple/Instagram.png` — Alt: "Instagram" • Size: 1500×1500
+  - `/images/pages/media/purple/Icon-twitter.png` — Alt: "Icon-twitter" • Size: 1500×1500
+  - `/images/pages/media/purple/linkedIn.png` — Alt: "linkedIn" • Size: 1500×1500
+  - `/images/pages/media/purple/tiktok.png` — Alt: "tiktok" • Size: 1500×1500
+  - `/images/pages/media/purple/facebook.png` — Alt: "facebook" • Size: 1500×1500
+  - `/images/pages/media/purple/podcast.png` — Alt: "podcast" • Size: 1500×1500
+  - `/images/pages/media/purple/threads.png` — Alt: "threads" • Size: 1500×1500
+  - `/images/pages/media/gray/twitter.png` — Alt: "Sharran X" • Size: 1500×1500
+  - `/images/pages/media/gray/instagram.png` — Alt: "Sharran Instagram" • Size: 1500×1500
+  - `/images/pages/media/gray/youtube.png` — Alt: "Sharran YouTube" • Size: 1500×1500
+  - `/images/pages/media/gray/threads.png` — Alt: "Sharran Threads" • Size: 850×850
+  - `/images/pages/media/gray/substack.png` — Alt: "Sharran Substack" • Size: 662×662
+  - `/images/pages/media/gray/podcast.png` — Alt: "Sharran Podcast" • Size: 1024×1024
+  - `/images/pages/media/gray/facebook.png` — Alt: "Sharran Facebook" • Size: 1500×1500
+  - `/images/pages/media/gray/tiktok.png` — Alt: "Sharran TikTok" • Size: 1500×1500
+  - `/images/pages/media/gray/linkedin.png` — Alt: "Sharran LinkedIn" • Size: 1500×1500
+  - `/images/pages/media/parallax.png` — Alt: "parallax" • Size: 1381×1236
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/podcast` — The Game
+- **URL:** https://www.acquisition.com/podcast
+- **Media Count:** **13 images** | **6 videos/embeds**
+- **Sections on Page:**
+  - `H2` THE GAME w/ Alex Hormozi
+  - `H1` ALEX HORMOZI PODCAST APPEARANCES
+  - `H3` Diary Of A CEO with Steven Bartlett
+  - `H3` Impact Theory with Tom Bilyeu
+  - `H3` School of Greatness with Lewis Howes
+  - `H3` REAL AF with Andy Frisella
+  - `H3` The Ed Mylett Show with Ed Mylett
+  - `H3` Modern Wisdom with Chris Williamson
+- **Images / Photos Needed:**
+  - `/images/10xbyai-logo-light.png` — Alt: "ACQ_Web_Global-NavLogo 3" • Size: 717×67
+  - `https://www.acquisition.com/hubfs/The%20Game%20Cover%20Image%20for%20Site.jpg` — Alt: "The Game Cover Image for Site"
+  - `https://www.acquisition.com/hs-fs/hubfs/Podcasts_(iOS).svg.png` — Alt: "Podcasts_(iOS).svg" • Size: 100×100
+  - `https://www.acquisition.com/hs-fs/hubfs/Spotify_icon.svg.png` — Alt: "Spotify_icon.svg" • Size: 100×103
+  - `https://www.acquisition.com/hs-fs/hubfs/Google_Podcasts_icon.svg.png` — Alt: "Google_Podcasts_icon.svg" • Size: 100×100
+  - `https://www.acquisition.com/hs-fs/hubfs/unnamed.png` — Alt: "unnamed" • Size: 100×100
+  - `https://www.acquisition.com/hs-fs/hubfs/The%20Game%20Cover%20Art.jpg` — Alt: "The Game Cover Art" • Size: 300×300
+  - `https://www.acquisition.com/hubfs/maxresdefault.jpeg` — Alt: "DiaryOfACEO"
+  - `https://www.acquisition.com/hubfs/impacttheory.jpeg` — Alt: "ImpactTheory"
+  - `https://www.acquisition.com/hubfs/maxresdefault-1.jpeg` — Alt: "SchoolOfGreatness"
+  - `https://www.acquisition.com/hubfs/realaf.jpg` — Alt: "realaf"
+  - `https://www.acquisition.com/hubfs/EdMylett.jpg` — Alt: "EdMylett"
+  - `https://www.acquisition.com/hubfs/maxresdefault-2.jpeg` — Alt: "ModernWisdom"
+- **Videos / Embeds Needed:**
+  - Video Link/Embed: https://www.youtube.com/watch?v=x3e73Qn6NOo
+  - Video Link/Embed: https://www.youtube.com/watch?v=JRPChBZ0Rjo
+  - Video Link/Embed: https://www.youtube.com/watch?v=JPCJEtMXOu0
+  - Video Link/Embed: https://www.youtube.com/watch?v=SYfGyxxMhU4
+  - Video Link/Embed: https://www.youtube.com/watch?v=ukLdbcsBCWM
+  - Video Link/Embed: https://www.youtube.com/watch?v=JuNOFW-oVn8
+
+### `/podcast-request` — Podcast Request
+- **URL:** https://www.acquisition.com/podcast-request
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Podcast Requests
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/speaking-request` — Speaking Request
+- **URL:** https://www.acquisition.com/speaking-request
+- **Media Count:** **3 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Speaking Requests
+  - `H2` WANT US TO HELP YOU
+  - `H2` EXPLODE PROFIT?
+  - `H2` BECOME A PORTFOLIO COMPANY
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/training-alex.webp` — Alt: "training-alex" • Size: 403×403
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+## 8. Lead Generation, Apply & Roadmap Pages
+
+### `/apply` — Acquisition.com
+- **URL:** https://www.acquisition.com/apply
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H2` STEP 1
+  - `H1` WE SCALE GREAT COMPANIES.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Logo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/roadmap` — Scaling Roadmap
+- **URL:** https://www.acquisition.com/roadmap
+- **Media Count:** **5 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` Get Your Free Personalized $100M Scaling Roadmap...in under 30 seconds.
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/images/pages/roadmap/hero-image.png` — Alt: "hero-image" • Size: 1184×406
+  - `/images/pages/roadmap/quote-desktop.png` — Alt: "quote-desktop" • Size: 3456×390
+  - `/images/pages/roadmap/quote-mobile.webp` — Alt: "quote-mobile" • Size: 880×874
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+## 9. Legal & Policy Pages
+
+### `/disclosure` — Disclosure
+- **URL:** https://www.acquisition.com/disclosure
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:** *(Redirect / form / minimal layout)*
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/dmca-policy` — DMCA Policy
+- **URL:** https://www.acquisition.com/dmca-policy
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:** *(Redirect / form / minimal layout)*
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/do-not-track` — Do Not Track
+- **URL:** https://www.acquisition.com/do-not-track
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` DO NOT TRACK OR SELL MY PERSONAL INFORMATION
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/privacy` — Privacy
+- **URL:** https://www.acquisition.com/privacy
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:** *(Redirect / form / minimal layout)*
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None
+
+### `/terms` — Terms
+- **URL:** https://www.acquisition.com/terms
+- **Media Count:** **2 images** | **0 videos/embeds**
+- **Sections on Page:**
+  - `H1` 1 DEFINITIONS
+  - `H1` 2 SCOPE
+  - `H1` 3 ORDERS
+  - `H1` 4 SUPPLEMENTAL TERMS
+  - `H1` 5 YOU
+  - `H1` 6 MODIFICATIONS TO THIS AGREEMENT
+  - `H1` 7 RIGHT TO MODIFY OR DISCONTINUE THE SITE OR PLATFORMS
+  - `H1` 8 ELIGIBILITY
+  - `H1` 9 TERM
+  - `H1` 10 ADDITIONAL AGREEMENTS WITH ACQUISITION
+  - `H1` 11 THIRD PARTY OFFERINGS
+  - `H1` 12 YOUR ACCOUNT
+  - `H1` 13 YOUR OBLIGATION TO PROVIDE TRUTHFUL INFORMATION
+  - `H1` 14 ACCESS TO THE SITE AND PLATFORMS
+  - `H1` 15 USER CONTENT
+  - `H1` 16 SITE CONTENT
+  - `H1` 17 RESTRICTIONS
+  - `H1` 18 OWNERSHIP
+  - `H1` 19 FEEDBACK
+  - `H1` 20 FEES
+  - `H1` 21 TERMINATION
+  - `H1` 22 SUSPENSION
+  - `H1` 23 LINKS TO OTHER SITES
+  - `H1` 24 COMMUNICATIONS
+  - `H1` 25 REPRESENTATIONS AND WARRANTIES
+- **Images / Photos Needed:**
+  - `/images/ACQ_Web_Global-NavLogo-3.png` — Alt: "Acquisition Global NavLogo" • Size: 439×41
+  - `/api/media/file/Alex-Sales-Team-Masterclass-And-AI-Skills-Popup-Best.png` — Alt: "Popup / Media Asset"
+- **Videos / Embeds Needed:** None

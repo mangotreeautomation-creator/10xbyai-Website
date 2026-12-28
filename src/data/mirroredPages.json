@@ -1,0 +1,1208 @@
+{
+  "/training": {
+    "route": "/training",
+    "title": "Free Training | Acquisition.com",
+    "h1": "FREE ADVANCED TRAINING",
+    "headings": [
+      "$100M Sales Teams Course",
+      "The Scaling Roadmap Course",
+      "$100M Offers Course",
+      "$100M Leads Course",
+      "$100M Money Models Course",
+      "The Wealth Roadmap Course",
+      "Get your personalized $100M Scaling Roadmap",
+      "Acquisition.com Workshops",
+      "FAQs"
+    ],
+    "paragraphs": [
+      "How to build a sales team that sells without you: recruiting, training and managing reps.",
+      "Every stage from your first sale to a 500-person company, and the constraint to fix at each one.",
+      "How to make offers so good people feel stupid saying no, from picking the market to naming the product.",
+      "How to get strangers to want to buy your stuff: lead magnets, outreach, content, paid ads and referrals.",
+      "How to make more money from every customer with attraction, upsell, downsell and continuity offers.",
+      "Sharran Srivatsaa's five Money Milestones, from real margin to living on your own terms, and what to do at each one.",
+      "Tell us where your business is today and get the roadmap for your stage: what to fix now and what to ignore until later.",
+      "Two days at our Las Vegas HQ working on your business with the team that runs the Acquisition.com portfolio. For owners doing $1M+ a year."
+    ],
+    "images": [
+      {
+        "src": "/images/popups/alex-sales-teams.webp",
+        "alt": "Alex Hormozi with the $100M Sales Teams playbook, free Sales Teams course"
+      },
+      {
+        "src": "/images/pages/training/scaling-roadmap-guide.webp",
+        "alt": "The $100M Scaling Roadmap personalized guide by Acquisition.com, free Scaling Roadmap course"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp",
+        "alt": "$100M Offers book by Alex Hormozi, free Offer Creation Course"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp",
+        "alt": "$100M Leads book by Alex Hormozi, free Lead Generation Course"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp",
+        "alt": "$100M Money Models book by Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/training/wealth-roadmap-stack.webp",
+        "alt": "The Wealth Roadmap guides by Sharran Srivatsaa"
+      },
+      {
+        "src": "/images/pages/training/ACQ_100MScalingRoadmap-Roadmap-Stage.png",
+        "alt": "$100M Scaling Roadmap"
+      },
+      {
+        "src": "/images/pages/training/redone1.webp",
+        "alt": "Acquisition.com Workshop in Las Vegas"
+      }
+    ],
+    "videoIds": []
+  },
+  "/": {
+    "route": "/",
+    "title": "Acquisition.com Home",
+    "h1": "FREE ADVANCED TRAINING",
+    "headings": [
+      "Do You Want to Scale Your Business?",
+      "Learn from the team that has scaled a portfolio to over $250m+ in annual revenue.",
+      "$100M MONEY MODELS",
+      "OFFER CREATION COURSE",
+      "LEAD GENERATION COURSE",
+      "SCALING WORKSHOP",
+      "FAQs",
+      "ABOUT OUR FOUNDERS"
+    ],
+    "paragraphs": [
+      "It's not an event. It's a workshop. At my office.",
+      "Expect zero motivational talks. Meaning - we get tactical.",
+      "On day one, we break down how we fast track growth, recruit top talent, and frameworks we use for \"high return\" decision making.",
+      "This is the same stuff we use in our portfolio.",
+      "On day two, we get hands on. We separate into small groups.",
+      "You meet with our directors (specialized in marketing, sales, people, profit, and strategy) to get personalized help.",
+      "How to register for a workshop",
+      "To register for the Acquisition.com Scaling Workshop, we require you to meet minimum requirements. Our Workshop Sales Team would love to talk to you about those requirements. Click here to get started!"
+    ],
+    "images": [
+      {
+        "src": "/images/pages/home/hero-right.webp",
+        "alt": "Alex"
+      },
+      {
+        "src": "/images/pages/home/leila-1.webp",
+        "alt": "Leila"
+      },
+      {
+        "src": "/images/pages/home/banner-img.png",
+        "alt": "Alex & Leila"
+      },
+      {
+        "src": "/images/pages/home/roadmap-stage.webp",
+        "alt": "$100m Scaling Roadmap"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp",
+        "alt": "$100M Money Models book cover by Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp",
+        "alt": "$100M Offers book by Alex Hormozi, free Offer Creation Course"
+      },
+      {
+        "src": "/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp",
+        "alt": "$100M Leads book by Alex Hormozi, free Lead Generation Course"
+      },
+      {
+        "src": "/images/pages/home/scaling-workshop.webp",
+        "alt": "SCALING WORKSHOP"
+      },
+      {
+        "src": "/images/pages/home/founders.webp",
+        "alt": "Founders"
+      }
+    ],
+    "videoIds": []
+  },
+  "/training/scalingstart": {
+    "route": "/training/scalingstart",
+    "title": "$100M Scaling Roadmap: Free Course by Alex Hormozi",
+    "h1": "The $100M Scaling Roadmap: Start Here Our free course on scaling. Find your stage by team size and see what to fix next.",
+    "headings": [
+      "The Scaling Roadmap",
+      "Meet the Acquisition.com Team for a private workshop in Vegas."
+    ],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/training/leads": {
+    "route": "/training/leads",
+    "title": "$100M Leads Course: Context and Why Leads Come First",
+    "h1": "Context: Why Leads Come First in Business How advertising builds repeatable business resilience, where $100M Leads fits ",
+    "headings": [
+      "$100M Leads Course",
+      "** Business Owners **",
+      "Meet the Acquisition.com Team at our marketing workshop in Vegas."
+    ],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/workshop-offers": {
+    "route": "/workshop-offers",
+    "title": "Offers Workshop | Acquisition.com",
+    "h1": "Build OFFERS SO GOOD THEY SCALE WITHOUT YOU",
+    "headings": [
+      "WANT THE NEXT ONE? JOIN THE WAITLIST",
+      "What people are saying about our past workshops",
+      "Right now, you might be selling a commodity.",
+      "What you will get at the in-person workshop:",
+      "FAQ"
+    ],
+    "paragraphs": [
+      "LIVE IN-PERSON WORKSHOP · LAS VEGAS · SOLD OUT",
+      "My name is Derek Skubisz and I own a roofing company in Chicago. I have been to many events, groups, and coaches, but this one is different. It is dedicated to your business, and they give you exactly what they promise. They are amazing.",
+      "The best investment I have made in myself and my business (law firm). I learned more in these two days than I did during my entire MBA program. I signed up because I am a fan of Alex, but I left a fan of his entire team.",
+      "The Scaling Workshop gave me exactly what I needed: clarity, strategy, and execution. I run a $2M construction business and walked away with the playbook to scale beyond that level with confidence. The frameworks are simple, actionable, and built by people who have actually done it.",
+      "An epic two-day workshop with an outstanding team. Far more than just presentations. Plenty of opportunities for both one on one and group discussions, allowing you to get detailed, tailored insights specific to your business.",
+      "When your offer looks like everyone else's, the only lever left is price.",
+      "So you discount to win. You compete in a race to the bottom. And growth gets harder the whole way down.",
+      "A Grand Slam Offer breaks you out of that. It's an offer so different, and so good, that comparing you to anyone else stops making sense."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/training/offers": {
+    "route": "/training/offers",
+    "title": "$100M Offers Course: Start Here to Build Better Offers",
+    "h1": "Start Here: The $100M Offers Course Why packaging your core service into a category-of-one offer targets stronger leads,",
+    "headings": [
+      "$100M Offers Course",
+      "Meet the Acquisition.com Team for a private workshop in Vegas."
+    ],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/workshop-wealth": {
+    "route": "/workshop-wealth",
+    "title": "Wealth Workshop | Sharran Srivatsaa | Acquisition.com",
+    "h1": "You won the money game. The wealth game has different rules.",
+    "headings": [
+      "Leave with a plan for the money your business produces.",
+      "Most entrepreneurs never build the structure underneath the income.",
+      "Two days at Acquisition.com HQ",
+      "Learn from a billion dollar founder who has been through five exits",
+      "Built for owners already taking real cash out of a business",
+      "See whether Wealth is the right workshop for your business",
+      "What founders say about Acquisition.com workshops",
+      "Frequently asked questions",
+      "Your next step. Find your way in.",
+      "Your seat in the room.",
+      "Check your access."
+    ],
+    "paragraphs": [
+      "Your business makes money. Now build a plan for where it goes.",
+      "Your business's first Acquisition.com workshop: $5,000. Returning businesses and members: see pricing below.",
+      "Know where your cash goes. Build a plan for how money moves between operations, taxes and investments.",
+      "Know what to take to your attorney and CPA. Map the accounts, trusts and entities to work through with your professional team.",
+      "Identify tax strategies worth evaluating. Leave with a shortlist to validate with your tax professional against your circumstances.",
+      "Evaluate investments with one framework. Score any deal on capital preservation, tax efficiency, yield and growth before you commit money.",
+      "Sharran Srivatsaa has taken five companies to exit. The workshop runs in three parts, in the order the decisions have to be made.",
+      "Most businesses run on one entity with your name on everything. You build the structure instead. How money moves from operations to taxes to investments, how to reward a team without giving away equity, and what sits in a trust. Set it up once and it keeps working."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/workshop-marketing": {
+    "route": "/workshop-marketing",
+    "title": "Marketing Workshop | Acquisition.com",
+    "h1": "Is your marketing the thing limiting your business?",
+    "headings": [
+      "What people are saying about our past workshops",
+      "Upcoming Marketing workshops in Las Vegas",
+      "Your next step. Find your way in.",
+      "New to the room.",
+      "Back for more.",
+      "Check your access."
+    ],
+    "paragraphs": [
+      "LIVE New Marketing Workshop | 20 Seats Left | Jan 15 - Jan 16",
+      "My name is Derek Skubisz and I own a roofing company in Chicago. I have been to many events, groups, and coaches, but this one is different. It is dedicated to your business, and they give you exactly what they promise. They are amazing.",
+      "The best investment I have made in myself and my business (law firm). I learned more in these two days than I did during my entire MBA program. I signed up because I am a fan of Alex, but I left a fan of his entire team.",
+      "The Scaling Workshop gave me exactly what I needed: clarity, strategy, and execution. I run a $2M construction business and walked away with the playbook to scale beyond that level with confidence. The frameworks are simple, actionable, and built by people who have actually done it.",
+      "An epic two-day workshop with an outstanding team. Far more than just presentations. Plenty of opportunities for both one on one and group discussions, allowing you to get detailed, tailored insights specific to your business.",
+      "Workshops run in Las Vegas and cap at 100 founders. Seats tend to fill around 60 days out. Here is what is open right now:",
+      "It's not an event. It's a workshop. At my office.",
+      "Expect zero motivational talks. Meaning - we get tactical."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/workshop-sales": {
+    "route": "/workshop-sales",
+    "title": "Sales Workshop | Acquisition.com",
+    "h1": "Build a sales team that closes without you.",
+    "headings": [
+      "You're still the best closer in your company. That's the problem.",
+      "A sales team runs on four systems.",
+      "You leave with the playbook.",
+      "What the two days actually cover",
+      "Fewer than 1 in 20 businesses ever pass $1M a year.",
+      "The founders",
+      "Upcoming Sales Workshops in Las Vegas",
+      "Owners at your level, in industries like yours",
+      "Where it happens",
+      "See what founders are saying",
+      "Questions founders ask before they come",
+      "Ready to build a sales team that closes without you?"
+    ],
+    "paragraphs": [
+      "You've proven people want what you sell. Demand comes in. The problem is the selling still runs through you. Two days in Las Vegas with the operators who run sales across our $250M portfolio, building the system that closes without you.",
+      "These symptoms are not resolved by just hiring better. You fix them by building the systems your team runs. That's what these two days are for.",
+      "Recruiting at volume, and knowing what good actually looks like, so hiring stops being a coin flip you fund out of pocket.",
+      "A real ramp and ongoing cadence so every rep runs the same process, not their own version, and you know inside 30 days who will make it.",
+      "The numbers by rep, the comp that keeps a great closer, and the career ladder to promote them into.",
+      "Setters so good leads don't sit, and qualification so reps spend their hours on real buyers instead of tire-kickers.",
+      "The Closer Handbook: the scripts, the comp structures, the ramp plan, and the tracking sheets your team runs when you're not in the room. Built for your business over the two days, on paper, in your hands when you walk out. You come, we build it, you leave with it.",
+      "Everyone in this room already has. Two days with founders your size, across home services, med spa, law, real estate, B2B software, and construction, plus the operators who run sales across our $250M portfolio. Capped at 80 on purpose, so the people beside you are solving problems at your level."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/training/money/context": {
+    "route": "/training/money/context",
+    "title": "$100M Money Models Course: Context & Why Speed Matters",
+    "h1": "$100M Money Models Course: Context and Core Mission Why monetization sits between offers and leads, and how 30-day payba",
+    "headings": [
+      "$100M Money Models Course",
+      "Meet the Acquisition.com Team for a private workshop in Vegas."
+    ],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/workshop-4b": {
+    "route": "/workshop-4b",
+    "title": "Acquisition.com Scaling Workshop · 2 Days · In Person · Las Vegas",
+    "h1": "Build a business that runs without you.",
+    "headings": [
+      "You're still the best operator in your company. That's the problem.",
+      "A business runs on four systems.",
+      "What the two days actually cover",
+      "Fewer than 1 in 20 businesses ever pass $1M a year.",
+      "Most founders who come here almost didn't.",
+      "The founders",
+      "Upcoming Scaling Workshops in Las Vegas",
+      "Owners at your level, in industries like yours",
+      "Where it happens",
+      "See what founders are saying",
+      "Questions founders ask before they come",
+      "Ready to build a business that runs without you?"
+    ],
+    "paragraphs": [
+      "You've built something real. Millions in revenue, a team, customers who come back. The problem is that all of it still runs through you. Two days in Las Vegas with the operators who run our $250M portfolio, building the systems that run it without you.",
+      "These aren't six separate problems. They're what it looks like when a business outgrows the way it's run. You fix them by building the systems the company runs on, and by knowing which one to build first. That's what these two days are for.",
+      "We work through all four with you, then tell you which one to fix first.",
+      "Most of your growth still comes from referrals and word of mouth. That works until it doesn't, and you can't turn it up in a slow month.",
+      "Close rate swings month to month. The big deals still close because you got on the call. Nobody runs the process the way you do, so nobody else can carry it.",
+      "You can handle today's volume. Take on more and quality slips, clients notice, and the team gets stretched thin.",
+      "No clear owner on outcomes, no numbers you trust, meetings that change nothing afterward. Good people pulling in different directions.",
+      "Everyone in this room already has. Two days with founders your size, across home services, construction, real estate, med spas, professional services, and B2B, plus the operators who run our $250M portfolio. Capped at 80 on purpose, so the people beside you are solving problems at your level."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/books": {
+    "route": "/books",
+    "title": "Alex Hormozi Books: The $100M Series | Acquisition.com",
+    "h1": "THE $100M BOOK SERIES",
+    "headings": [
+      "$100M Offers",
+      "$100M Leads",
+      "$100M Money Models",
+      "Get the audiobooks free",
+      "Acquisition.com Workshops",
+      "Alex Hormozi",
+      "FAQs"
+    ],
+    "paragraphs": [
+      "How to make offers so good people feel stupid saying no. Start here if people are not buying.",
+      "How to get strangers to want to buy your stuff. Start here if not enough people know you exist.",
+      "How to make more money from every customer with attraction, upsell, downsell and continuity offers.",
+      "Rather listen? Get the $100M audiobook bundle for your commute or the gym. Tell us where to send it.",
+      "Two days at our Las Vegas HQ working on your business with the team that runs the Acquisition.com portfolio. For owners doing $1M+ a year.",
+      "Alex Hormozi is the co-founder and managing partner of Acquisition.com with his wife, Leila. The portfolio does over $250M a year in revenue. Before Acquisition.com they founded Gym Launch, Prestige Labs and ALAN, and sold all three in 2021.",
+      "He writes the $100M series to share what worked, what didn't, and the expensive mistakes along the way, so you can skip them.",
+      "Which book should I read first?"
+    ],
+    "images": [
+      {
+        "src": "/images/pages/books/alex-hormozi-100m-offers-book-cover.webp",
+        "alt": "$100M Offers book cover by Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/books/alex-hormozi-100m-leads-book-cover.webp",
+        "alt": "$100M Leads book cover by Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/books/alex-hormozi-100m-money-models-book-cover.webp",
+        "alt": "$100M Money Models book cover by Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/training/redone1.webp",
+        "alt": "Acquisition.com Workshop in Las Vegas"
+      },
+      {
+        "src": "/images/pages/books/alexphoto-1.jpg",
+        "alt": "Alex Hormozi"
+      }
+    ],
+    "videoIds": []
+  },
+  "/media": {
+    "route": "/media",
+    "title": "Media",
+    "h1": "OUR MEDIA .",
+    "headings": [
+      "ALEX HORMOZI",
+      "LEILA HORMOZI",
+      "SHARRAN SRIVATSAA"
+    ],
+    "paragraphs": [],
+    "images": [
+      {
+        "src": "/images/pages/media/ink-blue/twitter.png",
+        "alt": "twitter"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/Instagram.png",
+        "alt": "Instagram"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/you-tube.png",
+        "alt": "you-tube"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/threads.png",
+        "alt": "threads"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/100mbooks.png",
+        "alt": "100mbooks"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/podcast.png",
+        "alt": "podcast"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/tiktok.png",
+        "alt": "tiktok"
+      },
+      {
+        "src": "/images/pages/media/ink-blue/linkedIn.png",
+        "alt": "linkedIn"
+      },
+      {
+        "src": "/images/pages/media/purple/youtube.png",
+        "alt": "youtube"
+      },
+      {
+        "src": "/images/pages/media/purple/Instagram.png",
+        "alt": "Instagram"
+      },
+      {
+        "src": "/images/pages/media/purple/Icon-twitter.png",
+        "alt": "Icon-twitter"
+      },
+      {
+        "src": "/images/pages/media/purple/linkedIn.png",
+        "alt": "linkedIn"
+      },
+      {
+        "src": "/images/pages/media/purple/tiktok.png",
+        "alt": "tiktok"
+      },
+      {
+        "src": "/images/pages/media/purple/podcast.png",
+        "alt": "podcast"
+      },
+      {
+        "src": "/images/pages/media/purple/threads.png",
+        "alt": "threads"
+      },
+      {
+        "src": "/images/pages/media/gray/twitter.png",
+        "alt": "Sharran X"
+      },
+      {
+        "src": "/images/pages/media/gray/instagram.png",
+        "alt": "Sharran Instagram"
+      },
+      {
+        "src": "/images/pages/media/gray/youtube.png",
+        "alt": "Sharran YouTube"
+      },
+      {
+        "src": "/images/pages/media/gray/threads.png",
+        "alt": "Sharran Threads"
+      },
+      {
+        "src": "/images/pages/media/gray/substack.png",
+        "alt": "Sharran Substack"
+      }
+    ],
+    "videoIds": []
+  },
+  "/guides": {
+    "route": "/guides",
+    "title": "Guides & Tools | Acquisition.com",
+    "h1": "Guides & Tools",
+    "headings": [
+      "Owners after two days at the Scaling Workshop"
+    ],
+    "paragraphs": [
+      "Includes 90-Day Constraint Worksheet",
+      "Includes CPA & Attorney Question List",
+      "Free download Sales How to close more sales without cutting your price Alex Hormozi Includes Objection Response Picker",
+      "Includes Systems & SOP Audit Builder",
+      "Includes Deal-Structure Worksheet",
+      "Free download Operations How to use AI in your business without becoming a tech company Alex Hormozi Includes One-Workflow AI Automation Brief",
+      "Includes Role-Alignment Worksheet",
+      "Includes Milestone Number Mapper"
+    ],
+    "images": [
+      {
+        "src": "/guides/assets/thumbs/how-to-grow-a-business.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/authors/alex-hormozi-avatar.webp",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/hiring-strategies.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/authors/leila-hormozi-avatar.webp",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/buy-borrow-die.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/authors/sharran-srivatsaa-avatar.webp",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/downloads/scaling-roadmap.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/how-to-close-a-sale.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/how-to-build-business-systems.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/how-to-buy-a-business-with-no-money.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/downloads/leila-frameworks.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/ai-for-small-business.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/images/pages/workshop/Workshop-1.webp",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/how-to-fire-an-employee.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/financial-freedom-milestones.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/how-to-build-a-sales-team.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/decision-making-framework.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/downloads/wealth-roadmap.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/generational-wealth.jpg",
+        "alt": ""
+      },
+      {
+        "src": "/guides/assets/thumbs/small-business-marketing-strategy.jpg",
+        "alt": ""
+      }
+    ],
+    "videoIds": []
+  },
+  "/speaking-request": {
+    "route": "/speaking-request",
+    "title": "Speaking Request",
+    "h1": "Speaking Requests",
+    "headings": [
+      "WANT US TO HELP YOU",
+      "EXPLODE PROFIT?",
+      "BECOME A PORTFOLIO COMPANY"
+    ],
+    "paragraphs": [],
+    "images": [
+      {
+        "src": "/images/training-alex.webp",
+        "alt": "training-alex"
+      }
+    ],
+    "videoIds": []
+  },
+  "/firm": {
+    "route": "/firm",
+    "title": "Meet the team",
+    "h1": "MEET OUR LEADERSHIP TEAM",
+    "headings": [
+      "Alex Hormozi",
+      "Managing Partner,",
+      "Founder",
+      "Leila Hormozi",
+      "Chairwoman",
+      "Sharran Srivatsaa",
+      "Chief Executive Officer",
+      "Neil Assur",
+      "Chief Operating Officer",
+      "Liz Benegas",
+      "General Counsel",
+      "Caio Beleza"
+    ],
+    "paragraphs": [
+      "See how Acquisition.com can help."
+    ],
+    "images": [
+      {
+        "src": "/images/pages/firm/alexhormozi.png",
+        "alt": "Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/firm/leila-hormozi.png",
+        "alt": "Leila Hormozi"
+      },
+      {
+        "src": "/images/pages/firm/sharran-srivatsaa.png",
+        "alt": "Sharran Srivatsaa"
+      },
+      {
+        "src": "/images/pages/firm/neil-assur.jpg",
+        "alt": "Neil Assur"
+      },
+      {
+        "src": "/images/pages/firm/liz-benegas.png",
+        "alt": "Liz Benegas"
+      },
+      {
+        "src": "/images/pages/firm/caio-beleza.png",
+        "alt": "Caio Beleza"
+      },
+      {
+        "src": "/images/pages/firm/web-firm-gymlaunch.webp",
+        "alt": "ACQ_Web_Firm-GymLaunch 1"
+      },
+      {
+        "src": "/images/pages/firm/timeline-breadcrumb.webp",
+        "alt": "timeline-breadcrumb"
+      },
+      {
+        "src": "/images/pages/firm/web-firm-prestigelabs.webp",
+        "alt": "ACQ_Web_Firm-GymLaunch 1"
+      },
+      {
+        "src": "/images/pages/firm/web-firm-alan.webp",
+        "alt": "ACQ_Web_Firm-GymLaunch"
+      },
+      {
+        "src": "/images/pages/firm/alex-leila-hormozi.webp",
+        "alt": "Alex & Leila Hormozi"
+      }
+    ],
+    "videoIds": []
+  },
+  "/workshops": {
+    "route": "/workshops",
+    "title": "Acquisition.com Workshops | 2 Days | In Person | Las Vegas",
+    "h1": "PICK THE ROOM THAT FIXES YOUR CONSTRAINT.",
+    "headings": [
+      "All workshops",
+      "Scaling Workshop",
+      "Marketing Workshop",
+      "Sales Workshop",
+      "Offers Workshop",
+      "Founders who sat in the room.",
+      "Verified Google reviews. Real names, real businesses.",
+      "Still not sure which workshop to come to?",
+      "Frequently asked questions",
+      "Book your call"
+    ],
+    "paragraphs": [
+      "Every workshop runs two days at our Las Vegas headquarters, capped at 100 founders, led by the operators who run Alex and Leila's $250M portfolio. Same room, same team, a different constraint.",
+      "Rooms cap at 100 founders and seats tend to fill around 60 days out.",
+      "Most founders think they have a hundred problems. They usually have one. Find the single constraint capping your growth and leave with the sequence to clear it.",
+      "You could serve more customers than you have. Build the engine that puts qualified leads in front of your team on purpose, at a cost you can afford to repeat.",
+      "You are still the best closer in your company. That is the problem. Build the hiring bar, the ramp and the comp plan that get your team closing without you.",
+      "Next dates to be announced, waitlist open.",
+      "Prospects want what you sell and still argue about price. Rebuild the offer, the guarantee and the terms so the thing you are selling stops competing on cost.",
+      "Filmed on site at the Las Vegas headquarters, on the second afternoon, before anyone had gone home to try it."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/roadmap": {
+    "route": "/roadmap",
+    "title": "Scaling Roadmap",
+    "h1": "Get Your Free Personalized $100M Scaling Roadmap...in under 30 seconds.",
+    "headings": [],
+    "paragraphs": [],
+    "images": [
+      {
+        "src": "/images/pages/roadmap/hero-image.png",
+        "alt": "hero-image"
+      },
+      {
+        "src": "/images/pages/roadmap/quote-desktop.png",
+        "alt": "quote-desktop"
+      },
+      {
+        "src": "/images/pages/roadmap/quote-mobile.webp",
+        "alt": "quote-mobile"
+      }
+    ],
+    "videoIds": []
+  },
+  "/about-leila-hormozi-acquisition": {
+    "route": "/about-leila-hormozi-acquisition",
+    "title": "Leila Hormozi — Acquisition.com",
+    "h1": "Leila Hormozi.",
+    "headings": [
+      "An operator. A leader. Always building.",
+      "Beyond her own words.",
+      "From $1,000 in savings to a $100M net worth by 29. Here’s the story, in her words:",
+      "Nobody’s coming to save you.",
+      "Learning by selling.",
+      "A business nobody planned.",
+      "Three companies, three sales.",
+      "The anti-private-equity firm.",
+      "More than a business conversation.",
+      "People. Standards. Systems.",
+      "Put people in a position to win.",
+      "Make the standard clear."
+    ],
+    "paragraphs": [
+      "Her work is what happens inside a growing company: who you hire, what you expect of them, and the systems that let a team do its best work. In her words, success is available to anybody willing to take successful actions.",
+      "Explore her story , how she builds , and where you can start .",
+      "A few places Leila’s work, ideas, and story have reached.",
+      "From $1,000 in savings to a $100M net worth by 29. Here’s the story, in her words: THE BEGINNING Nobody’s coming to save you. Age 15 First job: Subway sandwich artist in Portage, Michigan. Quits over a voicemail from her boss, and learns who she will work for.",
+      "Arrested six times in 18 months. Wakes up at her parents’ house with the arrest record on her bed. Her dad: “I’m just really afraid you’re going to die.”",
+      "Cuts off the friends who party, moves out on her own, gets back in the gym, and fills the spare hours with Tony Robbins and Jim Rohn tapes. “Nobody’s coming to save you.”",
+      "THE OPERATOR Learning by selling. Age 21 Takes the hardest internship she can find: a top wellness resort, on site, up at 5am, teaching classes all day. “That taught me what hard work feels like.”",
+      "Drives to California the day after graduating, walks into gyms, and takes a commission-only sales job. Four weeks to prove she can sell."
+    ],
+    "images": [
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-portrait.webp",
+        "alt": "Leila Hormozi, Managing Partner and Chairwoman of Acquisition.com, in a white waistcoat, in full color"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-avatar.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/acquisition-com-workshop-las-vegas-leila-hormozi.webp",
+        "alt": "Leila Hormozi speaking with a microphone beside a flip chart at an Acquisition.com workshop"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/build-with-leila-hormozi-podcast.webp",
+        "alt": "BUILD with Leila Hormozi official podcast artwork"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-youtube-episode-artwork.webp",
+        "alt": "Official Leila Hormozi episode artwork about leadership and decision-making"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-the-ed-mylett-show.webp",
+        "alt": "Official episode thumbnail: Leila Hormozi on The Ed Mylett Show"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-the-jasmine-star-show.webp",
+        "alt": "Official episode thumbnail: Leila Hormozi on The Jasmine Star Show"
+      },
+      {
+        "src": "/images/pages/about-leila-hormozi/leila-hormozi-the-blueprint.webp",
+        "alt": "Official episode thumbnail: Leila Hormozi on The Blueprint"
+      }
+    ],
+    "videoIds": [
+      "fABX411MixY",
+      "D5c2p-V3s2k",
+      "EmaL_7j0uWk",
+      "eIPf1s2l-TM",
+      "zEQwYHmcZb4"
+    ]
+  },
+  "/training/wealthstart": {
+    "route": "/training/wealthstart",
+    "title": "Start Here | The Wealth Roadmap | Acquisition.com",
+    "h1": "Start Here",
+    "headings": [
+      "Start Here",
+      "Build your wealth plan live with Sharran"
+    ],
+    "paragraphs": [
+      "Five short lessons from Sharran Srivatsaa on keeping, growing and protecting what your business makes.",
+      "Two days in Las Vegas working through your structure, taxes and investments with your own numbers."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/about-sharran-srivatsaa-acquisition": {
+    "route": "/about-sharran-srivatsaa-acquisition",
+    "title": "Sharran Srivatsaa — Acquisition.com",
+    "h1": "Sharran Srivatsaa.",
+    "headings": [
+      "An operator. An investor. A teacher at heart.",
+      "Beyond his own words.",
+      "One bet.",
+      "From the court to Wall Street.",
+      "The first billion-dollar business.",
+      "Real.",
+      "Third time, with his best friends.",
+      "More than a business conversation.",
+      "I’ve been through all 5 Money Milestones.",
+      "A few ideas that stay with you.",
+      "Where should I start?",
+      "I want to know when I can be financially free."
+    ],
+    "paragraphs": [
+      "His career connects Wall Street, real estate, and entrepreneurship. His teaching connects ambitious goals to the decisions, people, and daily work it takes to reach them.",
+      "Explore his story , his writing , and where you can start .",
+      "From business publications to people who have worked alongside him.",
+      "Becomes a semi-pro at tennis. Sleeps 16 hours on a cardboard box to get a visa. Gets into college in the U.S. on one bet from his parents: that he would make it in America.",
+      "Works as a janitor to pay the bills during college.",
+      "Sells his first startup. Goes back to tennis.",
+      "THE EARLY CAREER From the court to Wall Street. Age 23 Coaches Richard Branson, Bill Gates and other wealthy people on the planet.",
+      "Gets his MBA at Vanderbilt. In his words: “I do not recommend it today.” Meets his wife."
+    ],
+    "images": [
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-portrait.webp",
+        "alt": "Sharran Srivatsaa, CEO and Managing Partner of Acquisition.com, seated in an orange chair, in full color"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/money-milestone-1-margin.webp",
+        "alt": "Young Sharran playing guitar on a balcony at night"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/money-milestone-2-optionality.webp",
+        "alt": "Sharran stringing a tennis racquet in a tennis pro shop"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/money-milestone-3-net-100k.webp",
+        "alt": "Sharran in a suit and gold tie, early in his career"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/money-milestone-4-equity-rich.webp",
+        "alt": "Sharran in front of the Teles Properties sign"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/money-milestone-5-your-terms.webp",
+        "alt": "Sharran at the Nasdaq podium for Real Brokerage"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/acquisition-com-workshop-las-vegas.webp",
+        "alt": "Business owners working together at an Acquisition.com workshop in Las Vegas"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/business-school-podcast-sharran-srivatsaa.webp",
+        "alt": "Business School with Sharran Srivatsaa official podcast artwork"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/business-school-episode-lessons-behind-the-resume.webp",
+        "alt": "Official Business School episode artwork: the lessons behind the résumé"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-the-passionate-few.webp",
+        "alt": "Official episode thumbnail featuring Sharran Srivatsaa and Omar Elattar"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-the-empire-show.webp",
+        "alt": "Official Empire Podcast Show episode thumbnail featuring Sharran Srivatsaa"
+      },
+      {
+        "src": "/images/pages/about-sharran-srivatsaa/sharran-srivatsaa-working-lunch-leila-hormozi.webp",
+        "alt": "Official Working Lunch episode thumbnail featuring Sharran Srivatsaa and Leila Hormozi"
+      }
+    ],
+    "videoIds": [
+      "ohZ8pRxAXZ8",
+      "o367cYNUrfg",
+      "XzgnD71hYrg"
+    ]
+  },
+  "/podcast": {
+    "route": "/podcast",
+    "title": "The Game",
+    "h1": "ALEX HORMOZI PODCAST APPEARANCES",
+    "headings": [
+      "THE GAME w/ Alex Hormozi",
+      "Diary Of A CEO with Steven Bartlett",
+      "Impact Theory with Tom Bilyeu",
+      "School of Greatness with Lewis Howes",
+      "REAL AF with Andy Frisella",
+      "The Ed Mylett Show with Ed Mylett",
+      "Modern Wisdom with Chris Williamson"
+    ],
+    "paragraphs": [
+      "We've got roll up your sleeves kind of hustle with a little bit of cleverness and a lot of heart. Hosted by Alex Hormozi."
+    ],
+    "images": [],
+    "videoIds": [
+      "x3e73Qn6NOo",
+      "JRPChBZ0Rjo",
+      "JPCJEtMXOu0",
+      "SYfGyxxMhU4",
+      "ukLdbcsBCWM",
+      "JuNOFW-oVn8"
+    ]
+  },
+  "/podcast-request": {
+    "route": "/podcast-request",
+    "title": "Podcast Request",
+    "h1": "Podcast Requests",
+    "headings": [],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/salesteams": {
+    "route": "/salesteams",
+    "title": "Free Course: $100M Sales Teams | Acquisition.com",
+    "h1": "Get Alex’s free $100M Sales Teams course",
+    "headings": [
+      "What's your name?",
+      "Where should we email it?",
+      "What is your phone number?",
+      "Last one: tell us about your business.",
+      "What’s inside"
+    ],
+    "paragraphs": [
+      "How we train and ramp new reps to KPI in half the time, from the 7 day bootcamp to promoting SDRs into closers.",
+      "How we keep close rates high with our “earn in” process, plus the daily, weekly and monthly rhythms we run."
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/apply": {
+    "route": "/apply",
+    "title": "Acquisition.com",
+    "h1": "WE SCALE GREAT COMPANIES.",
+    "headings": [
+      "STEP 1"
+    ],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/careers": {
+    "route": "/careers",
+    "title": "Acquisition.com Careers",
+    "h1": "How we work together.",
+    "headings": [
+      "Join a world-record breaking team",
+      "We want disciplined team players who trust and win together.",
+      "You build with the long game in mind.",
+      "You hold a high standard.",
+      "You value people over hype.",
+      "You thrive in disciplined execution",
+      "You grow through feedback and challenge",
+      "You win together",
+      "Hybrid Work",
+      "Solving for Scale",
+      "Culture of growth",
+      "What are our values?"
+    ],
+    "paragraphs": [
+      "We’re seeking teammates who lead with trust, work with discipline, and play to win as a team.",
+      "You’re not here for shortcuts. You care about creating businesses that compound over years, not months.",
+      "That means focusing on fundamentals, building systems that scale, and making decisions that stand the test of time.",
+      "You take ownership, sweat the details, and deliver work you’re proud of.",
+      "More than that, you raise the bar for the people around you, because you know high standards pull the whole team forward.",
+      "You know real businesses aren’t built on trends or noise...",
+      "They’re built on trust. You invest in relationships, lead with integrity, and focus on what drives lasting results for founders, teams, and customers.",
+      "Big ideas matter, but execution wins."
+    ],
+    "images": [
+      {
+        "src": "/images/pages/careers/hero-image.webp",
+        "alt": "Hero Video"
+      },
+      {
+        "src": "/images/pages/careers/careers-1.webp",
+        "alt": "careers-1"
+      },
+      {
+        "src": "/images/pages/careers/careers-2.webp",
+        "alt": "careers-2"
+      },
+      {
+        "src": "/images/pages/careers/careers-3.webp",
+        "alt": "careers-3"
+      },
+      {
+        "src": "/images/pages/careers/careers-4.webp",
+        "alt": "careers-4"
+      },
+      {
+        "src": "/images/pages/careers/careers-5.webp",
+        "alt": "careers-5"
+      },
+      {
+        "src": "/images/pages/careers/careers-6.webp",
+        "alt": "careers-6"
+      },
+      {
+        "src": "/images/pages/careers/work-together.webp",
+        "alt": "Working together"
+      },
+      {
+        "src": "/images/pages/careers/hybrid-work.webp",
+        "alt": "hybrid-work"
+      },
+      {
+        "src": "/images/pages/careers/solving-for-scale.webp",
+        "alt": "solving-for-scale"
+      },
+      {
+        "src": "/images/pages/careers/culture-of-growth.webp",
+        "alt": "culture-of-growth"
+      },
+      {
+        "src": "/images/pages/careers/value-1.webp",
+        "alt": "value-1"
+      },
+      {
+        "src": "/images/pages/careers/sincere-candor.webp",
+        "alt": "sincere-candor"
+      },
+      {
+        "src": "/images/pages/careers/unimpeachable-character.webp",
+        "alt": "unimpeachable-character"
+      },
+      {
+        "src": "/images/pages/careers/col-1.webp",
+        "alt": "col-1"
+      },
+      {
+        "src": "/images/pages/careers/col-2.webp",
+        "alt": "col-2"
+      },
+      {
+        "src": "/images/pages/careers/col-3.webp",
+        "alt": "col-3"
+      },
+      {
+        "src": "/images/pages/careers/performers-1.webp",
+        "alt": "performers-1"
+      },
+      {
+        "src": "/images/pages/careers/performers-2.webp",
+        "alt": "performers-2"
+      },
+      {
+        "src": "/images/pages/careers/performers-3.webp",
+        "alt": "performers-3"
+      }
+    ],
+    "videoIds": [
+      "iqAtBbGr3VY"
+    ]
+  },
+  "/about-alex-hormozi-acquisition": {
+    "route": "/about-alex-hormozi-acquisition",
+    "title": "Alex Hormozi — Acquisition.com",
+    "h1": "Alex Hormozi. Entrepreneur. Investor. Author. Co-Founder of Acquisition.com",
+    "headings": [
+      "From sleeping on a gym floor to a 9-figure portfolio.",
+      "Beyond his own words.",
+      "Spent a decade figuring out what works, then gave it all away. Here&#8217;s the story:",
+      "A different path.",
+      "From running a business to building a repeatable process.",
+      "A new chapter with Leila.",
+      "Making the lessons easier to share.",
+      "More than a business conversation.",
+      "The $100M series.",
+      "$100M Offers",
+      "$100M Leads",
+      "$100M Money Models"
+    ],
+    "paragraphs": [
+      "His books answer the 3 questions every business owner has. What do I sell? How do I get people to know about it? How do I make money from it? That&#8217;s Offers , Leads , and Money Models .",
+      "Explore his story , his conversations , and the resources .",
+      "A few places Alex&#8217;s work, ideas, and story have reached.",
+      "Quits consulting to open a gym.",
+      "Closes the sixth and loses everything. Launches 33 more gyms. Loses everything again.",
+      "THE OPERATOR From running a business to building a repeatable process. Age 26 Starts a licensing model as a hail mary. It works. That becomes Gym Launch.",
+      "Launches ALAN, software that helps agencies work their leads.",
+      "May your desires be greater than your obstacles. THE INVESTOR A new chapter with Leila. 2021 Sells 66% of Gym Launch and Prestige Labs at a $46.2M valuation. Sells 75% of ALAN."
+    ],
+    "images": [
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-portrait.webp",
+        "alt": "Alex Hormozi, co-founder of Acquisition.com, in an Acquisition.com cap and black plaid shirt, smiling with his arms folded"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-100m-offers-book.webp",
+        "alt": "$100M Offers by Alex Hormozi, hardcover edition"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-100m-leads-book.webp",
+        "alt": "$100M Leads by Alex Hormozi, hardcover edition"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-100m-money-models-book.webp",
+        "alt": "$100M Money Models by Alex Hormozi, hardcover edition"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-and-leila-hormozi-guinness-world-record.webp",
+        "alt": "Alex and Leila Hormozi holding the Guinness World Records certificate"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/guinness-world-record-certificate-100m-money-models.webp",
+        "alt": "The Guinness World Records certificate beside green copies of $100M Money Models"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-avatar.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/acquisition-com-workshop-las-vegas-alex-hormozi.webp",
+        "alt": "Alex Hormozi on stage taking questions from business owners at Acquisition.com"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/the-game-with-alex-hormozi-podcast.webp",
+        "alt": "The Game with Alex Hormozi official podcast artwork"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/scale-or-fail-with-alex-hormozi.webp",
+        "alt": "Official Scale or Fail episode artwork: If You Hate Selling, Watch This"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-diary-of-a-ceo-steven-bartlett.webp",
+        "alt": "Official episode thumbnail featuring Alex Hormozi and Steven Bartlett"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-modern-wisdom-chris-williamson.webp",
+        "alt": "Official Modern Wisdom episode thumbnail featuring Alex Hormozi"
+      },
+      {
+        "src": "/images/pages/about-alex-hormozi/alex-hormozi-school-of-greatness-lewis-howes.webp",
+        "alt": "Alex Hormozi and Lewis Howes seated together in The School of Greatness studio"
+      }
+    ],
+    "videoIds": [
+      "x3e73Qn6NOo",
+      "erZEpQ9K7hU",
+      "F1usNw09k5o",
+      "wKQiy_cA6OA",
+      "21flGkcZO3A",
+      "8VqSFBMMS4M",
+      "ky1oHHJ5Ne8"
+    ]
+  },
+  "/dmca-policy": {
+    "route": "/dmca-policy",
+    "title": "DMCA Policy",
+    "h1": "",
+    "headings": [],
+    "paragraphs": [
+      "Last Updated: November 16, 2026",
+      "The Digital Millennium Copyright Act (“DMCA”) creates a standardized process for copyright holders (including software developers) to ask Acquisition.com, LLC (“Acquisition.com”) to take down infringing content. You can find more information about the DMCA at the U.S. Copyright Office's official website .",
+      "As with all legal matters, it is always best to consult with a professional about your specific questions or situation. We strongly encourage you to do so before taking any action that might impact your rights. Our guides are NOT legal advice and shouldn't be taken as such.",
+      "A great first step before sending us a takedown notice is to try contacting the user directly.",
+      "Any user affected by your takedown notice may decide to submit a counter notice. If they do, we will re-enable their content within 14 days unless you notify us that you have initiated a legal action seeking to restrain the user from engaging in infringing activity relating to the content on Acquisition.com.",
+      "Acquisition.com exercises little discretion in the process other than determining whether the notices meet the minimum requirements of the DMCA. It is up to the parties (and their lawyers) to evaluate the merit of their claims, bearing in mind that notices must be made under penalty of perjury.",
+      "To submit a notice of claimed copyright infringement, you will need to provide us with the following information:",
+      "If you must send your notice by physical mail, you can do that too, but it will take substantially longer for us to receive and respond to it. Notices we receive via plain-text email have a much faster turnaround than PDF attachments or physical mail. If you still wish to mail us your notice, our physical address is:"
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/disclosure": {
+    "route": "/disclosure",
+    "title": "Disclosure",
+    "h1": "",
+    "headings": [],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/privacy": {
+    "route": "/privacy",
+    "title": "Privacy",
+    "h1": "",
+    "headings": [],
+    "paragraphs": [
+      "Effective Date: October 12, 2026",
+      "You can access specific topics within this statement, including information about the personal information we collect, sale, share, the purposes for which we use and disclose such personal information, and how long we retain such personal information and related subjects, by clicking on the relevant links below:",
+      "SOURCES AND COLLECTION OF PERSONAL INFORMATION",
+      "Voluntarily Submitted Information.",
+      "Automatically Collected Information.",
+      "Publicly Available Information",
+      "If you attend one of our Events or use our services, we may collect publicly available information about you and your business to enhance your profile so we can better customize your Event experience and/or the services we provide to you.",
+      "HOW WE USE YOUR PERSONAL INFORMATION"
+    ],
+    "images": [],
+    "videoIds": []
+  },
+  "/do-not-track": {
+    "route": "/do-not-track",
+    "title": "Do Not Track",
+    "h1": "DO NOT TRACK OR SELL MY PERSONAL INFORMATION",
+    "headings": [],
+    "paragraphs": [],
+    "images": [],
+    "videoIds": []
+  },
+  "/terms": {
+    "route": "/terms",
+    "title": "Terms",
+    "h1": "1 DEFINITIONS",
+    "headings": [],
+    "paragraphs": [
+      "THIS AGREEMENT CONTAINS A RELEASE OF LIABILITY AND WAIVER OF CERTAIN RIGHTS. YOU ARE ADVISED TO READ THIS CAREFULLY BEFORE AGREEING TO ITS TERMS",
+      "These Terms and Conditions (“Terms”) and the policies and other documents referenced in these Terms, together form an agreement (“Agreement”) between you (“you” and “your”) and Acquisition.com, LLC and its affiliates (“Acquisition,” “us,” or “we”).",
+      "If You are entering into this Agreement on behalf of an entity or organization, you represent and warrant to Acquisition that You are authorized to bind that entity or organization to this Agreement, and all references in this agreement to “you” will include that entity or organization.",
+      "This Agreement forms a binding legal agreement between you and Acquisition as of the date you first accept this Agreement (“Effective Date”). You and Acquisition are each a party to this Agreement and together are the parties to this Agreement.",
+      "PLEASE READ THIS AGREEMENT CAREFULLY. THIS AGREEMENT FORMS A LEGALLY BINDING AGREEMENT BETWEEN YOU AND ACQUISITION. BY ACCESSING OR USING THE SITE OR PLATFORMS, INCLUDING ANY CONTENT OR OTHER OFFERINGS, YOU AGREE THAT YOU HAVE READ, UNDERSTAND, AND AGREE TO COMPLY WITH AND BE BOUND BY THIS AGREEMENT.",
+      "ALL CLAIMS AND DISPUTES ARISING UNDER THESE TERMS MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS. CLAIMS OF MORE THAN ONE USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER USER.",
+      "Terms used in this Agreement have the definitions given in this Agreement or, if not defined in this Agreement, have their plain English meaning as commonly interpreted in the United States.",
+      "This Agreement is effective as of the Effective Date and will continue until terminated as set forth herein."
+    ],
+    "images": [],
+    "videoIds": []
+  }
+}

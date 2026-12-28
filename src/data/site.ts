@@ -1,0 +1,224 @@
+export type NavDropdownItem = { label: string; href: string };
+export type NavItem = { label: string; href?: string; children?: NavDropdownItem[] };
+
+export const BRAND = {
+  name: '10xbyai',
+  legal: 'Mango Tree Technology LLP',
+  email: 'hello@mangotreetechnology.com',
+  website: 'https://www.10xbyai.com',
+  logoLight: '/images/ai10x-logo-light.png',
+  logoBadge: '/images/ai10x-logo-dark.png',
+  founderHero: '/images/hero-founder-10x.png',
+  robotHero: '/images/hero-robot-10x.png',
+};
+
+export const NAV_ITEMS: NavItem[] = [
+  {
+    label: 'Workshops',
+    href: '/workshops',
+    children: [
+      { label: 'Scaling Workshop', href: '/workshop-4b' },
+      { label: 'Marketing Workshop', href: '/workshop-marketing' },
+      { label: 'Sales Workshop', href: '/workshop-sales' },
+      { label: 'Offers Workshop', href: '/workshop-offers' },
+      { label: 'Wealth Workshop', href: '/workshop-wealth' },
+    ],
+  },
+  {
+    label: 'Education',
+    children: [
+      { label: 'Scaling Course', href: '/training/scalingstart' },
+      { label: 'Offers Course', href: '/training/offers' },
+      { label: 'Leads Course', href: '/training/leads' },
+      { label: 'Money Models Course', href: '/training/money/context' },
+      { label: 'Wealth Course', href: '/training/wealthstart' },
+      { label: '$100M Sales Teams Course', href: '/salesstart' },
+      { label: 'Books', href: '/books' },
+      { label: 'Guides & Tools', href: '/guides' },
+    ],
+  },
+  {
+    label: 'Media',
+    children: [
+      { label: 'Socials', href: '/media' },
+      { label: 'Listen to The Game', href: '/podcast' },
+      { label: 'Invite Alex to a podcast', href: '/podcast-request' },
+      { label: 'Book Speaking Engagements', href: '/speaking-request' },
+    ],
+  },
+  {
+    label: 'Partner With Us',
+    children: [
+      { label: 'Partner with Us', href: '/apply' },
+      { label: 'Ventures', href: '/products' },
+      { label: 'Real Estate', href: '/roadmap-5dept' },
+    ],
+  },
+  { label: 'About the Firm', href: '/firm' },
+  { label: 'Careers', href: '/careers' },
+];
+
+export const STATS = [
+  { value: '32+', label: 'Indian Languages' },
+  { value: '<10s', label: 'First Response' },
+  { value: '98%', label: 'Message Opens' },
+  { value: '3×', label: 'Conversion Uplift' },
+];
+
+export const HOME_PRODUCTS = [
+  {
+    tag: 'Voice AI • WhatsApp',
+    title: 'AiTelemate & AiWhatsappAgent',
+    desc: 'Answers inbound calls & WhatsApp chats 24/7 in 32+ Indian languages with <10s response.',
+    img: '/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp',
+    primary: { label: 'View Details', href: '/products' },
+    secondary: { label: 'Book Demo', href: '/business-kundali' },
+  },
+  {
+    tag: 'Lead Engine',
+    title: 'AI Automated Lead Management',
+    desc: 'Capture from Meta, Google, forms & calls with auto qualification and ERP/CRM sync.',
+    img: '/images/pages/home/alex-hormozi-100m-offers-book-offer-creation-course.webp',
+    primary: { label: 'View Details', href: '/products' },
+    secondary: { label: 'Book Demo', href: '/business-kundali' },
+  },
+  {
+    tag: 'Accountability',
+    title: 'Daily Task AI-Tracker',
+    desc: 'Real-time employee tasks, geo-attendance, AI follow-up calls & WhatsApp manager alerts.',
+    img: '/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp',
+    primary: { label: 'View Details', href: '/products' },
+    secondary: { label: 'Book Demo', href: '/business-kundali' },
+  },
+  {
+    tag: 'Command Center',
+    title: 'Human + AI-Powered CRM',
+    desc: 'AI qualifies and follows up automatically so your reps focus strictly on closing deals.',
+    img: '/images/pages/home/scaling-workshop.webp',
+    primary: { label: 'Explore CRM System', href: '/products' },
+  },
+];
+
+export const FULL_PRODUCTS = [
+  {
+    tag: 'Voice AI',
+    title: 'AiTelemate',
+    desc: 'Answers inbound enquiries, runs AI qualification calls, and books appointments 24/7 in 32+ Indian languages.',
+    points: ['<10s first response time', 'Natural multilingual voice AI', 'Instant CRM handoff & summaries'],
+  },
+  {
+    tag: 'WhatsApp AI',
+    title: 'AiWhatsappAgent',
+    desc: 'Instant WhatsApp replies, automated follow-ups, failed-payment recovery & founder summary agent.',
+    points: ['98% message open rate', 'Daily WhatsApp business summaries', 'Free lifetime bonus: AiWhatsappMate'],
+  },
+  {
+    tag: 'Lead Engine',
+    title: 'AI Automated Lead Management',
+    desc: 'Unified capture from Meta, Google, website forms & calls with welcome flows and payment reminders.',
+    points: ['Zero lost B2B inquiries', 'Automated follow-up cadence', 'Bi-directional CRM/ERP sync'],
+  },
+  {
+    tag: 'Team Execution',
+    title: 'Daily Task AI-Tracker',
+    desc: 'Track daily/weekly/monthly tasks, screen activity, attendance & geo-location with AI follow-up calls.',
+    points: ['AI calls staff on pending tasks', 'Real-time WhatsApp manager alerts', 'Monthly performance insights'],
+  },
+  {
+    tag: 'Command Center',
+    title: 'Human + AI-Powered CRM',
+    desc: 'AI handles repetitive qualification and reminders; your human sales team closes high-intent prospects.',
+    points: ['Live lead scoring & pipeline', 'Built-in calling & routing', 'Exception-led owner dashboards'],
+  },
+  {
+    tag: 'Enterprise',
+    title: 'Custom ERP & AI Services',
+    desc: 'End-to-end integration across Tally, Zoho, SAP & Salesforce engineered by Mango Tree Technology LLP.',
+    points: ['5-Department automation rollout', 'Role-based security controls', '10× leverage & measurable ROI'],
+  },
+];
+
+export const DEPARTMENTS = [
+  { num: '01', tag: 'Lead Capture', title: 'Marketing', desc: 'Captures inbound leads from Meta, Google, website & calls automatically with zero leakage.' },
+  { num: '02', tag: 'Qualification', title: 'Sales', desc: 'Instant AI qualification calls & WhatsApp follow-ups in 32+ languages with clean rep handoffs.' },
+  { num: '03', tag: 'Delivery', title: 'Production', desc: 'Automated delivery milestones, proactive status updates & delay alerts before escalations.' },
+  { num: '04', tag: 'Execution', title: 'Operations', desc: 'Daily check-ins, payment follow-ups & one-click bi-directional ERP/CRM sync.' },
+  { num: '05', tag: 'Accountability', title: 'HR & Training', desc: 'Geo-location attendance, screen tracking, AI follow-up calls & monthly reports.' },
+];
+
+export const COURSES = [
+  { num: '01', title: 'AI Autopilot Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
+  { num: '02', title: 'AI Sales & Calling Playbook', href: '/training/offers', desc: 'Build 24/7 multilingual qualification flows with <10s response time.' },
+  { num: '03', title: 'WhatsApp Automation Course', href: '/training/leads', desc: 'Turn WhatsApp into your highest-converting sales & reporting engine.' },
+  { num: '04', title: 'Zero-Code Operations Course', href: '/training/money/context', desc: 'Connect ads, forms, calls, Tally, Zoho & ERP into one closed loop.' },
+  { num: '05', title: 'AI Team & Accountability', href: '/training/scalingstart', desc: 'Drive real team adoption with AI follow-up calls & transparent KPIs.' },
+  { num: '06', title: '5-Dept AI Scaling Program', href: '/roadmap-5dept', desc: 'Complete rollout across Marketing, Sales, Production, Ops & HR.' },
+];
+
+export const HOME_FAQS = [
+  {
+    q: 'What is the 10xbyai AI Business Autopilot System?',
+    a: 'It is one connected AI operating system by Mango Tree Technology LLP combining Voice AI (AiTelemate), WhatsApp AI (AiWhatsappAgent), AI Lead Management, Daily Task AI-Tracker, and Human + AI CRM — built with zero coding required.',
+  },
+  {
+    q: 'How do I book the 1:1 Business Kundali (₹999)?',
+    a: 'Click any “Book ₹999 Session” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, Script Kit, plus FREE lifetime access to AiWhatsappMate.',
+  },
+  {
+    q: 'Which businesses benefit most from 10xbyai?',
+    a: 'MSME and mid-size founders with growing sales, manual daily firefighting, missed follow-ups, or tight margins who want their entire team executing smoothly inside WhatsApp, calls, and CRM.',
+  },
+  {
+    q: 'Who powers 10xbyai?',
+    a: '10xbyai is engineered by Mango Tree Technology LLP (5+ years track record, global MSME delivery). Reach us anytime at hello@mangotreetechnology.com.',
+  },
+];
+
+export const FUNNEL_TIERS = [
+  { level: 'Level 1 • Live Webinar', name: 'B2B AI Autopilot Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
+  { level: 'Level 2 • Most Popular', name: '1:1 Business Kundali', price: '₹999', note: 'one-time', desc: '45-min founder audit, Qualification Blueprint, 5-Dept Roadmap, ROI Audit + FREE lifetime AiWhatsappMate.', cta: 'Book Your Slot →', href: '/business-kundali', featured: true },
+  { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AiTelemate, AiWhatsappAgent, Daily Task AI-Tracker, AI CRM & Lead Management.', cta: 'Explore Suite', href: '/products', featured: false },
+  { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
+];
+
+export const FOOTER_COLS = [
+  {
+    title: 'Courses',
+    links: [
+      { label: 'Scaling Course', href: '/training/scalingstart' },
+      { label: 'Offers Course', href: '/training/offers' },
+      { label: 'Leads Course', href: '/training/leads' },
+      { label: 'Money Models Course', href: '/training/money/context' },
+      { label: 'Wealth Course', href: '/training/wealthstart' },
+      { label: '$100M Sales Teams Course', href: '/salesstart' },
+    ],
+  },
+  {
+    title: 'Media',
+    links: [
+      { label: 'Socials', href: '/media' },
+      { label: 'Listen to The Game', href: '/podcast' },
+      { label: 'Invite Alex to a podcast', href: '/podcast-request' },
+      { label: 'Book Speaking Engagements', href: '/speaking-request' },
+    ],
+  },
+  {
+    title: 'About ACQ',
+    links: [
+      { label: 'About the Firm', href: '/firm' },
+      { label: 'Alex Hormozi', href: '/about-alex-hormozi-acquisition' },
+      { label: 'Leila Hormozi', href: '/about-leila-hormozi-acquisition' },
+      { label: 'Sharran Srivatsaa', href: '/about-sharran-srivatsaa-acquisition' },
+      { label: 'Careers', href: '/careers' },
+      { label: 'Partner With Us', href: '/apply' },
+    ],
+  },
+  {
+    title: 'Explore',
+    links: [
+      { label: 'Workshops', href: '/workshops' },
+      { label: 'Books', href: '/books' },
+      { label: 'Guides & Tools', href: '/guides' },
+    ],
+  },
+];
