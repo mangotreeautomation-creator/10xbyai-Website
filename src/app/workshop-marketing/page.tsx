@@ -126,10 +126,10 @@ export default function MarketingWorkshopPage() {
         <div className="container">
           <h1 style={{ lineHeight: 1.06, marginBottom: 28, maxWidth: 'none' }}>
             <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 10 }}>
-              $1M+ Business Owners:
+              Stop Losing Leads You Paid For:
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.7vw, 34px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.24, maxWidth: 840, margin: '0 auto' }}>
-              You could serve more customers. Your marketing isn’t bringing them in.
+              Find where marketing leaks profit — and build an AI engine that fills your calendar.
             </span>
           </h1>
 

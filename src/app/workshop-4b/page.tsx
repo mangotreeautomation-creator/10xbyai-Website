@@ -91,10 +91,10 @@ export default function Workshop4bPage() {
         <div className="container" style={{ maxWidth: 1080 }}>
           <h1 style={{ lineHeight: 1.06, marginBottom: 30, maxWidth: 'none' }}>
             <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 10 }}>
-              $1M+ Business Owners:
+              Want to 2x–3x Your Business?
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.6vw, 33px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.22 }}>
-              Build a business that runs without you.
+              Start with your Business Kundli — then build a system that runs without you.
             </span>
           </h1>
 

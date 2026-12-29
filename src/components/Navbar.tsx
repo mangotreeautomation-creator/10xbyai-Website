@@ -40,10 +40,10 @@ export default function Navbar() {
   return (
     <>
       <div className="site-topbar">
-        <Link href="/salesteams" className="topbar-link" onClick={closeAll}>
+        <Link href="/workshop-4b#sc-form" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
           <span>
-            <strong>Alex&apos;s $100M Sales Teams course is live:</strong> Watch it free →
+            <strong>Decode Your Business Kundli:</strong> Spot every hidden profit leak &amp; 2x–3x with AI →
           </span>
         </Link>
       </div>

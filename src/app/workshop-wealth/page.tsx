@@ -90,10 +90,10 @@ export default function WealthWorkshopPage() {
         <div className="container">
           <h1 style={{ lineHeight: 1.06, marginBottom: 28, maxWidth: 'none' }}>
             <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 12 }}>
-              $3M+ Business Owners:
+              Built the Revenue. Keeping Enough?
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(20px, 2.8vw, 36px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.24, maxWidth: 880, margin: '0 auto' }}>
-              You won the money game. The wealth game has different rules.
+              Turn hidden profit leaks into compounding wealth with systems built for owners.
             </span>
           </h1>
           <p style={{ fontSize: 16, color: '#d8e2dc', marginBottom: 22, fontWeight: 500 }}>The video below is for you:</p>

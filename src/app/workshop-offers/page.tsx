@@ -88,10 +88,10 @@ export default function OffersWorkshopPage() {
 
           <h1 style={{ lineHeight: 1.06, marginBottom: 28, maxWidth: 'none' }}>
             <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(32px, 5.4vw, 68px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.05, marginBottom: 12 }}>
-              BUILD OFFERS SO GOOD THEY SCALE WITHOUT YOU
+              STOP DISCOUNTING TO WIN CLIENTS
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(18px, 2.3vw, 28px)', fontWeight: 500, letterSpacing: '-0.01em', lineHeight: 1.3, maxWidth: 860, margin: '0 auto' }}>
-              A 2-day, in-person workshop where you rebuild the single most valuable asset in your business... your offer.
+              Use your Business Kundli insights to craft an offer buyers choose first — and scale without you.
             </span>
           </h1>
 

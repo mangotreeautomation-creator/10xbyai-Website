@@ -11,9 +11,9 @@ export default function HomePage() {
           <img src={BRAND.founderHero} alt="10xbyai Founder" className="hero-side-img hero-img-founder" />
 
           <div className="hero-center">
-            <h1 className="hero-title">Put Your Business On AI 10XBYAI?</h1>
+            <h1 className="hero-title">Do You Want to 2x–3x Your Business?</h1>
             <p className="hero-sub">
-              End daily firefighting, align staff execution, and protect net profit — zero coding required.
+              First we read your Business Kundli to reveal what&apos;s costing you profit — then we build the AI system that scales you without chaos.
             </p>
             <Link href="/workshop-4b#sc-form" className="btn-forest" style={{ padding: '16px 36px', fontSize: 15 }}>
               I&apos;M READY TO SCALE
@@ -46,13 +46,13 @@ export default function HomePage() {
             <img src="/images/pages/home/roadmap-stage.webp" alt="5-Department AI Framework" />
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>
-                5-Department AI Framework
+                Business Kundli → 5-Dept AI System
               </h2>
               <p style={{ color: '#4e5652', marginBottom: 24, fontSize: 15.5 }}>
-                AI handles repetition across Marketing, Sales, Production, Operations &amp; HR — your team handles relationships and closing.
+                We pinpoint negative profit leaks and positive growth levers across Marketing, Sales, Production, Operations &amp; HR — then automate what repeats.
               </p>
               <Link href="/roadmap-5dept" className="btn-forest">
-                Get My AI 10XBYAI Roadmap
+                Get My Business Kundli Roadmap
               </Link>
             </div>
           </div>
