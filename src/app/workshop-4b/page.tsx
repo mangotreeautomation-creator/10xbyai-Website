@@ -1,72 +1,71 @@
-import Link from 'next/link';
 import VidalyticsPlayer from '@/components/VidalyticsPlayer';
 import ScalingScheduler from '@/components/ScalingScheduler';
 import FaqAccordion from '@/components/FaqAccordion';
 import { HOME_FAQS } from '@/data/site';
 
 const INDUSTRIES = [
-  'Home services and trades',
-  'Construction and home building',
-  'Real estate and housing',
-  'Industrial, manufacturing, and equipment',
-  'Logistics and distribution',
-  'Healthcare and medical',
-  'Health, wellness, and fitness',
-  'Legal',
-  'Financial services and accounting',
-  'Technology and software',
-  'Marketing and media',
-  'Education',
-  'Coaching and consulting',
-  'Engineering and professional services',
-  'Automotive',
-  'Hospitality and consumer',
-  'Nonprofit',
-  'Business-to-government',
-  'B2B services',
+  'Manufacturing & Industrial',
+  'Construction & Infra',
+  'Real Estate & Developers',
+  'Trading & Distribution',
+  'Logistics & Supply Chain',
+  'Healthcare & Clinics',
+  'Pharma & Diagnostics',
+  'Wellness & Fitness',
+  'Legal & CA Firms',
+  'Financial Services',
+  'IT & SaaS Companies',
+  'Marketing & Media',
+  'Education & EdTech',
+  'Coaching & Consulting',
+  'Engineering Services',
+  'Automotive & Dealers',
+  'Hospitality & Retail',
+  'B2B Enterprises',
+  'D2C & E-Commerce',
   'And many more',
 ];
 
 const SYMPTOMS = [
-  'You take time off and come back to a list of decisions nobody would make without you.',
-  "Revenue went up and your take-home didn't.",
-  'You hired good people, and still answer the same questions every week.',
-  "You know roughly what your numbers are. You couldn't pull them today.",
-  "You don't lack hustle, but it's no longer the core driver of revenue.",
-  "You have ten things to fix, but you're not sure which one drives the most growth.",
+  'Step away for two days and every critical decision waits inside your WhatsApp.',
+  'Sales climbed this year, yet 25–35% of profit quietly leaked out.',
+  'You hired capable people, yet the team still chases you for daily answers.',
+  'Leads go cold after day two because follow-ups rely on memory, not systems.',
+  'You know roughly how the business is doing — you cannot see live numbers today.',
+  'Too many tools, zero connected execution across Marketing, Sales, Ops & HR.',
 ];
 
 const FOUR_SYSTEMS = [
   {
     num: '01',
-    title: 'How You Get Customers',
-    desc: "Most of your growth still comes from referrals and word of mouth. That works until it doesn't, and you can't turn it up in a slow month.",
+    title: 'Lead & Follow-Up Engine',
+    desc: 'Stop losing paid enquiries to slow replies. AI Call and WhatsApp AI Messages respond in under 10 seconds, qualify leads, and keep every prospect warm.',
   },
   {
     num: '02',
-    title: 'How You Sell',
-    desc: 'Close rate swings month to month. The big deals still close because you got on the call. Nobody runs the process the way you do, so nobody else can carry it.',
+    title: 'Human + AI Sales Flow',
+    desc: 'Let AI handle repetitive first-level calls and reminders so your closers focus purely on high-intent buyers and bigger deals.',
   },
   {
     num: '03',
-    title: 'How You Deliver',
-    desc: "You can handle today's volume. Take on more and quality slips, clients notice, and the team gets stretched thin.",
+    title: 'Daily Team Execution',
+    desc: 'Replace scattered updates with a Daily Task Tracker, attendance visibility, and automated alerts whenever work slips.',
   },
   {
     num: '04',
-    title: 'How It All Runs',
-    desc: 'No clear owner on outcomes, no numbers you trust, meetings that change nothing afterward. Good people pulling in different directions.',
+    title: 'Live Founder Control',
+    desc: 'One connected Business Kundli view showing real profit leaks, department health, and what to fix first — zero guesswork.',
   },
 ];
 
 const TWO_DAYS_ITEMS = [
-  'How to look at your business the way an investor does, so your time goes to what actually moves it.',
-  'The six numbers that decide what your company is worth, and how to move each one.',
-  'The five risks that make a company worth less, starting with the one where everything depends on you.',
-  'You score your own business live on eleven metrics and leave with your own number.',
-  "How to find what's capping you right now, and what to do about it first.",
-  'How to get out of the middle: what to hand off, who to hand it to, and how to know it will hold.',
-  'Day two, in small groups by revenue, working on your own business with our operators.',
+  'A complete Business Kundli audit revealing every negative leak dragging down your margin.',
+  'Your strongest positive growth levers — ranked by exact 2x–3x revenue and profit impact.',
+  'Live mapping of Marketing, Sales, Production, Operations, and HR into one AI-ready flow.',
+  'Where AI Call and WhatsApp AI Messages recover missed leads without adding headcount.',
+  'How to align every employee through daily task accountability and exception-only alerts.',
+  'A clean, zero-coding rollout sequence tailored to your team size and existing ERP/CRM.',
+  'Actionable 90-day execution blueprint built directly on your real business numbers.',
 ];
 
 const COLLAGE = [
@@ -86,50 +85,69 @@ const TESTIMONIAL_IDS = [
 export default function Workshop4bPage() {
   return (
     <>
-      {/* 1. Dark Forest Hero — Exact crisp 2-line headline + Real Hero Video */}
+      {/* 1. Dark Forest Hero — Single-line Executive Headline + Preserved Subheadline + Real Hero Video */}
       <section className="page-hero" style={{ paddingTop: 52, paddingBottom: 64 }}>
-        <div className="container" style={{ maxWidth: 1080 }}>
+        <div className="container">
           <h1 style={{ lineHeight: 1.06, marginBottom: 30, maxWidth: 'none' }}>
-            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 10 }}>
-              Want to 2x–3x Your Business?
+            <span
+              style={{
+                display: 'block',
+                color: '#ffffff',
+                fontSize: 'clamp(30px, 5.2vw, 68px)',
+                fontWeight: 800,
+                letterSpacing: '-0.03em',
+                lineHeight: 1.04,
+                marginBottom: 12,
+              }}
+            >
+              ₹10Cr+ Business Owners:
             </span>
-            <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.6vw, 33px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.22 }}>
+            <span
+              style={{
+                display: 'block',
+                color: '#f2f5f3',
+                fontSize: 'clamp(19px, 2.5vw, 32px)',
+                fontWeight: 600,
+                letterSpacing: '-0.015em',
+                lineHeight: 1.24,
+              }}
+            >
               Start with your Business Kundli — then build a system that runs without you.
             </span>
           </h1>
 
-          <div style={{ maxWidth: 820, margin: '0 auto 30px' }}>
+          <div style={{ maxWidth: 920, margin: '0 auto 30px' }}>
             <VidalyticsPlayer id="dIKsAOKOfqVMrD08" aspect="16 / 9" />
           </div>
 
-          <a href="#sc-form" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
-            Apply for a seat →
+          <a href="#sc-form" className="btn-white" style={{ padding: '16px 40px', fontSize: 15.5, fontWeight: 800 }}>
+            Book Your Business Kundli →
           </a>
 
           <div style={{ marginTop: 18, fontSize: 13.5, color: '#d8e2dc' }}>
-            ★★★★★ <strong style={{ color: '#fff' }}>4.9 rating</strong> • 5,000+ founders attended • 80 seats per workshop
+            ★★★★★ <strong style={{ color: '#fff' }}>32+ Indian languages</strong> • &lt;10s first response • 2x–3x profit focus
           </div>
         </div>
       </section>
 
-      {/* 2. Workshop Photo + Problem & Symptoms (exact Screenshots 2 & 3 layout) */}
+      {/* 2. Workshop Photo + Problem & Symptoms */}
       <section className="section section-white">
         <div className="container">
           <div className="grid-2" style={{ gap: 56, alignItems: 'center' }}>
             <div>
               <img
                 src="/images/wf/workshop_4b_6.webp"
-                alt="Founders Workshop Session"
+                alt="10xbyai Business Kundli Strategy Session"
                 style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf', marginBottom: 28 }}
               />
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(28px, 3.6vw, 44px)', margin: 0 }}>
-                You&apos;re still the best operator in your company. That&apos;s the problem.
+                More people and more tools won&apos;t fix a broken operating system.
               </h2>
             </div>
 
             <div>
               <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#4e5652', marginBottom: 18 }}>
-                Typical symptoms:
+                Signs your business needs a Kundli audit:
               </div>
               <div style={{ display: 'grid', gap: 16 }}>
                 {SYMPTOMS.map((s) => (
@@ -139,24 +157,24 @@ export default function Workshop4bPage() {
                 ))}
               </div>
               <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#152720', lineHeight: 1.65 }}>
-                These aren&apos;t six separate problems. They&apos;re what it looks like when a business outgrows the way it&apos;s run. You fix them by building the systems the company runs on, and by knowing which one to build first.
+                Your team isn&apos;t the problem — missing systems are. A Business Kundli reveals every negative leak first, then shows exactly which AI workflow unlocks 2x–3x growth fastest.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 3. Four Systems + 2x2 Real Vertical Video Testimonials (exact Screenshot 4 layout) */}
+      {/* 3. Four Systems + 2x2 Real Vertical Video Testimonials */}
       <section className="section section-cream">
         <div className="container">
           <div className="grid-2" style={{ gap: 56, alignItems: 'start' }}>
             <div>
-              <span className="eyebrow">The Four Systems</span>
+              <span className="eyebrow">From Kundli to Execution</span>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
-                A business runs on four systems.
+                One connected AI system built around four pillars.
               </h2>
               <p style={{ color: '#4e5652', fontSize: 16, marginBottom: 28 }}>
-                We work through all four with you, then tell you which one to fix first.
+                AI handles repetitive calls, messages, tracking, and follow-ups — your team focuses on judgment, relationships, and closing.
               </p>
               <div className="grid-2" style={{ gap: 16 }}>
                 {TESTIMONIAL_IDS.map((vid) => (
@@ -180,13 +198,13 @@ export default function Workshop4bPage() {
         </div>
       </section>
 
-      {/* 4. What the two days actually cover + 2x2 Photo Collage (exact Screenshot 5 layout) */}
+      {/* 4. What your Business Kundli & System Build cover */}
       <section className="section section-white">
         <div className="container">
           <div className="grid-2" style={{ gap: 56, alignItems: 'center' }}>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 24 }}>
-                What the two days actually cover
+                What your Business Kundli &amp; AI blueprint deliver
               </h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 16 }}>
                 {TWO_DAYS_ITEMS.map((item) => (
@@ -203,7 +221,7 @@ export default function Workshop4bPage() {
                 <img
                   key={src}
                   src={src}
-                  alt={`Workshop Session ${i + 1}`}
+                  alt={`10xbyai Strategy Session ${i + 1}`}
                   style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #e2decf' }}
                 />
               ))}
@@ -212,50 +230,50 @@ export default function Workshop4bPage() {
         </div>
       </section>
 
-      {/* 5. Fewer than 1 in 20 + Split Photo (exact Screenshot 6 layout) */}
+      {/* 5. Built for Founders Who Refuse to Stay the Bottleneck */}
       <section className="section section-cream">
         <div className="container">
-          <div className="section-head" style={{ maxWidth: 780 }}>
-            <h2 className="section-title">Fewer than 1 in 20 businesses ever pass $1M a year.</h2>
+          <div className="section-head" style={{ maxWidth: 820 }}>
+            <h2 className="section-title">Most founders wait until firefighting breaks growth.</h2>
             <p className="section-sub">
-              Everyone in this room already has. Capped at 80 on purpose, so the founders beside you are solving problems at your level.
+              Start with one high-leak workflow, measure saved hours and recovered revenue, and scale to 2x–3x leverage without coding.
             </p>
           </div>
 
           <div className="grid-2" style={{ gap: 48, alignItems: 'center', marginTop: 40 }}>
             <div>
-              <span className="eyebrow">&ldquo;I can&apos;t be gone two days&rdquo;</span>
+              <span className="eyebrow">Founder Reality Check</span>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
-                Most founders who come here almost didn&apos;t.
+                Too busy inside the business to step back? That&apos;s the exact leak.
               </h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 24 }}>
-                Busy season. A bid pending. Nobody who can cover the phone. It&apos;s a real problem, and it&apos;s the same problem the two days are built to fix. A business that can&apos;t run without you for two days won&apos;t run without you for two weeks either.
+                Missed follow-ups, manual reporting, and owner-dependent approvals compound quietly every month. A clear Business Kundli shows both what is dragging profit down and the fastest AI system to fix it permanently.
               </p>
-              <Link href="/apply" className="btn-forest">Apply for a seat →</Link>
+              <a href="#sc-form" className="btn-forest">Book Your Business Kundli →</a>
             </div>
 
             <img
               src="/images/wf/workshop_4b_10.webp"
-              alt="Founders talking at workshop"
+              alt="Founders aligning on AI execution"
               style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }}
             />
           </div>
         </div>
       </section>
 
-      {/* 6. Exact #sc-bk Booking Split Section (Wide executive layout — clean ~2in side margin only) */}
+      {/* 6. Full #sc-bk / #sc-form Booking Split Section */}
       <section id="sc-bk" className="section section-cream" style={{ scrollMarginTop: 100 }}>
         <div className="container">
           <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '0.95fr 1.05fr', gap: 44, alignItems: 'start' }}>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
-                Owners at your level, in industries like yours
+                Custom AI systems built for growing industries
               </h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 14 }}>
-                This is for owners doing over $1M a year. If you&apos;re still hunting for product-market fit, this isn&apos;t your room yet.
+                Whether you run manufacturing, real estate, services, or distribution, every Kundli audit maps your real workflows before we automate a single step.
               </p>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 28 }}>
-                The mechanics are the same whether you&apos;re in the trades, services, or B2B. We group the room by revenue, so the owner beside you is solving problems your size.
+                Pick a slot on the right to review your top leaks, growth strengths, and exact 2x–3x AI roadmap with Mango Tree Technology LLP.
               </p>
               <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
                 {INDUSTRIES.map((ind) => (
