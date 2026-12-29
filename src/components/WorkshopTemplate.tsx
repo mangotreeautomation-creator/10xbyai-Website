@@ -50,11 +50,11 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
       {/* 1. Dark Forest Hero — Exact 2-line headline + Real Vidalytics Hero Video */}
       <section className="page-hero" style={{ paddingTop: 52, paddingBottom: 64 }}>
         <div className="container" style={{ maxWidth: 1080 }}>
-          <h1 style={{ fontSize: 'clamp(34px, 5vw, 60px)', lineHeight: 1.08, marginBottom: 32, maxWidth: 'none' }}>
-            <span style={{ display: 'block', color: '#d8e2dc', fontWeight: 700, marginBottom: 6 }}>
+          <h1 style={{ lineHeight: 1.06, marginBottom: 30, maxWidth: 'none' }}>
+            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 10 }}>
               {cfg.eyebrow}
             </span>
-            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(28px, 3.6vw, 44px)', fontWeight: 700 }}>
+            <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.6vw, 33px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.22 }}>
               {cfg.headline}
             </span>
           </h1>
@@ -63,7 +63,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
             <VidalyticsPlayer id={cfg.heroVideoId} aspect="16 / 9" />
           </div>
 
-          <a href="#sc-bk" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
+          <a href="#sc-form" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
             Apply for a seat →
           </a>
 
@@ -183,7 +183,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 24 }}>
                 Busy season. A bid pending. Nobody who can cover the phone. A business that can&apos;t run without you for two days won&apos;t run without you for two weeks either.
               </p>
-              <a href="#sc-bk" className="btn-forest">Apply for a seat →</a>
+              <a href="#sc-form" className="btn-forest">Apply for a seat →</a>
             </div>
             <img
               src={cfg.closingImg}

@@ -33,7 +33,7 @@ export default function GuidesPage() {
                 </div>
                 <h3>{headings[i]?.text || im.alt || `Guide ${i + 1}`}</h3>
                 {paras[i + 1] && <p>{paras[i + 1].text}</p>}
-                <Link href="/workshop-4b#sc-bk" className="btn-outline">Ready To Scale →</Link>
+                <Link href="/workshop-4b#sc-form" className="btn-outline">Ready To Scale →</Link>
               </div>
             ))}
           </div>

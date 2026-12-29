@@ -1,5 +1,5 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 const TIME_SLOTS = ['10:00 AM', '11:30 AM', '2:00 PM', '3:30 PM', '5:00 PM', '6:30 PM'];
 
@@ -10,6 +10,18 @@ export default function ScalingScheduler() {
   const [lastName, setLastName] = useState('');
   const [selectedDay, setSelectedDay] = useState<number | null>(null);
   const [selectedSlot, setSelectedSlot] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (window.location.hash === '#sc-bk' || window.location.hash === '#sc-form') {
+      const scrollToForm = () => {
+        const el = document.getElementById('sc-form');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+      const t = window.setTimeout(scrollToForm, 120);
+      return () => window.clearTimeout(t);
+    }
+  }, []);
 
   const today = new Date();
   const year = today.getFullYear();
@@ -50,7 +62,7 @@ export default function ScalingScheduler() {
   }
 
   return (
-    <div style={{ background: '#ffffff', border: '1px solid #e6e3da', borderRadius: 22, padding: 20, boxShadow: '0 16px 44px rgba(14,26,21,0.06)' }}>
+    <div id="sc-form" style={{ scrollMarginTop: 108, width: '100%', minWidth: 0, boxSizing: 'border-box', background: '#ffffff', border: '1px solid #e6e3da', borderRadius: 22, padding: 16, boxShadow: '0 16px 44px rgba(14,26,21,0.06)' }}>
       {/* Top Heading Card (matches acquisition.com #sc-bk exact hierarchy) */}
       <div style={{ background: '#ffffff', border: '1px solid #eceae2', borderRadius: 14, padding: '20px 24px', marginBottom: 14, boxShadow: '0 6px 20px rgba(14,26,21,0.04)' }}>
         <h3 style={{ fontSize: 21, fontWeight: 700, letterSpacing: '-0.02em', color: '#152720', marginBottom: 4 }}>
@@ -62,7 +74,7 @@ export default function ScalingScheduler() {
       </div>
 
       {/* Embedded Form + Calendar Card */}
-      <div style={{ border: '1px solid #e6e8ec', borderRadius: 14, padding: '20px 22px 24px', background: '#ffffff' }}>
+      <div className="scheduler-inner-card" style={{ border: '1px solid #e6e8ec', borderRadius: 14, padding: '20px 18px 24px', background: '#ffffff', minWidth: 0, maxWidth: '100%', boxSizing: 'border-box' }}>
         <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22, paddingBottom: 14, marginBottom: 18, borderBottom: '1px solid #eff0f2', fontSize: 12.5, fontWeight: 500 }}>
           <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: step === 'form' ? '#152720' : '#8b928e', fontWeight: step === 'form' ? 600 : 500 }}>
             <span style={{ width: 7, height: 7, borderRadius: 99, background: step === 'form' ? '#1e3a2f' : '#d1d5d2' }} />
@@ -107,20 +119,20 @@ export default function ScalingScheduler() {
               />
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 10 }}>
               <input
                 required
                 value={firstName}
                 onChange={(e) => setFirstName(e.target.value)}
                 placeholder="First name *"
-                style={{ border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
+                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
               />
               <input
                 required
                 value={lastName}
                 onChange={(e) => setLastName(e.target.value)}
                 placeholder="Last name *"
-                style={{ border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
+                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
               />
             </div>
 
@@ -160,13 +172,13 @@ export default function ScalingScheduler() {
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 4, textAlign: 'center', marginBottom: 6 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, minmax(0, 1fr))', gap: 4, textAlign: 'center', marginBottom: 6 }}>
             {['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'].map((d) => (
               <div key={d} style={{ fontSize: 10.5, fontWeight: 600, color: '#9ca3af', letterSpacing: '0.03em' }}>{d}</div>
             ))}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 6, opacity: step === 'form' ? 0.55 : 1, pointerEvents: step === 'form' ? 'none' : 'auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, minmax(0, 1fr))', gap: 4, opacity: step === 'form' ? 0.55 : 1, pointerEvents: step === 'form' ? 'none' : 'auto' }}>
             {calendarCells.map((day, idx) => {
               if (!day) return <div key={`e-${idx}`} />;
               const disabled = day < minDay;
@@ -178,7 +190,9 @@ export default function ScalingScheduler() {
                   disabled={disabled}
                   onClick={() => { setSelectedDay(day); setSelectedSlot(null); }}
                   style={{
-                    height: 36,
+                    height: 34,
+                    minWidth: 0,
+                    padding: 0,
                     borderRadius: 8,
                     border: active ? '1.5px solid #1e3a2f' : '1px solid transparent',
                     background: active ? '#1e3a2f' : disabled ? 'transparent' : 'rgba(30, 58, 47, 0.08)',
@@ -211,7 +225,7 @@ export default function ScalingScheduler() {
             <div style={{ fontSize: 13, fontWeight: 600, color: '#152720', marginBottom: 10 }}>
               Select a time on {selectedDay} {monthLabel}:
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8 }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 8 }}>
               {TIME_SLOTS.map((slot) => {
                 const picked = selectedSlot === slot;
                 return (

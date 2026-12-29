@@ -71,7 +71,7 @@ export default function FirstVisitPopup() {
         <div style={{ display: 'flex', justifyContent: 'center' }}>
           <img
             src="/images/hero-robot-10x.png"
-            alt="10xbyai AI Autopilot System"
+            alt="10xbyai AI 10XBYAI System"
             style={{ borderRadius: 14, width: '100%', maxHeight: 340, objectFit: 'contain' }}
           />
         </div>

@@ -147,7 +147,7 @@ export const DEPARTMENTS = [
 ];
 
 export const COURSES = [
-  { num: '01', title: 'AI Autopilot Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
+  { num: '01', title: 'AI 10XBYAI Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
   { num: '02', title: 'AI Sales & Calling Playbook', href: '/training/offers', desc: 'Build 24/7 multilingual qualification flows with <10s response time.' },
   { num: '03', title: 'WhatsApp Automation Course', href: '/training/leads', desc: 'Turn WhatsApp into your highest-converting sales & reporting engine.' },
   { num: '04', title: 'Zero-Code Operations Course', href: '/training/money/context', desc: 'Connect ads, forms, calls, Tally, Zoho & ERP into one closed loop.' },
@@ -175,7 +175,7 @@ export const HOME_FAQS = [
 ];
 
 export const FUNNEL_TIERS = [
-  { level: 'Level 1 • Live Webinar', name: 'B2B AI Autopilot Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
+  { level: 'Level 1 • Live Webinar', name: 'B2B AI 10XBYAI Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
   { level: 'Level 2 • Most Popular', name: '1:1 Business Kundali', price: '₹999', note: 'one-time', desc: '45-min founder audit, Qualification Blueprint, 5-Dept Roadmap, ROI Audit + FREE lifetime AiWhatsappMate.', cta: 'Book Your Slot →', href: '/apply', featured: true },
   { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AiTelemate, AiWhatsappAgent, Daily Task AI-Tracker, AI CRM & Lead Management.', cta: 'Explore Suite', href: '/products', featured: false },
   { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },

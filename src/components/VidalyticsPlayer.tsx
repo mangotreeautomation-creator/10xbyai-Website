@@ -45,6 +45,19 @@ export default function VidalyticsPlayer({
       .then((r) => (r.ok ? r.json() : null))
       .then((sd) => {
         if (!sd) return;
+        // Disable auto-play muted popup ("Your Video Is Playing / Click To Unmute")
+        // and theme Vidalytics controls/play button in 10xbyai Forest Green
+        if (sd.playback?.autoplay) {
+          sd.playback.autoplay.enabled = false;
+          sd.playback.autoplay.mobile = false;
+        }
+        if (sd.ui?.color) {
+          sd.ui.color.background = '#1e3a2f';
+          sd.ui.color.foreground = '#ffffff';
+        }
+        if (sd.ui?.smartAutoplay) {
+          sd.ui.smartAutoplay.enabled = false;
+        }
         window._vidalytics = window._vidalytics || {};
         window._vidalytics.embeds = window._vidalytics.embeds || {};
         window._vidalytics.embeds[id] = { type: 'video', options: sd };

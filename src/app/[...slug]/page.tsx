@@ -82,7 +82,7 @@ export default async function DynamicSubPage({
           </h1>
           {subtitle && <p style={{ maxWidth: 720 }}>{subtitle}</p>}
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/workshop-4b#sc-bk" className="btn-white">Ready To Scale →</Link>
+            <Link href="/workshop-4b#sc-form" className="btn-white">Ready To Scale →</Link>
             <Link href="/workshops" className="btn-outline-light">View Workshops</Link>
           </div>
         </div>

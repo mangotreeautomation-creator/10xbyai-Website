@@ -89,7 +89,7 @@ export default function BookingForm({ buttonLabel = 'Submit Application →' }: 
 
       {step === 1 ? (
         <>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 12 }}>
             <div>
               <label>First name *</label>
               <input required value={form.firstName} onChange={(e) => update('firstName', e.target.value)} placeholder="First name" />

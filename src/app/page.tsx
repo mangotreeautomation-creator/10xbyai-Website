@@ -11,11 +11,11 @@ export default function HomePage() {
           <img src={BRAND.founderHero} alt="10xbyai Founder" className="hero-side-img hero-img-founder" />
 
           <div className="hero-center">
-            <h1 className="hero-title">Put Your Business On AI Autopilot?</h1>
+            <h1 className="hero-title">Put Your Business On AI 10XBYAI?</h1>
             <p className="hero-sub">
               End daily firefighting, align staff execution, and protect net profit — zero coding required.
             </p>
-            <Link href="/workshop-4b#sc-bk" className="btn-forest" style={{ padding: '16px 36px', fontSize: 15 }}>
+            <Link href="/workshop-4b#sc-form" className="btn-forest" style={{ padding: '16px 36px', fontSize: 15 }}>
               I&apos;M READY TO SCALE
             </Link>
           </div>
@@ -52,7 +52,7 @@ export default function HomePage() {
                 AI handles repetition across Marketing, Sales, Production, Operations &amp; HR — your team handles relationships and closing.
               </p>
               <Link href="/roadmap-5dept" className="btn-forest">
-                Get My AI Autopilot Roadmap
+                Get My AI 10XBYAI Roadmap
               </Link>
             </div>
           </div>

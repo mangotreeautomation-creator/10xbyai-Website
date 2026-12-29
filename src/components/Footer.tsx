@@ -19,7 +19,7 @@ export default function Footer() {
               <a href={`mailto:${BRAND.email}`} className="footer-email-pill">
                 {BRAND.email} →
               </a>
-              <Link href="/workshop-4b#sc-bk" className="btn-white" style={{ padding: '10px 22px', fontSize: 13 }}>
+              <Link href="/workshop-4b#sc-form" className="btn-white" style={{ padding: '10px 22px', fontSize: 13 }}>
                 Ready To Scale →
               </Link>
             </div>

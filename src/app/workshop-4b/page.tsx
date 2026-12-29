@@ -89,11 +89,11 @@ export default function Workshop4bPage() {
       {/* 1. Dark Forest Hero — Exact crisp 2-line headline + Real Hero Video */}
       <section className="page-hero" style={{ paddingTop: 52, paddingBottom: 64 }}>
         <div className="container" style={{ maxWidth: 1080 }}>
-          <h1 style={{ fontSize: 'clamp(34px, 5vw, 60px)', lineHeight: 1.08, marginBottom: 32, maxWidth: 'none' }}>
-            <span style={{ display: 'block', color: '#d8e2dc', fontWeight: 700, marginBottom: 6 }}>
+          <h1 style={{ lineHeight: 1.06, marginBottom: 30, maxWidth: 'none' }}>
+            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(34px, 5.6vw, 72px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.04, marginBottom: 10 }}>
               $1M+ Business Owners:
             </span>
-            <span style={{ display: 'block', color: '#ffffff', fontSize: 'clamp(28px, 3.6vw, 44px)', fontWeight: 700 }}>
+            <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.6vw, 33px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.22 }}>
               Build a business that runs without you.
             </span>
           </h1>
@@ -102,7 +102,7 @@ export default function Workshop4bPage() {
             <VidalyticsPlayer id="dIKsAOKOfqVMrD08" aspect="16 / 9" />
           </div>
 
-          <a href="#sc-bk" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
+          <a href="#sc-form" className="btn-white" style={{ padding: '15px 36px', fontSize: 15 }}>
             Apply for a seat →
           </a>
 

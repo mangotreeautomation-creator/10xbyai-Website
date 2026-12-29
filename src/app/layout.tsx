@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: '10xbyai | Put Your Business On AI Autopilot',
+  title: '10xbyai | Put Your Business On AI 10XBYAI',
   description: 'End daily firefighting, align staff execution, and protect net profit — zero coding required.',
   icons: { icon: '/favicon.ico' },
 };

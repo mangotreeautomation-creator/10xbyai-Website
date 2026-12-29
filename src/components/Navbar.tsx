@@ -112,7 +112,7 @@ export default function Navbar() {
           </ul>
 
           <div className="nav-cta-desktop">
-            <Link href="/workshop-4b#sc-bk" className="btn-white nav-cta" onClick={closeAll}>
+            <Link href="/workshop-4b#sc-form" className="btn-white nav-cta" onClick={closeAll}>
               Ready To Scale
             </Link>
           </div>
@@ -150,7 +150,7 @@ export default function Navbar() {
               </Link>
             )
           )}
-          <Link href="/workshop-4b#sc-bk" className="btn-white" onClick={closeAll} style={{ marginTop: 8 }}>
+          <Link href="/workshop-4b#sc-form" className="btn-white" onClick={closeAll} style={{ marginTop: 8 }}>
             Ready To Scale
           </Link>
         </div>

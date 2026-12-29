@@ -35,7 +35,7 @@ export default function BooksPage() {
                 <h3>{headings[i]?.text || im.alt || `Book ${i + 1}`}</h3>
                 {paras[i + 1] && <p>{paras[i + 1].text}</p>}
                 <div className="card-actions">
-                  <Link href="/workshop-4b#sc-bk" className="btn-forest">Ready To Scale</Link>
+                  <Link href="/workshop-4b#sc-form" className="btn-forest">Ready To Scale</Link>
                 </div>
               </div>
             ))}
