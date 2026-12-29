@@ -119,7 +119,7 @@ export default function HomePage() {
                 <strong>10xbyai</strong> is powered by <strong>Mango Tree Technology LLP</strong> — combining 5+ years of full-stack engineering with practical AI automation deployed inside the channels Indian teams already use.
               </p>
               <p>
-                Instead of giving founders another dashboard no one opens, our connected AI suite works across Voice Calls (<strong>AiTelemate</strong>), WhatsApp (<strong>AiWhatsappAgent</strong>), <strong>AI Lead Management</strong>, <strong>Daily Task AI-Tracker</strong>, and <strong>Human + AI CRM</strong>.
+                Instead of giving founders another dashboard no one opens, our connected AI suite works across <strong>AI Voice Calls</strong>, <strong>WhatsApp AI Messages</strong>, <strong>AI Lead Management</strong>, <strong>Daily Task Tracker</strong>, and <strong>Human + AI CRM</strong>.
               </p>
               <p>
                 Start small with one repetitive workflow, measure saved hours and recovered leads, and scale to <strong>10× leverage</strong> with zero coding required.

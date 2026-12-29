@@ -57,7 +57,7 @@ export default function FirstVisitPopup() {
           </p>
           <ul className="popup-list">
             <li>45-Min Audit + 5-Dept AI Roadmap</li>
-            <li>Free Lifetime Bonus: AiWhatsappMate</li>
+            <li>Free Lifetime Bonus: WhatsApp AI Messages</li>
             <li>32+ Languages • &lt;10s Response • 98% Opens</li>
           </ul>
           <Link href="/apply" className="btn-white" style={{ width: '100%', padding: '14px 24px' }} onClick={dismiss}>

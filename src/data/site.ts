@@ -68,7 +68,7 @@ export const STATS = [
 export const HOME_PRODUCTS = [
   {
     tag: 'Voice AI • WhatsApp',
-    title: 'AiTelemate & AiWhatsappAgent',
+    title: 'AI Calls & WhatsApp AI',
     desc: 'Answers inbound calls & WhatsApp chats 24/7 in 32+ Indian languages with <10s response.',
     img: '/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp',
     primary: { label: 'View Details', href: '/products' },
@@ -102,15 +102,15 @@ export const HOME_PRODUCTS = [
 export const FULL_PRODUCTS = [
   {
     tag: 'Voice AI',
-    title: 'AiTelemate',
+    title: 'AI Call',
     desc: 'Answers inbound enquiries, runs AI qualification calls, and books appointments 24/7 in 32+ Indian languages.',
     points: ['<10s first response time', 'Natural multilingual voice AI', 'Instant CRM handoff & summaries'],
   },
   {
     tag: 'WhatsApp AI',
-    title: 'AiWhatsappAgent',
+    title: 'WhatsApp AI Messages',
     desc: 'Instant WhatsApp replies, automated follow-ups, failed-payment recovery & founder summary agent.',
-    points: ['98% message open rate', 'Daily WhatsApp business summaries', 'Free lifetime bonus: AiWhatsappMate'],
+    points: ['98% message open rate', 'Daily WhatsApp business summaries', 'Instant automated replies & follow-ups'],
   },
   {
     tag: 'Lead Engine',
@@ -157,12 +157,12 @@ export const COURSES = [
 
 export const HOME_FAQS = [
   {
-    q: 'What is the 10xbyai AI Business Autopilot System?',
-    a: 'It is one connected AI operating system by Mango Tree Technology LLP combining Voice AI (AiTelemate), WhatsApp AI (AiWhatsappAgent), AI Lead Management, Daily Task AI-Tracker, and Human + AI CRM — built with zero coding required.',
+    q: 'What is the 10xbyai Operating System?',
+    a: 'It is one connected AI operating system by Mango Tree Technology LLP combining AI Call, WhatsApp AI Messages, AI Lead Management, Daily Task Tracker, and Human + AI CRM — built with zero coding required.',
   },
   {
     q: 'How do I book the Ready To Scale?',
-    a: 'Click any “Ready To Scale” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, Script Kit, plus FREE lifetime access to AiWhatsappMate.',
+    a: 'Click any “Ready To Scale” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, and ready-to-use Call & WhatsApp scripts.',
   },
   {
     q: 'Which businesses benefit most from 10xbyai?',
@@ -176,8 +176,8 @@ export const HOME_FAQS = [
 
 export const FUNNEL_TIERS = [
   { level: 'Level 1 • Live Webinar', name: 'B2B AI 10XBYAI Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
-  { level: 'Level 2 • Most Popular', name: '1:1 Business Kundali', price: '₹999', note: 'one-time', desc: '45-min founder audit, Qualification Blueprint, 5-Dept Roadmap, ROI Audit + FREE lifetime AiWhatsappMate.', cta: 'Book Your Slot →', href: '/apply', featured: true },
-  { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AiTelemate, AiWhatsappAgent, Daily Task AI-Tracker, AI CRM & Lead Management.', cta: 'Explore Suite', href: '/products', featured: false },
+  { level: 'Level 2 • Most Popular', name: '1:1 Business Audit Session', price: 'Free Audit', note: 'book slot', desc: '45-min founder audit, Qualification Blueprint, 5-Dept AI Roadmap, and ready Call & WhatsApp scripts.', cta: 'Book Your Slot →', href: '/apply', featured: true },
+  { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AI Call, WhatsApp AI Messages, Daily Task Tracker, AI Lead Management & Human + AI CRM.', cta: 'Explore Suite', href: '/products', featured: false },
   { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
 ];
 
