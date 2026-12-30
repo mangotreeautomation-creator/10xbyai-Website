@@ -6,6 +6,8 @@ interface FlipBookProps {
   img: string;
   pagesDir?: string;
   pageCount?: number;
+  unlocked?: boolean;
+  unlockTargetId?: string;
 }
 
 export default function InteractiveFlipBook({
@@ -13,6 +15,8 @@ export default function InteractiveFlipBook({
   img,
   pagesDir = '/images/books/kundali-pages',
   pageCount = 28,
+  unlocked = false,
+  unlockTargetId = 'book-unlock-form',
 }: FlipBookProps) {
   const innerPages = Array.from({ length: Math.max(0, pageCount - 1) }, (_, i) =>
     `${pagesDir}/page-${String(i + 2).padStart(2, '0')}.webp`
@@ -27,7 +31,10 @@ export default function InteractiveFlipBook({
   const [flippedCount, setFlippedCount] = useState(0);
   const dragStartX = useRef<number | null>(null);
 
-  const next = () => setFlippedCount((c) => Math.min(sheets.length, c + 1));
+  // Lock on sheet 2 front (Page 4) unless unlocked
+  const maxFlip = unlocked ? sheets.length : Math.min(2, sheets.length);
+
+  const next = () => setFlippedCount((c) => Math.min(maxFlip, c + 1));
   const prev = () => setFlippedCount((c) => Math.max(0, c - 1));
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -42,7 +49,12 @@ export default function InteractiveFlipBook({
     else if (dx > 35) prev();
   };
 
-  // Center the book cleanly when closed at front or back
+  const scrollToForm = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    const target = document.getElementById(unlockTargetId);
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
   const bookShift =
     flippedCount === 0
       ? 'translateX(-25%)'
@@ -61,6 +73,9 @@ export default function InteractiveFlipBook({
           {sheets.map((sheet, idx) => {
             const isFlipped = idx < flippedCount;
             const zIndex = isFlipped ? 1 + idx : sheets.length - idx;
+            const isLockedFront = !unlocked && idx >= 2;
+            const isLockedBack = !unlocked && idx >= 2;
+
             return (
               <div
                 key={idx}
@@ -70,12 +85,28 @@ export default function InteractiveFlipBook({
                 <div
                   className="penbook-face penbook-front"
                   onClick={() => {
-                    if (!isFlipped) next();
+                    if (!isFlipped && !isLockedFront) next();
                   }}
                 >
-                  <img src={sheet.front} alt={`${title} page ${idx * 2 + 1}`} draggable={false} />
+                  <img
+                    src={sheet.front}
+                    alt={`${title} page ${idx * 2 + 1}`}
+                    draggable={false}
+                    className={isLockedFront ? 'penbook-blurred' : undefined}
+                  />
+                  {isLockedFront && (
+                    <div className="penbook-lock-overlay" onClick={scrollToForm}>
+                      <div className="penbook-lock-badge">🔒 Page {idx * 2 + 1} Locked</div>
+                      <h4>Unlock Full {title}</h4>
+                      <p>You&apos;ve finished the 3-page free preview. Unlock all {pageCount} pages below.</p>
+                      <button type="button" className="btn-forest" onClick={scrollToForm} style={{ padding: '11px 22px', fontSize: 13.5 }}>
+                        Unlock / Buy Full Book ↓
+                      </button>
+                    </div>
+                  )}
                   <span className="penbook-edge-shadow" aria-hidden="true" />
                 </div>
+
                 <div
                   className="penbook-face penbook-back"
                   onClick={() => {
@@ -83,7 +114,12 @@ export default function InteractiveFlipBook({
                   }}
                 >
                   {sheet.back ? (
-                    <img src={sheet.back} alt={`${title} page ${idx * 2 + 2}`} draggable={false} />
+                    <img
+                      src={sheet.back}
+                      alt={`${title} page ${idx * 2 + 2}`}
+                      draggable={false}
+                      className={isLockedBack ? 'penbook-blurred' : undefined}
+                    />
                   ) : (
                     <div className="penbook-end">10XbyAi • {title}</div>
                   )}
@@ -102,9 +138,17 @@ export default function InteractiveFlipBook({
         <span className="flipbook-status">
           {flippedCount === 0
             ? 'Cover (Click or Drag to Flip)'
+            : !unlocked && flippedCount >= 2
+            ? 'Page 4+ Locked — Unlock Below'
             : `Pages ${flippedCount * 2}–${Math.min(allFaces.length, flippedCount * 2 + 1)} / ${allFaces.length}`}
         </span>
-        <button type="button" className="coverflow-btn" onClick={next} disabled={flippedCount === sheets.length} aria-label="Next page">
+        <button
+          type="button"
+          className="coverflow-btn"
+          onClick={next}
+          disabled={flippedCount >= maxFlip}
+          aria-label="Next page"
+        >
           →
         </button>
       </div>

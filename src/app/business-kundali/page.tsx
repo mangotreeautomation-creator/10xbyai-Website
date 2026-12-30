@@ -229,6 +229,8 @@ export default function BusinessKundaliPage() {
             img="/images/books/covers/business-kundali.jpg"
             pagesDir="/images/books/kundali-pages"
             pageCount={28}
+            unlocked={step === 'paid'}
+            unlockTargetId="sc-form"
           />
         </div>
       </section>
