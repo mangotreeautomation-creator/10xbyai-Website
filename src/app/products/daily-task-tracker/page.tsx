@@ -3,10 +3,12 @@ import ProductDetailTemplate from '@/components/ProductDetailTemplate';
 export default function DailyTaskTrackerPage() {
   return (
     <ProductDetailTemplate
-      badge="Team Execution • Accountability"
-      title="Daily Task AI-Tracker"
-      subtitle="Track daily, weekly & monthly employee tasks, geo-attendance, and pending deliverables with automated AI follow-up calls and WhatsApp manager alerts."
-      img="/images/pages/home/alex-hormozi-100m-leads-book-lead-generation-course.webp"
+      badge="AI Autopilot • 2x–3x Scale"
+      title="AI Autopilot"
+      subtitle="Run your company without chasing your team — how AI agents + human approval scale your business 2x–3x."
+      img="/images/books/covers/ai-autopilot.jpg"
+      pagesDir="/images/books/ai-autopilot-pages"
+      pageCount={26}
       metrics={[
         { value: '3×', label: 'Team Accountability' },
         { value: '100%', label: 'Daily Visibility' },

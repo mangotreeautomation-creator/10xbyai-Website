@@ -2844,3 +2844,293 @@ img {
     width: 265px;
   }
 }
+
+/* Interactive 3D Open & Flip Book */
+.flipbook-wrap {
+  user-select: none;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.flipbook-stage {
+  perspective: 1600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 410px;
+}
+.flipbook-cover-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  animation: flipBookFloat 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.flipbook-cover-img {
+  width: min(290px, 74vw);
+  height: auto;
+  filter: drop-shadow(0 24px 40px rgba(22, 19, 58, 0.25));
+  transition: transform 0.3s ease;
+}
+.flipbook-cover-view:hover .flipbook-cover-img {
+  transform: scale(1.03) rotateY(-6deg);
+}
+.flipbook-hint {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #ede9fe;
+  color: #4f46e5;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.flipbook-open {
+  display: grid;
+  grid-template-columns: 1fr 10px 1fr;
+  width: 100%;
+  min-height: 390px;
+  background: #fdfbf7;
+  border-radius: 14px;
+  border: 1px solid #ddd6fe;
+  box-shadow: 0 24px 56px rgba(22, 19, 58, 0.16);
+  overflow: hidden;
+  animation: flipSpreadOpen 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes flipSpreadOpen {
+  from { opacity: 0.4; transform: rotateX(6deg) scale(0.96); }
+  to { opacity: 1; transform: rotateX(0) scale(1); }
+}
+@keyframes flipBookFloat {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+.flipbook-page {
+  position: relative;
+  padding: 28px 28px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.25s ease;
+}
+.flipbook-page-left {
+  background: linear-gradient(90deg, #faf8f4 0%, #ffffff 92%, #f1eef9 100%);
+}
+.flipbook-page-right {
+  background: linear-gradient(270deg, #faf8f4 0%, #ffffff 92%, #f1eef9 100%);
+}
+.flipbook-page:hover {
+  background: #ffffff;
+}
+.flipbook-spine {
+  background: linear-gradient(90deg, #d8d4e8 0%, #ede9fe 50%, #d8d4e8 100%);
+  box-shadow: inset 0 0 8px rgba(22, 19, 58, 0.14);
+}
+.flipbook-chap {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #4f46e5;
+  margin-bottom: 8px;
+}
+.flipbook-h3 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--forest-dark);
+  margin: 0 0 10px;
+}
+.flipbook-p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--sage);
+  margin: 0 0 18px;
+}
+.flipbook-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.flipbook-metric {
+  background: #f5f3ff;
+  border: 1px solid #e9e5ff;
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+}
+.flipbook-metric-val {
+  font-size: 18px;
+  font-weight: 800;
+  color: #4f46e5;
+}
+.flipbook-metric-lbl {
+  font-size: 11px;
+  color: var(--sage);
+}
+.flipbook-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--forest-dark);
+}
+.flipbook-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.flipbook-check {
+  color: #4f46e5;
+  font-weight: 800;
+}
+.flipbook-feat-list {
+  display: grid;
+  gap: 12px;
+}
+.flipbook-feat strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--forest-dark);
+  margin-bottom: 4px;
+}
+.flipbook-feat p {
+  font-size: 13.5px;
+  color: var(--sage);
+  margin: 0;
+  line-height: 1.5;
+}
+.flipbook-cta-box {
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+}
+.flipbook-cta-box p {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--forest-dark);
+  margin: 0 0 12px;
+}
+.flipbook-corner-left,
+.flipbook-corner-right {
+  position: absolute;
+  bottom: 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #6d28d9;
+  opacity: 0.78;
+}
+.flipbook-corner-left { left: 20px; }
+.flipbook-corner-right { right: 20px; }
+.flipbook-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+.flipbook-status {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--forest-dark);
+  min-width: 140px;
+  text-align: center;
+}
+@media (max-width: 720px) {
+  .flipbook-open {
+    grid-template-columns: 1fr;
+  }
+  .flipbook-spine {
+    height: 6px;
+  }
+  .flipbook-page {
+    padding: 20px 18px 36px;
+  }
+}
+
+/* Realistic 3D Page-Flip Book (CodePen xxroEza Style) */
+.penbook-wrap {
+  user-select: none;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.penbook-viewport {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 2200px;
+  padding: 12px 0 18px;
+  overflow: hidden;
+}
+.penbook {
+  position: relative;
+  width: min(760px, 92vw);
+  height: min(535px, 65vw);
+  transform-style: preserve-3d;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.penbook-sheet {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  transition: transform 0.85s cubic-bezier(0.645, 0.045, 0.355, 1);
+  cursor: pointer;
+}
+.penbook-sheet.is-flipped {
+  transform: rotateY(-180deg);
+}
+.penbook-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: #ffffff;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 0 12px 30px rgba(22, 19, 58, 0.14);
+  overflow: hidden;
+}
+.penbook-front img,
+.penbook-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.penbook-back {
+  transform: rotateY(180deg);
+  border-radius: 10px 0 0 10px;
+}
+.penbook-edge-shadow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 22px;
+  pointer-events: none;
+}
+.penbook-front .penbook-edge-shadow {
+  left: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0%, transparent 100%);
+}
+.penbook-back .penbook-edge-shadow {
+  right: 0;
+  background: linear-gradient(270deg, rgba(0, 0, 0, 0.18) 0%, transparent 100%);
+}
+.penbook-end {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--forest-dark);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+}

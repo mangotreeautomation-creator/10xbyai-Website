@@ -3,10 +3,12 @@ import ProductDetailTemplate from '@/components/ProductDetailTemplate';
 export default function WhatsappAiPage() {
   return (
     <ProductDetailTemplate
-      badge="WhatsApp AI • 98% Open Rate"
-      title="WhatsApp AI"
-      subtitle="Instant WhatsApp replies, automated follow-ups, failed-payment recovery & daily founder business summaries inside the app your team already uses."
-      img="/images/pages/home/roadmap-stage.webp"
+      badge="WhatsApp That Sells • 98% Open Rate"
+      title="WhatsApp That Sells"
+      subtitle="Turn every chat into a customer — AI replies, follow-ups and bookings on the app your customers already use."
+      img="/images/books/covers/whatsapp-that-sells.jpg"
+      pagesDir="/images/books/whatsapp-that-sells-pages"
+      pageCount={26}
       metrics={[
         { value: '98%', label: 'Message Open Rate' },
         { value: '<3s', label: 'Instant Reply' },

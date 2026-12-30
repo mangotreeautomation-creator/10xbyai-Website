@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
+import InteractiveFlipBook from '@/components/InteractiveFlipBook';
 import AnimatedStats from '@/components/AnimatedStats';
 import CountdownTimer from '@/components/CountdownTimer';
 
@@ -213,6 +214,22 @@ export default function BusinessKundaliPage() {
               )}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Interactive Business Kundali 28-Page Flipbook */}
+      <section className="section section-white">
+        <div className="container">
+          <div className="section-head" style={{ marginBottom: 24 }}>
+            <span className="eyebrow">28-Page Field Guide</span>
+            <h2 className="section-title">Read Business Kundali Inside</h2>
+          </div>
+          <InteractiveFlipBook
+            title="Business Kundali"
+            img="/images/books/covers/business-kundali.jpg"
+            pagesDir="/images/books/kundali-pages"
+            pageCount={28}
+          />
         </div>
       </section>
 

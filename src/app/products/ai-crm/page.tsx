@@ -3,10 +3,12 @@ import ProductDetailTemplate from '@/components/ProductDetailTemplate';
 export default function AiCrmPage() {
   return (
     <ProductDetailTemplate
-      badge="Command Center • Human + AI"
-      title="Human + AI-Powered CRM"
-      subtitle="AI handles repetitive qualification, reminders, and data entry automatically so your human sales team focuses strictly on closing high-intent deals."
-      img="/images/pages/home/scaling-workshop.webp"
+      badge="The New Sales System"
+      title="AI Filters, Humans Close"
+      subtitle="Instant reply, smart follow-up, and hot leads routed straight to your human sales team so closers only close."
+      img="/images/books/covers/ai-filters-humans-close.jpg"
+      pagesDir="/images/books/ai-filters-pages"
+      pageCount={26}
       metrics={[
         { value: '2×–10×', label: 'Closer Productivity' },
         { value: '100%', label: 'Auto-Logged Notes' },

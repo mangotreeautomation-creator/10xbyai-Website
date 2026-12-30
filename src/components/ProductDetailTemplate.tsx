@@ -1,10 +1,13 @@
 import Link from 'next/link';
+import InteractiveFlipBook from '@/components/InteractiveFlipBook';
 
 export interface ProductDetailProps {
   badge: string;
   title: string;
   subtitle: string;
   img: string;
+  pagesDir?: string;
+  pageCount?: number;
   features: { title: string; desc: string }[];
   metrics: { value: string; label: string }[];
   outcomes: string[];
@@ -15,6 +18,8 @@ export default function ProductDetailTemplate({
   title,
   subtitle,
   img,
+  pagesDir,
+  pageCount,
   features,
   metrics,
   outcomes,
@@ -39,31 +44,11 @@ export default function ProductDetailTemplate({
 
       <section className="section section-cream">
         <div className="container">
-          <div className="about-split" style={{ alignItems: 'center' }}>
-            <div style={{ background: '#ede9fe', borderRadius: 20, padding: 24, textAlign: 'center', border: '1px solid #ddd6fe' }}>
-              <img src={img} alt={title} style={{ maxHeight: 320, margin: '0 auto', objectFit: 'contain' }} />
-            </div>
-            <div>
-              <span className="eyebrow">Key Metrics</span>
-              <div className="grid-3" style={{ marginTop: 12, marginBottom: 24 }}>
-                {metrics.map((m) => (
-                  <div key={m.label} className="card" style={{ padding: 16, textAlign: 'center' }}>
-                    <div style={{ fontSize: 24, fontWeight: 800, color: '#4f46e5' }}>{m.value}</div>
-                    <div style={{ fontSize: 12, color: 'var(--sage)', marginTop: 4 }}>{m.label}</div>
-                  </div>
-                ))}
-              </div>
-              <h2 className="section-title" style={{ fontSize: 24, marginBottom: 14 }}>What You Get</h2>
-              <ul style={{ display: 'grid', gap: 10, listStyle: 'none', padding: 0, margin: 0 }}>
-                {outcomes.map((o) => (
-                  <li key={o} style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 15, color: 'var(--forest-dark)' }}>
-                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
-                    <span>{o}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div className="section-head" style={{ marginBottom: 28 }}>
+            <span className="eyebrow">Interactive Book Preview</span>
+            <h2 className="section-title">Open &amp; Flip Through {title}</h2>
           </div>
+          <InteractiveFlipBook title={title} img={img} pagesDir={pagesDir} pageCount={pageCount} />
         </div>
       </section>
 
