@@ -21,7 +21,7 @@ export default function CoursePage() {
                 <span className="card-tag">Course {c.num}</span>
                 <h3>{c.title}</h3>
                 <p>{c.desc}</p>
-                <span style={{ fontWeight: 700, fontSize: 13.5, color: '#1e3a2f' }}>Open Course →</span>
+                <span style={{ fontWeight: 700, fontSize: 13.5, color: '#4f46e5' }}>Open Course →</span>
               </Link>
             ))}
           </div>

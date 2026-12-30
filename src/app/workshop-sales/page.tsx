@@ -91,7 +91,7 @@ export default function SalesWorkshopPage() {
               Leads Come In. Deals Slip Out?
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.7vw, 34px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.24, maxWidth: 840, margin: '0 auto' }}>
-              Fix the silent gaps in your sales flow and turn leads into a 2x–3x closing machine.
+              Fix the silent gaps in your sales flow and turn leads into a 2x–10x closing machine.
             </span>
           </h1>
 
@@ -104,7 +104,7 @@ export default function SalesWorkshopPage() {
           </a>
           <CountdownTimer dark />
 
-          <div style={{ marginTop: 18, fontSize: 13.5, color: '#d8e2dc' }}>
+          <div style={{ marginTop: 18, fontSize: 13.5, color: '#ddd6fe' }}>
             ★★★★★ <strong style={{ color: '#fff' }}>4.9 rating</strong> • 5,000+ founders attended • 80 seats per workshop
           </div>
         </div>
@@ -132,8 +132,8 @@ export default function SalesWorkshopPage() {
               </h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 14, marginBottom: 24 }}>
                 {SYMPTOMS.map((s) => (
-                  <li key={s} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#1a1918', lineHeight: 1.5, paddingBottom: 12, borderBottom: '1px solid #eceae2' }}>
-                    <span style={{ color: '#1e3a2f', fontWeight: 800 }}>—</span>
+                  <li key={s} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#16133a', lineHeight: 1.5, paddingBottom: 12, borderBottom: '1px solid #ddd6fe' }}>
+                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>—</span>
                     <span>{s}</span>
                   </li>
                 ))}
@@ -143,7 +143,7 @@ export default function SalesWorkshopPage() {
             <img
               src="/images/marketing/m_11_6a9addd4a6be51c4a0d2846e_fw-foun.webp"
               alt="Founders collaborating at the Sales Workshop"
-              style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf', boxShadow: '0 14px 36px rgba(14,26,21,0.08)' }}
+              style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe', boxShadow: '0 14px 36px rgba(15,14,42,0.08)' }}
             />
           </div>
         </div>
@@ -154,16 +154,16 @@ export default function SalesWorkshopPage() {
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: 740, margin: '0 auto 36px' }}>
             <h2 className="section-title" style={{ marginBottom: 12 }}>A sales team runs on four systems.</h2>
-            <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.6 }}>
+            <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
               We install all four systems inside your business so reps close predictably without pulling you into every deal.
             </p>
           </div>
           <div className="grid-4" style={{ gap: 20, marginBottom: 38 }}>
             {FOUR_SYSTEMS.map((s) => (
-              <div key={s.num} style={{ background: '#ffffff', border: '1px solid #e2decf', borderRadius: 16, padding: '26px 22px', boxShadow: '0 6px 18px rgba(14,26,21,0.04)' }}>
-                <div style={{ fontSize: 12, fontWeight: 800, color: '#1e3a2f', letterSpacing: '0.06em', marginBottom: 8 }}>{s.num}</div>
-                <h3 style={{ fontSize: 19, fontWeight: 800, color: '#152720', marginBottom: 10 }}>{s.title}</h3>
-                <p style={{ fontSize: 14.5, color: '#4e5652', lineHeight: 1.55, margin: 0 }}>{s.desc}</p>
+              <div key={s.num} style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 16, padding: '26px 22px', boxShadow: '0 6px 18px rgba(15,14,42,0.04)' }}>
+                <div style={{ fontSize: 12, fontWeight: 800, color: '#4f46e5', letterSpacing: '0.06em', marginBottom: 8 }}>{s.num}</div>
+                <h3 style={{ fontSize: 19, fontWeight: 800, color: '#16133a', marginBottom: 10 }}>{s.title}</h3>
+                <p style={{ fontSize: 14.5, color: '#4b5563', lineHeight: 1.55, margin: 0 }}>{s.desc}</p>
               </div>
             ))}
           </div>
@@ -183,9 +183,9 @@ export default function SalesWorkshopPage() {
       {/* 5. You leave with the playbook. */}
       <section className="section section-white">
         <div className="container">
-          <div style={{ background: 'linear-gradient(135deg, #1e3a2f 0%, #0e1a15 100%)', color: '#ffffff', borderRadius: 22, padding: '44px 36px', textAlign: 'center', boxShadow: '0 18px 46px rgba(14,26,21,0.2)' }}>
+          <div style={{ background: 'linear-gradient(135deg, #4f46e5 0%, #0c0a20 100%)', color: '#ffffff', borderRadius: 22, padding: '44px 36px', textAlign: 'center', boxShadow: '0 18px 46px rgba(15,14,42,0.2)' }}>
             <h2 style={{ fontSize: 'clamp(26px, 3.6vw, 42px)', fontWeight: 800, color: '#ffffff', marginBottom: 12 }}>You leave with the playbook.</h2>
-            <p style={{ fontSize: 16, color: '#d8e2dc', maxWidth: 700, margin: '0 auto 24px', lineHeight: 1.65 }}>
+            <p style={{ fontSize: 16, color: '#ddd6fe', maxWidth: 700, margin: '0 auto 24px', lineHeight: 1.65 }}>
               Scripts, objection libraries, daily meeting agendas, closer scorecards, and comp plans — filled out for your exact sales team before you fly home.
             </p>
             <a href="#sc-form" className="btn-white" style={{ padding: '15px 38px', fontSize: 15 }}>Apply for a seat →</a>
@@ -201,8 +201,8 @@ export default function SalesWorkshopPage() {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 20 }}>What the two days actually cover</h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 14, marginBottom: 26 }}>
                 {SALES_COVER_ITEMS.map((item) => (
-                  <li key={item} style={{ display: 'flex', gap: 10, fontSize: 15.5, color: '#1a1918', lineHeight: 1.55 }}>
-                    <span style={{ color: '#1e3a2f', fontWeight: 800 }}>✓</span>
+                  <li key={item} style={{ display: 'flex', gap: 10, fontSize: 15.5, color: '#16133a', lineHeight: 1.55 }}>
+                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -215,7 +215,7 @@ export default function SalesWorkshopPage() {
                   key={src}
                   src={src}
                   alt="Sales Workshop room session"
-                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #e2decf' }}
+                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #ddd6fe' }}
                 />
               ))}
             </div>
@@ -227,13 +227,13 @@ export default function SalesWorkshopPage() {
       <section className="section section-white">
         <div className="container" style={{ textAlign: 'center' }}>
           <h2 className="section-title" style={{ marginBottom: 14 }}>Fewer than 1 in 20 businesses ever pass $1M a year.</h2>
-          <p style={{ fontSize: 16.5, color: '#4e5652', maxWidth: 720, margin: '0 auto 28px', lineHeight: 1.65 }}>
+          <p style={{ fontSize: 16.5, color: '#4b5563', maxWidth: 720, margin: '0 auto 28px', lineHeight: 1.65 }}>
             We cap every workshop at 80 founders and group the room by revenue so the operator beside you is solving problems your size.
           </p>
           <div className="grid-3" style={{ gap: 20 }}>
-            <div style={{ background: '#f7f5ef', border: '1px solid #e2decf', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#152720' }}>80</div><div style={{ fontSize: 14, color: '#4e5652', marginTop: 4 }}>Seats capped per workshop</div></div>
-            <div style={{ background: '#f7f5ef', border: '1px solid #e2decf', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#152720' }}>$5M+</div><div style={{ fontSize: 14, color: '#4e5652', marginTop: 4 }}>Average business revenue</div></div>
-            <div style={{ background: '#f7f5ef', border: '1px solid #e2decf', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#152720' }}>5,000+</div><div style={{ fontSize: 14, color: '#4e5652', marginTop: 4 }}>Founders attended</div></div>
+            <div style={{ background: '#ede9fe', border: '1px solid #ddd6fe', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#16133a' }}>80</div><div style={{ fontSize: 14, color: '#4b5563', marginTop: 4 }}>Seats capped per workshop</div></div>
+            <div style={{ background: '#ede9fe', border: '1px solid #ddd6fe', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#16133a' }}>$5M+</div><div style={{ fontSize: 14, color: '#4b5563', marginTop: 4 }}>Average business revenue</div></div>
+            <div style={{ background: '#ede9fe', border: '1px solid #ddd6fe', borderRadius: 16, padding: 26 }}><div style={{ fontSize: 34, fontWeight: 800, color: '#16133a' }}>5,000+</div><div style={{ fontSize: 14, color: '#4b5563', marginTop: 4 }}>Founders attended</div></div>
           </div>
         </div>
       </section>
@@ -242,16 +242,16 @@ export default function SalesWorkshopPage() {
       <section className="section section-cream">
         <div className="container">
           <div className="grid-2" style={{ gap: 48, alignItems: 'center' }}>
-            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10XbyAi" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
+            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10XbyAi" style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe' }} />
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10XbyAi</h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 22 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.7, marginBottom: 22 }}>
                 Managing partners, operators, and sales directors running real portfolio companies. No theory — just the exact systems that scaled $250M+ in annual portfolio revenue.
               </p>
               <div className="grid-3" style={{ gap: 14 }}>
-                <div style={{ background: '#fff', border: '1px solid #e2decf', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#152720' }}>$250M+</div><div style={{ fontSize: 12, color: '#4e5652' }}>Annual Revenue</div></div>
-                <div style={{ background: '#fff', border: '1px solid #e2decf', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#152720' }}>$106M</div><div style={{ fontSize: 12, color: '#4e5652' }}>Launch Weekend</div></div>
-                <div style={{ background: '#fff', border: '1px solid #e2decf', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#152720' }}>20M+</div><div style={{ fontSize: 12, color: '#4e5652' }}>Followers</div></div>
+                <div style={{ background: '#fff', border: '1px solid #ddd6fe', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#16133a' }}>$250M+</div><div style={{ fontSize: 12, color: '#4b5563' }}>Annual Revenue</div></div>
+                <div style={{ background: '#fff', border: '1px solid #ddd6fe', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#16133a' }}>$106M</div><div style={{ fontSize: 12, color: '#4b5563' }}>Launch Weekend</div></div>
+                <div style={{ background: '#fff', border: '1px solid #ddd6fe', borderRadius: 12, padding: 16, textAlign: 'center' }}><div style={{ fontSize: 22, fontWeight: 800, color: '#16133a' }}>20M+</div><div style={{ fontSize: 12, color: '#4b5563' }}>Followers</div></div>
               </div>
             </div>
           </div>
@@ -266,13 +266,13 @@ export default function SalesWorkshopPage() {
             <br />
             Find your way in.
           </h2>
-          <p style={{ fontSize: 15.5, color: '#4e5652', maxWidth: 640, margin: '0 auto 28px' }}>
+          <p style={{ fontSize: 15.5, color: '#4b5563', maxWidth: 640, margin: '0 auto 28px' }}>
             New to the room? Reserve a founder seat for our next 2-day Sales Workshop and build your repeatable closing engine live.
           </p>
-          <div style={{ maxWidth: 520, margin: '0 auto', background: '#f7f5ef', border: '2px solid #1e3a2f', borderRadius: 20, padding: '32px 28px' }}>
-            <div style={{ fontSize: 12, fontWeight: 800, color: '#1e3a2f', letterSpacing: '0.06em', marginBottom: 6 }}>NEW TO THE ROOM</div>
-            <h3 style={{ fontSize: 24, fontWeight: 800, color: '#152720', marginBottom: 10 }}>2-Day Live Sales Workshop</h3>
-            <p style={{ fontSize: 14.5, color: '#4e5652', lineHeight: 1.6, marginBottom: 20 }}>In-person, hands-on working sessions capped at 80 founders doing $1M+ per year.</p>
+          <div style={{ maxWidth: 520, margin: '0 auto', background: '#ede9fe', border: '2px solid #4f46e5', borderRadius: 20, padding: '32px 28px' }}>
+            <div style={{ fontSize: 12, fontWeight: 800, color: '#4f46e5', letterSpacing: '0.06em', marginBottom: 6 }}>NEW TO THE ROOM</div>
+            <h3 style={{ fontSize: 24, fontWeight: 800, color: '#16133a', marginBottom: 10 }}>2-Day Live Sales Workshop</h3>
+            <p style={{ fontSize: 14.5, color: '#4b5563', lineHeight: 1.6, marginBottom: 20 }}>In-person, hands-on working sessions capped at 80 founders doing $1M+ per year.</p>
             <a href="#sc-form" className="btn-forest" style={{ width: '100%' }}>Apply for a seat →</a>
           </div>
         </div>
@@ -283,7 +283,7 @@ export default function SalesWorkshopPage() {
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: 34 }}>
             <h2 className="section-title" style={{ marginBottom: 8 }}>Here’s what business owners say about the workshop</h2>
-            <p style={{ fontSize: 15, color: '#4e5652' }}>Filmed at 10XbyAi HQ, right after their workshop.</p>
+            <p style={{ fontSize: 15, color: '#4b5563' }}>Filmed at 10XbyAi HQ, right after their workshop.</p>
           </div>
           <div className="grid-3" style={{ gap: 20 }}>
             {SALES_VID_TESTIMONIALS.slice(0, 6).map((vid) => (
@@ -309,16 +309,16 @@ export default function SalesWorkshopPage() {
               <div style={{ fontSize: 11, fontWeight: 800, color: '#b91c1c', letterSpacing: '0.06em' }}>SOLD OUT</div>
               <div style={{ fontSize: 19, fontWeight: 800, color: '#9ca3af', marginTop: 4 }}>Jan 22–23</div>
             </div>
-            <div style={{ border: '2px solid #1e3a2f', borderRadius: 14, padding: 22, textAlign: 'center', background: '#f7f5ef' }}>
-              <div style={{ fontSize: 19, fontWeight: 800, color: '#152720' }}>Feb 26–27</div>
-              <div style={{ fontSize: 12.5, fontWeight: 700, color: '#1e3a2f', marginTop: 4 }}>Open</div>
+            <div style={{ border: '2px solid #4f46e5', borderRadius: 14, padding: 22, textAlign: 'center', background: '#ede9fe' }}>
+              <div style={{ fontSize: 19, fontWeight: 800, color: '#16133a' }}>Feb 26–27</div>
+              <div style={{ fontSize: 12.5, fontWeight: 700, color: '#4f46e5', marginTop: 4 }}>Open</div>
             </div>
-            <div style={{ border: '2px solid #1e3a2f', borderRadius: 14, padding: 22, textAlign: 'center', background: '#f7f5ef' }}>
-              <div style={{ fontSize: 19, fontWeight: 800, color: '#152720' }}>Mar 16–17</div>
-              <div style={{ fontSize: 12.5, fontWeight: 700, color: '#1e3a2f', marginTop: 4 }}>Open</div>
+            <div style={{ border: '2px solid #4f46e5', borderRadius: 14, padding: 22, textAlign: 'center', background: '#ede9fe' }}>
+              <div style={{ fontSize: 19, fontWeight: 800, color: '#16133a' }}>Mar 16–17</div>
+              <div style={{ fontSize: 12.5, fontWeight: 700, color: '#4f46e5', marginTop: 4 }}>Open</div>
             </div>
           </div>
-          <p style={{ textAlign: 'center', fontSize: 14.5, color: '#4e5652' }}>These dates don’t work for you? Fill out the form below and talk to our team.</p>
+          <p style={{ textAlign: 'center', fontSize: 14.5, color: '#4b5563' }}>These dates don’t work for you? Fill out the form below and talk to our team.</p>
         </div>
       </section>
 
@@ -330,12 +330,12 @@ export default function SalesWorkshopPage() {
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 44px)', marginBottom: 16 }}>
                 Owners at your level, in industries like yours
               </h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 24 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 24 }}>
                 This is for owners doing over $1M a year. We group the room by revenue so the owner beside you is solving problems your size.
               </p>
               <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
                 {INDUSTRIES.map((ind) => (
-                  <div key={ind} style={{ background: '#ffffff', border: '1px solid #e2decf', borderRadius: 12, padding: '16px 14px', textAlign: 'center', fontSize: 13.5, fontWeight: 600, color: '#152720', lineHeight: 1.35 }}>
+                  <div key={ind} style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 12, padding: '16px 14px', textAlign: 'center', fontSize: 13.5, fontWeight: 600, color: '#16133a', lineHeight: 1.35 }}>
                     {ind}
                   </div>
                 ))}
@@ -352,12 +352,12 @@ export default function SalesWorkshopPage() {
           <div className="grid-2" style={{ gap: 44, alignItems: 'center' }}>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>Where it happens</h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 12 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.7, marginBottom: 12 }}>
                 Held live, in person at 10XbyAi Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
               </p>
-              <p style={{ fontSize: 14, color: '#1e3a2f', fontWeight: 700 }}>2 Full Days • In-Person • Capped at 80 Founders</p>
+              <p style={{ fontSize: 14, color: '#4f46e5', fontWeight: 700 }}>2 Full Days • In-Person • Capped at 80 Founders</p>
             </div>
-            <img src="/images/wf/workshop_4b_9.webp" alt="Sales Workshop venue" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
+            <img src="/images/wf/workshop_4b_9.webp" alt="Sales Workshop venue" style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe' }} />
           </div>
         </div>
       </section>
@@ -366,7 +366,7 @@ export default function SalesWorkshopPage() {
       <section className="section section-cream">
         <div className="container" style={{ textAlign: 'center' }}>
           <h2 className="section-title" style={{ marginBottom: 26 }}>See what founders are saying</h2>
-          <div style={{ borderRadius: 18, overflow: 'hidden', border: '1px solid #e2decf', boxShadow: '0 12px 34px rgba(14,26,21,0.06)' }}>
+          <div style={{ borderRadius: 18, overflow: 'hidden', border: '1px solid #ddd6fe', boxShadow: '0 12px 34px rgba(15,14,42,0.06)' }}>
             <img src="/images/marketing/m_10_6afca412d190b8a9b0948e18_dyb-pro.png" alt="Verified Google reviews" style={{ width: '100%', height: 'auto', display: 'block' }} />
           </div>
         </div>

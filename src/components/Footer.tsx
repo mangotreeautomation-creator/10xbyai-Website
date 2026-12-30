@@ -12,7 +12,7 @@ export default function Footer() {
               <BrandLogo size="lg" />
             </Link>
             <p className="footer-tagline">
-              We analyze your entire business with a deep <strong style={{ color: '#ffffff' }}>Business Kundli</strong>, expose every profit leak, and build custom AI systems to 2x–3x your growth — engineered by{' '}
+              We analyze your entire business with a deep <strong style={{ color: '#ffffff' }}>Business Kundli</strong>, expose every profit leak, and build custom AI systems to 2x–10x your growth — engineered by{' '}
               <strong style={{ color: '#ffffff' }}>{BRAND.legal}</strong>.
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 12 }}>

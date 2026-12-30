@@ -7,10 +7,10 @@ export default function OffersWaitlistForm() {
 
   if (submitted) {
     return (
-      <div style={{ background: '#ffffff', border: '1px solid #e2decf', borderRadius: 20, padding: '44px 32px', textAlign: 'center', maxWidth: 680, margin: '0 auto', boxShadow: '0 14px 36px rgba(14,26,21,0.06)' }}>
-        <div style={{ width: 52, height: 52, borderRadius: 999, background: '#1e3a2f', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, fontWeight: 700, marginBottom: 14 }}>✓</div>
-        <h3 style={{ fontSize: 22, fontWeight: 800, color: '#152720', marginBottom: 8 }}>You&apos;re on the waitlist, {firstName || 'Founder'}.</h3>
-        <p style={{ fontSize: 15, color: '#4e5652', margin: 0 }}>When the next Offers Workshop date opens, our team will reach out in priority order.</p>
+      <div style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 20, padding: '44px 32px', textAlign: 'center', maxWidth: 680, margin: '0 auto', boxShadow: '0 14px 36px rgba(15,14,42,0.06)' }}>
+        <div style={{ width: 52, height: 52, borderRadius: 999, background: '#4f46e5', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, fontWeight: 700, marginBottom: 14 }}>✓</div>
+        <h3 style={{ fontSize: 22, fontWeight: 800, color: '#16133a', marginBottom: 8 }}>You&apos;re on the waitlist, {firstName || 'Founder'}.</h3>
+        <p style={{ fontSize: 15, color: '#4b5563', margin: 0 }}>When the next Offers Workshop date opens, our team will reach out in priority order.</p>
       </div>
     );
   }
@@ -20,14 +20,14 @@ export default function OffersWaitlistForm() {
       onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }}
       style={{
         background: '#ffffff',
-        border: '1px solid #e2decf',
+        border: '1px solid #ddd6fe',
         borderRadius: 22,
         padding: '32px 28px',
         maxWidth: 760,
         margin: '0 auto',
         display: 'grid',
         gap: 14,
-        boxShadow: '0 16px 42px rgba(14,26,21,0.06)',
+        boxShadow: '0 16px 42px rgba(15,14,42,0.06)',
         textAlign: 'left',
       }}
     >
@@ -47,7 +47,7 @@ export default function OffersWaitlistForm() {
               <circle cx="12" cy="8" r="0.45" fill="#000080" />
             </svg>
           </div>
-          <input required defaultValue="+91 " placeholder="Mobile Phone*" style={{ border: 'none', outline: 'none', width: '100%', padding: '0 14px', fontSize: 14.5, fontFamily: 'inherit', color: '#152720' }} />
+          <input required defaultValue="+91 " placeholder="Mobile Phone*" style={{ border: 'none', outline: 'none', width: '100%', padding: '0 14px', fontSize: 14.5, fontFamily: 'inherit', color: '#16133a' }} />
         </div>
       </div>
       <div className="grid-2" style={{ gap: 14 }}>
@@ -78,7 +78,7 @@ const inputStyle: React.CSSProperties = {
   padding: '0 14px',
   fontSize: 14.5,
   fontFamily: 'inherit',
-  color: '#152720',
+  color: '#16133a',
   background: '#ffffff',
   outline: 'none',
 };

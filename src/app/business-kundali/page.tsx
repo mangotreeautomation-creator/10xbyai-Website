@@ -45,26 +45,26 @@ export default function BusinessKundaliPage() {
               alignItems: 'center',
               gap: 8,
               background: 'rgba(255,255,255,0.1)',
-              border: '1px solid rgba(134,239,172,0.35)',
+              border: '1px solid rgba(243,193,207,0.35)',
               borderRadius: 999,
               padding: '6px 16px',
               fontSize: 11.5,
               fontWeight: 800,
               letterSpacing: '0.07em',
-              color: '#86efac',
+              color: '#c4b5fd',
               marginBottom: 18,
             }}
           >
-            <span style={{ width: 7, height: 7, borderRadius: 99, background: '#4ade80' }} />
+            <span style={{ width: 7, height: 7, borderRadius: 99, background: '#a78bfa' }} />
             1:1 FOUNDER SESSION · ONE-TIME ACCESS · SAVE 90% TODAY
           </div>
 
           <h1 style={{ fontSize: 'clamp(30px, 4.8vw, 60px)', fontWeight: 900, color: '#ffffff', lineHeight: 1.08, letterSpacing: '-0.03em', maxWidth: 960, margin: '0 auto 14px' }}>
             Decode Your Business Kundli
             <br />
-            <span style={{ color: '#86efac' }}>in a 45-Min 1:1 Session</span>
+            <span style={{ color: '#c4b5fd' }}>in a 45-Min 1:1 Session</span>
           </h1>
-          <p style={{ fontSize: 'clamp(16px, 1.8vw, 20px)', color: '#d8e2dc', maxWidth: 740, margin: '0 auto 30px', lineHeight: 1.55 }}>
+          <p style={{ fontSize: 'clamp(16px, 1.8vw, 20px)', color: '#ddd6fe', maxWidth: 740, margin: '0 auto 30px', lineHeight: 1.55 }}>
             We analyze your entire business to expose hidden profit leaks, performance gaps, and missed follow-ups — then give you the exact AI roadmap to scale 1x to 10x.
           </p>
 
@@ -93,25 +93,25 @@ export default function BusinessKundaliPage() {
                   <div
                     key={d.num}
                     style={{
-                      background: '#f7f5ef',
-                      border: '1px solid #e2decf',
+                      background: '#ede9fe',
+                      border: '1px solid #ddd6fe',
                       borderRadius: 16,
                       padding: '22px 20px',
-                      boxShadow: '0 6px 18px rgba(14,26,21,0.04)',
+                      boxShadow: '0 6px 18px rgba(15,14,42,0.04)',
                     }}
                   >
-                    <div style={{ fontSize: 12, fontWeight: 800, color: '#15803d', letterSpacing: '0.06em', marginBottom: 6 }}>
+                    <div style={{ fontSize: 12, fontWeight: 800, color: '#4338ca', letterSpacing: '0.06em', marginBottom: 6 }}>
                       {d.num} · INCLUDED
                     </div>
-                    <h3 style={{ fontSize: 18, fontWeight: 800, color: '#152720', marginBottom: 8 }}>{d.title}</h3>
-                    <p style={{ fontSize: 14, color: '#4e5652', lineHeight: 1.55, margin: 0 }}>{d.desc}</p>
+                    <h3 style={{ fontSize: 18, fontWeight: 800, color: '#16133a', marginBottom: 8 }}>{d.title}</h3>
+                    <p style={{ fontSize: 14, color: '#4b5563', lineHeight: 1.55, margin: 0 }}>{d.desc}</p>
                   </div>
                 ))}
               </div>
 
               <div
                 style={{
-                  background: 'linear-gradient(135deg, #1e3a2f 0%, #0e1a15 100%)',
+                  background: 'linear-gradient(135deg, #4f46e5 0%, #0c0a20 100%)',
                   color: '#ffffff',
                   borderRadius: 16,
                   padding: '20px 24px',
@@ -120,14 +120,14 @@ export default function BusinessKundaliPage() {
                   justifyContent: 'space-between',
                   flexWrap: 'wrap',
                   gap: 12,
-                  border: '1px solid rgba(134,239,172,0.28)',
+                  border: '1px solid rgba(243,193,207,0.28)',
                 }}
               >
                 <div>
-                  <div style={{ fontSize: 11, fontWeight: 800, color: '#86efac', letterSpacing: '0.07em' }}>INCLUDED LIFETIME BONUS</div>
+                  <div style={{ fontSize: 11, fontWeight: 800, color: '#c4b5fd', letterSpacing: '0.07em' }}>INCLUDED LIFETIME BONUS</div>
                   <div style={{ fontSize: 17, fontWeight: 800, marginTop: 2 }}>Ready WhatsApp AI &amp; Voice AI Starter Scripts</div>
                 </div>
-                <span style={{ background: 'rgba(134,239,172,0.16)', color: '#86efac', fontWeight: 800, fontSize: 13, padding: '6px 14px', borderRadius: 999 }}>
+                <span style={{ background: 'rgba(243,193,207,0.16)', color: '#c4b5fd', fontWeight: 800, fontSize: 13, padding: '6px 14px', borderRadius: 999 }}>
                   ₹0 / FOREVER
                 </span>
               </div>
@@ -138,48 +138,48 @@ export default function BusinessKundaliPage() {
               id="sc-form"
               style={{
                 background: '#ffffff',
-                border: '2px solid #1e3a2f',
+                border: '2px solid #4f46e5',
                 borderRadius: 22,
                 padding: '30px 26px',
-                boxShadow: '0 22px 54px rgba(14,26,21,0.12)',
+                boxShadow: '0 22px 54px rgba(15,14,42,0.12)',
               }}
             >
               {/* 3-Step Flow Strip */}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 8, marginBottom: 22 }}>
-                <div style={{ background: '#1e3a2f', color: '#fff', borderRadius: 10, padding: '9px 8px', textAlign: 'center' }}>
-                  <div style={{ fontSize: 10, fontWeight: 700, color: '#86efac' }}>STEP 01</div>
+                <div style={{ background: '#4f46e5', color: '#fff', borderRadius: 10, padding: '9px 8px', textAlign: 'center' }}>
+                  <div style={{ fontSize: 10, fontWeight: 700, color: '#c4b5fd' }}>STEP 01</div>
                   <div style={{ fontSize: 12.5, fontWeight: 800 }}>Pay ₹999</div>
                 </div>
-                <div style={{ background: '#f7f5ef', color: '#152720', borderRadius: 10, padding: '9px 8px', textAlign: 'center', border: '1px solid #e2decf' }}>
-                  <div style={{ fontSize: 10, fontWeight: 700, color: '#525b56' }}>STEP 02</div>
+                <div style={{ background: '#ede9fe', color: '#16133a', borderRadius: 10, padding: '9px 8px', textAlign: 'center', border: '1px solid #ddd6fe' }}>
+                  <div style={{ fontSize: 10, fontWeight: 700, color: '#4b5563' }}>STEP 02</div>
                   <div style={{ fontSize: 12.5, fontWeight: 800 }}>Pick Slot</div>
                 </div>
-                <div style={{ background: '#f7f5ef', color: '#152720', borderRadius: 10, padding: '9px 8px', textAlign: 'center', border: '1px solid #e2decf' }}>
-                  <div style={{ fontSize: 10, fontWeight: 700, color: '#525b56' }}>STEP 03</div>
+                <div style={{ background: '#ede9fe', color: '#16133a', borderRadius: 10, padding: '9px 8px', textAlign: 'center', border: '1px solid #ddd6fe' }}>
+                  <div style={{ fontSize: 10, fontWeight: 700, color: '#4b5563' }}>STEP 03</div>
                   <div style={{ fontSize: 12.5, fontWeight: 800 }}>Get Audit</div>
                 </div>
               </div>
 
-              <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 18, paddingBottom: 16, borderBottom: '1px solid #eceae2' }}>
+              <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 18, paddingBottom: 16, borderBottom: '1px solid #ddd6fe' }}>
                 <div>
                   <span style={{ fontSize: 15, color: '#9ca3af', textDecoration: 'line-through', marginRight: 8 }}>₹9,999</span>
-                  <span style={{ fontSize: 40, fontWeight: 900, color: '#152720', lineHeight: 1 }}>₹999</span>
+                  <span style={{ fontSize: 40, fontWeight: 900, color: '#16133a', lineHeight: 1 }}>₹999</span>
                 </div>
                 <div style={{ textAlign: 'right' }}>
-                  <div style={{ fontSize: 13, fontWeight: 800, color: '#15803d' }}>One-Time Access</div>
-                  <div style={{ fontSize: 12, color: '#525b56' }}>No recurring fee</div>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: '#4338ca' }}>One-Time Access</div>
+                  <div style={{ fontSize: 12, color: '#4b5563' }}>No recurring fee</div>
                 </div>
               </div>
 
               {step === 'paid' ? (
                 <div style={{ textAlign: 'center', padding: '24px 10px' }}>
-                  <div style={{ width: 54, height: 54, borderRadius: 999, background: '#15803d', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 26, fontWeight: 800, marginBottom: 14 }}>
+                  <div style={{ width: 54, height: 54, borderRadius: 999, background: '#4338ca', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 26, fontWeight: 800, marginBottom: 14 }}>
                     ✓
                   </div>
-                  <h3 style={{ fontSize: 22, fontWeight: 800, color: '#152720', marginBottom: 8 }}>
+                  <h3 style={{ fontSize: 22, fontWeight: 800, color: '#16133a', marginBottom: 8 }}>
                     Booking Initiated, {name}!
                   </h3>
-                  <p style={{ fontSize: 14.5, color: '#4e5652', lineHeight: 1.6, marginBottom: 18 }}>
+                  <p style={{ fontSize: 14.5, color: '#4b5563', lineHeight: 1.6, marginBottom: 18 }}>
                     Our team at <strong>10XbyAi</strong> has sent the ₹999 UPI / Razorpay payment link and calendar slot selector to <strong>{email}</strong> &amp; <strong>{phone}</strong>.
                   </p>
                   <button type="button" className="btn-outline" onClick={() => setStep('form')}>
@@ -200,7 +200,7 @@ export default function BusinessKundaliPage() {
                         <circle cx="12" cy="8" r="0.45" fill="#000080" />
                       </svg>
                     </div>
-                    <input required value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 WhatsApp Number *" style={{ border: 'none', outline: 'none', width: '100%', padding: '0 12px', fontSize: 14.5, fontFamily: 'inherit', color: '#152720' }} />
+                    <input required value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 WhatsApp Number *" style={{ border: 'none', outline: 'none', width: '100%', padding: '0 12px', fontSize: 14.5, fontFamily: 'inherit', color: '#16133a' }} />
                   </div>
                   <input value={company} onChange={(e) => setCompany(e.target.value)} placeholder="Company / Industry Name" style={fieldStyle} />
                   <button type="submit" className="btn-forest" style={{ width: '100%', padding: '16px 24px', fontSize: 15.5, fontWeight: 800, marginTop: 4 }}>
@@ -232,7 +232,7 @@ const fieldStyle: React.CSSProperties = {
   padding: '0 14px',
   fontSize: 14.5,
   fontFamily: 'inherit',
-  color: '#152720',
+  color: '#16133a',
   background: '#ffffff',
   outline: 'none',
 };

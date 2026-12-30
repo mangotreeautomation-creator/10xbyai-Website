@@ -62,7 +62,7 @@ export default function CountdownTimer({
           fontSize: 11.5,
           fontWeight: 800,
           letterSpacing: '0.07em',
-          color: dark ? '#d8e2dc' : '#152720',
+          color: dark ? '#ddd6fe' : '#16133a',
           textTransform: 'uppercase',
         }}
       >
@@ -71,7 +71,7 @@ export default function CountdownTimer({
             width: 7,
             height: 7,
             borderRadius: 999,
-            background: '#ef4444',
+            background: '#7c3aed',
             boxShadow: '0 0 0 3px rgba(239,68,68,0.2)',
             display: 'inline-block',
           }}
@@ -89,8 +89,8 @@ export default function CountdownTimer({
                 borderRadius: 10,
                 textAlign: 'center',
                 background: dark ? 'rgba(255,255,255,0.1)' : '#ffffff',
-                border: dark ? '1px solid rgba(255,255,255,0.22)' : '1px solid #e2decf',
-                boxShadow: dark ? 'none' : '0 4px 14px rgba(14,26,21,0.06)',
+                border: dark ? '1px solid rgba(255,255,255,0.22)' : '1px solid #ddd6fe',
+                boxShadow: dark ? 'none' : '0 4px 14px rgba(15,14,42,0.06)',
               }}
             >
               <div
@@ -98,7 +98,7 @@ export default function CountdownTimer({
                   fontSize: 20,
                   fontWeight: 800,
                   lineHeight: 1.05,
-                  color: dark ? '#ffffff' : '#152720',
+                  color: dark ? '#ffffff' : '#16133a',
                   fontVariantNumeric: 'tabular-nums',
                 }}
               >
@@ -109,7 +109,7 @@ export default function CountdownTimer({
                   fontSize: 9.5,
                   fontWeight: 700,
                   letterSpacing: '0.06em',
-                  color: dark ? '#a2b3aa' : '#525b56',
+                  color: dark ? '#9ca3af' : '#4b5563',
                   marginTop: 2,
                 }}
               >

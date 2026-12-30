@@ -52,7 +52,7 @@ export default function VidalyticsPlayer({
           sd.playback.autoplay.mobile = false;
         }
         if (sd.ui?.color) {
-          sd.ui.color.background = '#1e3a2f';
+          sd.ui.color.background = '#4f46e5';
           sd.ui.color.foreground = '#ffffff';
         }
         if (sd.ui?.smartAutoplay) {
@@ -73,7 +73,7 @@ export default function VidalyticsPlayer({
         aspectRatio: aspect,
         borderRadius: 16,
         overflow: 'hidden',
-        background: '#0e1a15',
+        background: '#0c0a20',
         border: '1px solid rgba(255,255,255,0.16)',
         position: 'relative',
       }}

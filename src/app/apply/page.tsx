@@ -33,7 +33,7 @@ export default function ApplyPage() {
             <h1 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
               Owners at your level, in industries like yours
             </h1>
-            <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 28 }}>
+            <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 28 }}>
               Pick a time for a short call with our team to map out your growth constraint and confirm your seat.
             </p>
             <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
@@ -42,13 +42,13 @@ export default function ApplyPage() {
                   key={ind}
                   style={{
                     background: '#ffffff',
-                    border: '1px solid #e2decf',
+                    border: '1px solid #ddd6fe',
                     borderRadius: 12,
                     padding: '16px 14px',
                     textAlign: 'center',
                     fontSize: 13.5,
                     fontWeight: 600,
-                    color: '#152720',
+                    color: '#16133a',
                     lineHeight: 1.35,
                   }}
                 >

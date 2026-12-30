@@ -60,7 +60,7 @@ const FOUR_SYSTEMS = [
 
 const TWO_DAYS_ITEMS = [
   'A complete Business Kundli audit revealing every negative leak dragging down your margin.',
-  'Your strongest positive growth levers — ranked by exact 2x–3x revenue and profit impact.',
+  'Your strongest positive growth levers — ranked by exact 2x–10x revenue and profit impact.',
   'Live mapping of Marketing, Sales, Production, Operations, and HR into one AI-ready flow.',
   'Where AI Call and WhatsApp AI Messages recover missed leads without adding headcount.',
   'How to align every employee through daily task accountability and exception-only alerts.',
@@ -124,8 +124,8 @@ export default function Workshop4bPage() {
             Book Your Business Kundli →
           </a>
 
-          <div style={{ marginTop: 18, fontSize: 13.5, color: '#d8e2dc' }}>
-            ★★★★★ <strong style={{ color: '#fff' }}>32+ Indian languages</strong> • &lt;10s first response • 2x–3x profit focus
+          <div style={{ marginTop: 18, fontSize: 13.5, color: '#ddd6fe' }}>
+            ★★★★★ <strong style={{ color: '#fff' }}>32+ Indian languages</strong> • &lt;10s first response • 2x–10x profit focus
           </div>
         </div>
       </section>
@@ -138,7 +138,7 @@ export default function Workshop4bPage() {
               <img
                 src="/images/wf/workshop_4b_6.webp"
                 alt="10XbyAi Business Kundli Strategy Session"
-                style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf', marginBottom: 28 }}
+                style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe', marginBottom: 28 }}
               />
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(28px, 3.6vw, 44px)', margin: 0 }}>
                 More people and more tools won&apos;t fix a broken operating system.
@@ -146,18 +146,18 @@ export default function Workshop4bPage() {
             </div>
 
             <div>
-              <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#4e5652', marginBottom: 18 }}>
+              <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#4b5563', marginBottom: 18 }}>
                 Signs your business needs a Kundli audit:
               </div>
               <div style={{ display: 'grid', gap: 16 }}>
                 {SYMPTOMS.map((s) => (
-                  <div key={s} style={{ borderLeft: '3px solid #1e3a2f', paddingLeft: 18, fontSize: 15.5, color: '#4e5652', lineHeight: 1.6 }}>
+                  <div key={s} style={{ borderLeft: '3px solid #4f46e5', paddingLeft: 18, fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
                     {s}
                   </div>
                 ))}
               </div>
-              <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#152720', lineHeight: 1.65 }}>
-                Your team isn&apos;t the problem — missing systems are. A Business Kundli reveals every negative leak first, then shows exactly which AI workflow unlocks 2x–3x growth fastest.
+              <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#16133a', lineHeight: 1.65 }}>
+                Your team isn&apos;t the problem — missing systems are. A Business Kundli reveals every negative leak first, then shows exactly which AI workflow unlocks 2x–10x growth fastest.
               </p>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function Workshop4bPage() {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
                 One connected AI system built around four pillars.
               </h2>
-              <p style={{ color: '#4e5652', fontSize: 16, marginBottom: 28 }}>
+              <p style={{ color: '#4b5563', fontSize: 16, marginBottom: 28 }}>
                 AI handles repetitive calls, messages, tracking, and follow-ups — your team focuses on judgment, relationships, and closing.
               </p>
               <div className="grid-2" style={{ gap: 16 }}>
@@ -186,8 +186,8 @@ export default function Workshop4bPage() {
             <div style={{ display: 'grid', gap: 18 }}>
               {FOUR_SYSTEMS.map((sys) => (
                 <div key={sys.num} className="card" style={{ background: '#ffffff' }}>
-                  <span style={{ fontSize: 22, fontWeight: 800, color: '#1e3a2f' }}>{sys.num}</span>
-                  <h3 style={{ fontSize: 14, fontWeight: 800, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#152720' }}>
+                  <span style={{ fontSize: 22, fontWeight: 800, color: '#4f46e5' }}>{sys.num}</span>
+                  <h3 style={{ fontSize: 14, fontWeight: 800, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#16133a' }}>
                     {sys.title}
                   </h3>
                   <p style={{ margin: 0 }}>{sys.desc}</p>
@@ -208,8 +208,8 @@ export default function Workshop4bPage() {
               </h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 16 }}>
                 {TWO_DAYS_ITEMS.map((item) => (
-                  <li key={item} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#4e5652', lineHeight: 1.6 }}>
-                    <span style={{ color: '#1e3a2f', fontWeight: 800 }}>✓</span>
+                  <li key={item} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
+                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -222,7 +222,7 @@ export default function Workshop4bPage() {
                   key={src}
                   src={src}
                   alt={`10XbyAi Strategy Session ${i + 1}`}
-                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #e2decf' }}
+                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #ddd6fe' }}
                 />
               ))}
             </div>
@@ -236,7 +236,7 @@ export default function Workshop4bPage() {
           <div className="section-head" style={{ maxWidth: 820 }}>
             <h2 className="section-title">Most founders wait until firefighting breaks growth.</h2>
             <p className="section-sub">
-              Start with one high-leak workflow, measure saved hours and recovered revenue, and scale to 2x–3x leverage without coding.
+              Start with one high-leak workflow, measure saved hours and recovered revenue, and scale to 2x–10x leverage without coding.
             </p>
           </div>
 
@@ -246,7 +246,7 @@ export default function Workshop4bPage() {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
                 Too busy inside the business to step back? That&apos;s the exact leak.
               </h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 24 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.7, marginBottom: 24 }}>
                 Missed follow-ups, manual reporting, and owner-dependent approvals compound quietly every month. A clear Business Kundli shows both what is dragging profit down and the fastest AI system to fix it permanently.
               </p>
               <a href="#sc-form" className="btn-forest">Book Your Business Kundli →</a>
@@ -255,7 +255,7 @@ export default function Workshop4bPage() {
             <img
               src="/images/wf/workshop_4b_10.webp"
               alt="Founders aligning on AI execution"
-              style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }}
+              style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe' }}
             />
           </div>
         </div>
@@ -269,11 +269,11 @@ export default function Workshop4bPage() {
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
                 Custom AI systems built for growing industries
               </h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 14 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 14 }}>
                 Whether you run manufacturing, real estate, services, or distribution, every Kundli audit maps your real workflows before we automate a single step.
               </p>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 28 }}>
-                Pick a slot on the right to review your top leaks, growth strengths, and exact 2x–3x AI roadmap with Mango Tree Technology LLP.
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 28 }}>
+                Pick a slot on the right to review your top leaks, growth strengths, and exact 2x–10x AI roadmap with Mango Tree Technology LLP.
               </p>
               <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
                 {INDUSTRIES.map((ind) => (
@@ -281,13 +281,13 @@ export default function Workshop4bPage() {
                     key={ind}
                     style={{
                       background: '#ffffff',
-                      border: '1px solid #e2decf',
+                      border: '1px solid #ddd6fe',
                       borderRadius: 12,
                       padding: '16px 14px',
                       textAlign: 'center',
                       fontSize: 13.5,
                       fontWeight: 600,
-                      color: '#152720',
+                      color: '#16133a',
                       lineHeight: 1.35,
                     }}
                   >

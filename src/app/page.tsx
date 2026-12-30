@@ -3,6 +3,7 @@ import FaqAccordion from '@/components/FaqAccordion';
 import AnimatedStats from '@/components/AnimatedStats';
 import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
 import HeroMultiplier from '@/components/HeroMultiplier';
+import MoneyLeakCalculator from '@/components/MoneyLeakCalculator';
 import { BRAND, HOME_FAQS } from '@/data/site';
 
 export default function HomePage() {
@@ -15,18 +16,45 @@ export default function HomePage() {
 
           <div className="hero-center">
             <h1 className="hero-title" style={{ letterSpacing: '-0.025em', lineHeight: 1.16, marginBottom: 32, textTransform: 'none' }}>
-              <span className="hero-top-line">From Chaos to AI Control</span>
+              <span className="hero-top-line">
+                From{' '}
+                <span className="chaos-word" aria-label="Chaos">
+                  <span className="chaos-ch chaos-1">C</span>
+                  <span className="chaos-ch chaos-2">H</span>
+                  <span className="chaos-ch chaos-3">A</span>
+                  <span className="chaos-ch chaos-4">O</span>
+                  <span className="chaos-ch chaos-5">S</span>
+                  <span className="chaos-dust chaos-d1" aria-hidden="true" />
+                  <span className="chaos-dust chaos-d2" aria-hidden="true" />
+                  <span className="chaos-dust chaos-d3" aria-hidden="true" />
+                </span>{' '}
+                to <span className="control-accent">AI Control</span>
+              </span>
               <span className="hero-second-line">
                 <span>Grow your business</span>
-                <HeroMultiplier />
+                <span className="hero-mult-desktop">
+                  <HeroMultiplier />
+                </span>
               </span>
             </h1>
-            <Link href="/workshop-4b#sc-form" className="btn-forest" style={{ padding: '16px 40px', fontSize: 15 }}>
+            <Link href="/workshop-4b#sc-form" className="btn-forest hero-cta-desktop" style={{ padding: '16px 40px', fontSize: 15 }}>
               I&apos;M READY TO SCALE
             </Link>
           </div>
 
+          {/* Mobile-only 1x→10x positioned right above Founder & Robot heads */}
+          <div className="hero-mult-mobile">
+            <HeroMultiplier />
+          </div>
+
           <img src={BRAND.robotHero} alt="10XbyAi AI Assistant" className="hero-side-img hero-img-robot" />
+
+          {/* Mobile-only CTA positioned cleanly below Founder & Robot images */}
+          <div className="hero-cta-mobile">
+            <Link href="/workshop-4b#sc-form" className="btn-forest" style={{ width: '100%', padding: '15px 24px', fontSize: 15 }}>
+              I&apos;M READY TO SCALE
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -36,8 +64,19 @@ export default function HomePage() {
       {/* Neural Hub Connected AI Business System (Curved SVG + Live Traveling Pulses) */}
       <ConnectedSystemDiagram />
 
-      {/* FAQs */}
+      {/* Money Leak Calculator */}
       <section className="section section-white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">10XbyAi • Profit Leak Audit</span>
+            <h2 className="section-title">Money Leak Calculator</h2>
+          </div>
+          <MoneyLeakCalculator />
+        </div>
+      </section>
+
+      {/* FAQs */}
+      <section className="section section-cream">
         <div className="container">
           <div className="section-head">
             <h2 className="section-title">FAQs</h2>
@@ -47,7 +86,7 @@ export default function HomePage() {
       </section>
 
       {/* About Mango Tree Technology LLP */}
-      <section className="section section-cream">
+      <section className="section section-white">
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">About Mango Tree Technology LLP</span>
@@ -57,7 +96,7 @@ export default function HomePage() {
             <img src="/images/pages/home/founders.webp" alt="10XbyAi Team" />
             <div>
               <p>
-                <strong>10XbyAi</strong> is powered by <strong>Mango Tree Technology LLP</strong> — combining 5+ years of full-stack engineering with practical AI automation deployed inside the channels Indian teams already use.
+                <strong>10XbyAi</strong> is powered by <strong>Mango Tree Technology LLP</strong> — combining 5+ years of full-stack engineering with practical AI Business Automation deployed inside the channels Indian teams already use.
               </p>
               <p>
                 Instead of giving founders another dashboard no one opens, our connected AI suite works across <strong>AI Voice Calls</strong>, <strong>WhatsApp AI Messages</strong>, <strong>AI Lead Management</strong>, <strong>Daily Task Tracker</strong>, and <strong>Human + AI CRM</strong>.

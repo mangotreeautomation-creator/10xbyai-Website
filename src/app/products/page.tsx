@@ -43,7 +43,7 @@ export default function ProductsPage() {
                 <span className="card-tag">{p.tag}</span>
                 <h3>{p.title}</h3>
                 <p>{p.desc}</p>
-                <ul style={{ listStyle: 'none', display: 'grid', gap: 6, fontSize: 13.5, color: '#1a1918', margin: '8px 0 12px' }}>
+                <ul style={{ listStyle: 'none', display: 'grid', gap: 6, fontSize: 13.5, color: '#16133a', margin: '8px 0 12px' }}>
                   {p.points.map((pt) => (
                     <li key={pt}>✓ {pt}</li>
                   ))}
@@ -68,8 +68,8 @@ export default function ProductsPage() {
               <div
                 key={t.name}
                 style={{
-                  background: t.featured ? '#1e3a2f' : 'rgba(255,255,255,0.05)',
-                  border: t.featured ? '1.5px solid #ffffff' : '1px solid #2d5645',
+                  background: t.featured ? '#4f46e5' : 'rgba(255,255,255,0.05)',
+                  border: t.featured ? '1.5px solid #ffffff' : '1px solid #6d28d9',
                   borderRadius: 18,
                   padding: 26,
                   display: 'flex',
@@ -77,14 +77,14 @@ export default function ProductsPage() {
                   gap: 10,
                 }}
               >
-                <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.07em', color: '#d8e2dc' }}>
+                <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.07em', color: '#ddd6fe' }}>
                   {t.level}
                 </div>
                 <h3 style={{ fontSize: 19, fontWeight: 700, color: '#ffffff' }}>{t.name}</h3>
                 <div style={{ fontSize: 28, fontWeight: 800, color: '#ffffff' }}>
-                  {t.price} {t.note && <span style={{ fontSize: 12, fontWeight: 500, color: '#d8e2dc' }}>{t.note}</span>}
+                  {t.price} {t.note && <span style={{ fontSize: 12, fontWeight: 500, color: '#ddd6fe' }}>{t.note}</span>}
                 </div>
-                <p style={{ fontSize: 13.5, color: '#d8e2dc', flex: 1 }}>{t.desc}</p>
+                <p style={{ fontSize: 13.5, color: '#ddd6fe', flex: 1 }}>{t.desc}</p>
                 <Link href={t.href} className={t.featured ? 'btn-white' : 'btn-outline-light'} style={{ marginTop: 8 }}>
                   {t.cta}
                 </Link>

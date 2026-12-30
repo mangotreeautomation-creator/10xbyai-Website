@@ -67,7 +67,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
             Apply for a seat →
           </a>
 
-          <div style={{ marginTop: 18, fontSize: 13.5, color: '#d8e2dc' }}>
+          <div style={{ marginTop: 18, fontSize: 13.5, color: '#ddd6fe' }}>
             ★★★★★ <strong style={{ color: '#fff' }}>4.9 rating</strong> • 5,000+ founders attended • 80 seats per workshop
           </div>
         </div>
@@ -81,7 +81,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               <img
                 src={cfg.leadImg}
                 alt={cfg.headline}
-                style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf', marginBottom: 28 }}
+                style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe', marginBottom: 28 }}
               />
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(28px, 3.4vw, 42px)', margin: 0 }}>
                 {cfg.problemTitle}
@@ -89,17 +89,17 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
             </div>
 
             <div>
-              <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: '0.07em', textTransform: 'uppercase', color: '#4e5652', marginBottom: 18 }}>
+              <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: '0.07em', textTransform: 'uppercase', color: '#4b5563', marginBottom: 18 }}>
                 Typical symptoms:
               </div>
               <div style={{ display: 'grid', gap: 16 }}>
                 {cfg.symptoms.map((s) => (
-                  <div key={s} style={{ borderLeft: '3px solid #1e3a2f', paddingLeft: 18, fontSize: 15.5, color: '#4e5652', lineHeight: 1.6 }}>
+                  <div key={s} style={{ borderLeft: '3px solid #4f46e5', paddingLeft: 18, fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
                     {s}
                   </div>
                 ))}
               </div>
-              <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#152720', lineHeight: 1.65 }}>
+              <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#16133a', lineHeight: 1.65 }}>
                 {cfg.problemFooter}
               </p>
             </div>
@@ -116,7 +116,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
                 {cfg.systemsTitle}
               </h2>
-              <p style={{ color: '#4e5652', fontSize: 16, marginBottom: 26 }}>{cfg.systemsSub}</p>
+              <p style={{ color: '#4b5563', fontSize: 16, marginBottom: 26 }}>{cfg.systemsSub}</p>
               <div className="grid-2" style={{ gap: 14 }}>
                 {cfg.testimonialIds.map((vid) => (
                   <VidalyticsPlayer key={vid} id={vid} aspect="9 / 14" />
@@ -127,8 +127,8 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
             <div style={{ display: 'grid', gap: 16 }}>
               {cfg.systems.map((sys) => (
                 <div key={sys.num} className="card" style={{ background: '#ffffff' }}>
-                  <span style={{ fontSize: 22, fontWeight: 700, color: '#1e3a2f' }}>{sys.num}</span>
-                  <h3 style={{ fontSize: 14, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#152720' }}>
+                  <span style={{ fontSize: 22, fontWeight: 700, color: '#4f46e5' }}>{sys.num}</span>
+                  <h3 style={{ fontSize: 14, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#16133a' }}>
                     {sys.title}
                   </h3>
                   <p style={{ margin: 0 }}>{sys.desc}</p>
@@ -149,8 +149,8 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               </h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 16 }}>
                 {cfg.coverItems.map((item) => (
-                  <li key={item} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#4e5652', lineHeight: 1.6 }}>
-                    <span style={{ color: '#1e3a2f', fontWeight: 800 }}>✓</span>
+                  <li key={item} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
+                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -163,7 +163,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
                   key={`${src}-${i}`}
                   src={src}
                   alt={`Workshop Photo ${i + 1}`}
-                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #e2decf' }}
+                  style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #ddd6fe' }}
                 />
               ))}
             </div>
@@ -180,7 +180,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
                 Most founders who come here almost didn&apos;t.
               </h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 24 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.7, marginBottom: 24 }}>
                 Busy season. A bid pending. Nobody who can cover the phone. A business that can&apos;t run without you for two days won&apos;t run without you for two weeks either.
               </p>
               <a href="#sc-form" className="btn-forest">Apply for a seat →</a>
@@ -188,7 +188,7 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
             <img
               src={cfg.closingImg}
               alt="Founders in Workshop"
-              style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }}
+              style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe' }}
             />
           </div>
         </div>
@@ -202,10 +202,10 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
                 Owners at your level, in industries like yours
               </h2>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 14 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 14 }}>
                 This is for owners doing over $1M a year. If you&apos;re still hunting for product-market fit, this isn&apos;t your room yet.
               </p>
-              <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.65, marginBottom: 28 }}>
+              <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 28 }}>
                 We group the room by revenue, so the owner beside you is solving problems your size.
               </p>
               <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
@@ -213,14 +213,14 @@ export default function WorkshopTemplate({ cfg }: { cfg: WorkshopConfig }) {
                   <div
                     key={ind}
                     style={{
-                      background: '#f7f5ef',
-                      border: '1px solid #e2decf',
+                      background: '#ede9fe',
+                      border: '1px solid #ddd6fe',
                       borderRadius: 12,
                       padding: '16px 14px',
                       textAlign: 'center',
                       fontSize: 13.5,
                       fontWeight: 600,
-                      color: '#152720',
+                      color: '#16133a',
                       lineHeight: 1.35,
                     }}
                   >

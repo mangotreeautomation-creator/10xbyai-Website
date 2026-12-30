@@ -4,12 +4,12 @@ const LEFT_NODES = [
   {
     title: 'AI Voice Calls',
     sub: '24/7 inbound & follow-up',
-    color: '#1e3a2f',
-    bg: '#e6f0ec',
+    color: '#4f46e5',
+    bg: '#f5f3ff',
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="#1e3a2f" />
-        <path d="M15 3a6 6 0 0 1 6 6M15 7a2 2 0 0 1 2 2" stroke="#16a34a" strokeWidth="2" strokeLinecap="round" />
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="#4f46e5" />
+        <path d="M15 3a6 6 0 0 1 6 6M15 7a2 2 0 0 1 2 2" stroke="#4f46e5" strokeWidth="2" strokeLinecap="round" />
       </svg>
     ),
   },
@@ -17,7 +17,7 @@ const LEFT_NODES = [
     title: 'WhatsApp AI',
     sub: 'Instant replies · 98% opens',
     color: '#25D366',
-    bg: '#dcfce7',
+    bg: '#ecfdf5',
     icon: (
       <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
         <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.65-1.74A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z" fill="#25D366" />
@@ -50,7 +50,7 @@ const LEFT_NODES = [
     title: 'Gmail & Payment Sync',
     sub: 'Enquiries & failed payments',
     color: '#EA4335',
-    bg: '#fef2f2',
+    bg: '#f5f3ff',
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
         <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11z" fill="#ffffff" stroke="#d1d5db" strokeWidth="1" />
@@ -66,8 +66,8 @@ const RIGHT_NODES = [
   {
     title: 'AI Lead Management',
     sub: 'Qualify, score & auto follow-up',
-    color: '#1e3a2f',
-    bg: '#e6f0ec',
+    color: '#4f46e5',
+    bg: '#f5f3ff',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
@@ -77,8 +77,8 @@ const RIGHT_NODES = [
   {
     title: 'Daily Task Tracker',
     sub: 'Attendance & manager alerts',
-    color: '#15803d',
-    bg: '#dcfce7',
+    color: '#4338ca',
+    bg: '#ecfdf5',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="4" width="18" height="16" rx="2" />
@@ -103,7 +103,7 @@ const RIGHT_NODES = [
   {
     title: 'Daily Founder Brief',
     sub: 'Live profit leaks & ERP sync',
-    color: '#0f766e',
+    color: '#6d28d9',
     bg: '#ccfbf1',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -116,15 +116,15 @@ const RIGHT_NODES = [
 ];
 
 const LEFT_PATHS = [
-  { d: 'M 0 46 C 55 46, 55 184, 110 184', color: '#1e3a2f', dur: '2.1s' },
-  { d: 'M 0 138 C 55 138, 55 184, 110 184', color: '#16a34a', dur: '1.8s' },
+  { d: 'M 0 46 C 55 46, 55 184, 110 184', color: '#4f46e5', dur: '2.1s' },
+  { d: 'M 0 138 C 55 138, 55 184, 110 184', color: '#4f46e5', dur: '1.8s' },
   { d: 'M 0 230 C 55 230, 55 184, 110 184', color: '#d97706', dur: '2.3s' },
   { d: 'M 0 322 C 55 322, 55 184, 110 184', color: '#0d9488', dur: '2.0s' },
 ];
 
 const RIGHT_PATHS = [
-  { d: 'M 0 184 C 55 184, 55 46, 110 46', color: '#1e3a2f', dur: '1.9s' },
-  { d: 'M 0 184 C 55 184, 55 138, 110 138', color: '#16a34a', dur: '2.2s' },
+  { d: 'M 0 184 C 55 184, 55 46, 110 46', color: '#4f46e5', dur: '1.9s' },
+  { d: 'M 0 184 C 55 184, 55 138, 110 138', color: '#4f46e5', dur: '2.2s' },
   { d: 'M 0 184 C 55 184, 55 230, 110 230', color: '#d97706', dur: '1.8s' },
   { d: 'M 0 184 C 55 184, 55 322, 110 322', color: '#0d9488', dur: '2.1s' },
 ];
@@ -139,7 +139,7 @@ export default function ConnectedSystemDiagram() {
         <div className="section-head" style={{ maxWidth: 820 }}>
           <span className="eyebrow">Business Kundli → 5-Dept AI System</span>
           <h2 className="section-title">One Connected AI Business System</h2>
-          <p className="section-sub">
+          <p className="section-sub connected-system-sub">
             Every call, message, lead, task, and ERP update routes live through one central AI brain — zero coding required.
           </p>
         </div>
@@ -161,7 +161,7 @@ export default function ConnectedSystemDiagram() {
             ))}
           </div>
 
-          {/* Left Curved SVG Wires */}
+          {/* Left Curved SVG Wires (Desktop) */}
           <svg className="neural-svg" viewBox="0 0 110 368" preserveAspectRatio="none" aria-hidden="true">
             {LEFT_PATHS.map((p, i) => (
               <g key={i}>
@@ -170,6 +170,26 @@ export default function ConnectedSystemDiagram() {
                   <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
                 </circle>
                 <circle r="9" fill={p.color} opacity="0.22">
+                  <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
+                </circle>
+              </g>
+            ))}
+          </svg>
+
+          {/* Mobile Vertical Converging Animated SVG Wires */}
+          <svg className="neural-svg-mob" viewBox="0 0 320 48" preserveAspectRatio="none" aria-hidden="true">
+            {[
+              { d: 'M 40 0 C 40 24, 160 24, 160 48', c: '#4f46e5', dur: '1.8s' },
+              { d: 'M 120 0 C 120 24, 160 24, 160 48', c: '#4f46e5', dur: '1.6s' },
+              { d: 'M 200 0 C 200 24, 160 24, 160 48', c: '#d97706', dur: '2.0s' },
+              { d: 'M 280 0 C 280 24, 160 24, 160 48', c: '#0d9488', dur: '1.7s' },
+            ].map((p, i) => (
+              <g key={i}>
+                <path d={p.d} fill="none" stroke={p.c} strokeWidth="2" strokeDasharray="5 5" strokeOpacity="0.5" />
+                <circle r="4" fill={p.c}>
+                  <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
+                </circle>
+                <circle r="8" fill={p.c} opacity="0.22">
                   <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
                 </circle>
               </g>
@@ -194,7 +214,27 @@ export default function ConnectedSystemDiagram() {
             <div className="neural-hub-meta">32+ ready AI workflows</div>
           </div>
 
-          {/* Right Curved SVG Wires */}
+          {/* Mobile Vertical Branching Animated SVG Wires */}
+          <svg className="neural-svg-mob" viewBox="0 0 320 48" preserveAspectRatio="none" aria-hidden="true">
+            {[
+              { d: 'M 160 0 C 160 24, 40 24, 40 48', c: '#4f46e5', dur: '1.7s' },
+              { d: 'M 160 0 C 160 24, 120 24, 120 48', c: '#4f46e5', dur: '1.9s' },
+              { d: 'M 160 0 C 160 24, 200 24, 200 48', c: '#d97706', dur: '1.6s' },
+              { d: 'M 160 0 C 160 24, 280 24, 280 48', c: '#0d9488', dur: '2.0s' },
+            ].map((p, i) => (
+              <g key={i}>
+                <path d={p.d} fill="none" stroke={p.c} strokeWidth="2" strokeDasharray="5 5" strokeOpacity="0.5" />
+                <circle r="4" fill={p.c}>
+                  <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
+                </circle>
+                <circle r="8" fill={p.c} opacity="0.22">
+                  <animateMotion dur={p.dur} repeatCount="indefinite" path={p.d} />
+                </circle>
+              </g>
+            ))}
+          </svg>
+
+          {/* Right Curved SVG Wires (Desktop) */}
           <svg className="neural-svg" viewBox="0 0 110 368" preserveAspectRatio="none" aria-hidden="true">
             {RIGHT_PATHS.map((p, i) => (
               <g key={i}>
@@ -229,29 +269,19 @@ export default function ConnectedSystemDiagram() {
         <div className="stage-flow-row">
           {FLOW_STAGES.map((st, idx) => (
             <div key={st} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-              <span className="stage-pill">{st}</span>
-              {idx < FLOW_STAGES.length - 1 && <span className="stage-arrow" aria-hidden="true">→</span>}
+              <span className="stage-pill" style={{ '--stage-i': idx } as React.CSSProperties}>{st}</span>
+              {idx < FLOW_STAGES.length - 1 && (
+                <span className="stage-arrow" style={{ '--stage-i': idx } as React.CSSProperties} aria-hidden="true">→</span>
+              )}
             </div>
           ))}
         </div>
 
         {/* 5 Outcomes Strip */}
-        <div
-          style={{
-            background: '#ffffff',
-            border: '1px solid #e2decf',
-            borderRadius: 14,
-            padding: '18px 22px',
-            marginTop: 22,
-            display: 'flex',
-            justifyContent: 'space-around',
-            flexWrap: 'wrap',
-            gap: 14,
-          }}
-        >
+        <div className="outcomes-strip">
           {OUTCOMES.map((o) => (
-            <div key={o} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 14, fontWeight: 700, color: '#152720' }}>
-              <span style={{ width: 22, height: 22, borderRadius: 99, background: '#1e3a2f', color: '#ffffff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, fontWeight: 800 }}>
+            <div key={o} className="outcome-item">
+              <span style={{ width: 22, height: 22, borderRadius: 99, background: '#4f46e5', color: '#ffffff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, fontWeight: 800, flexShrink: 0 }}>
                 ✓
               </span>
               <span>{o}</span>

@@ -32,7 +32,7 @@ export default function BrandLogo({ size = 'md' }: { size?: 'md' | 'lg' }) {
       >
         <span
           style={{
-            color: '#f7f5ef',
+            color: '#ede9fe',
             fontSize: size === 'lg' ? 21 : 17.5,
             fontWeight: 700,
             letterSpacing: '0.06em',
@@ -42,7 +42,7 @@ export default function BrandLogo({ size = 'md' }: { size?: 'md' | 'lg' }) {
         </span>
         <span
           style={{
-            color: 'rgba(216, 226, 220, 0.68)',
+            color: 'rgba(196, 181, 253, 0.68)',
             fontSize: size === 'lg' ? 11 : 9.5,
             fontWeight: 500,
             letterSpacing: '0.16em',

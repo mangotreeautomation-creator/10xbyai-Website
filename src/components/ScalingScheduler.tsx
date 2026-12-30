@@ -40,19 +40,19 @@ export default function ScalingScheduler() {
 
   if (step === 'done') {
     return (
-      <div style={{ background: '#ffffff', border: '1px solid #e6e3da', borderRadius: 20, padding: '48px 32px', textAlign: 'center', boxShadow: '0 12px 36px rgba(14,26,21,0.06)' }}>
-        <div style={{ width: 52, height: 52, borderRadius: 999, background: '#1e3a2f', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, fontWeight: 700, marginBottom: 16 }}>
+      <div style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 20, padding: '48px 32px', textAlign: 'center', boxShadow: '0 12px 36px rgba(15,14,42,0.06)' }}>
+        <div style={{ width: 52, height: 52, borderRadius: 999, background: '#4f46e5', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, fontWeight: 700, marginBottom: 16 }}>
           ✓
         </div>
-        <h3 style={{ fontSize: 22, fontWeight: 700, letterSpacing: '-0.02em', color: '#152720', marginBottom: 8 }}>
+        <h3 style={{ fontSize: 22, fontWeight: 700, letterSpacing: '-0.02em', color: '#16133a', marginBottom: 8 }}>
           You&apos;re Booked, {firstName}.
         </h3>
-        <p style={{ fontSize: 14.5, color: '#4e5652', lineHeight: 1.6, marginBottom: 20 }}>
+        <p style={{ fontSize: 14.5, color: '#4b5563', lineHeight: 1.6, marginBottom: 20 }}>
           Scheduled for{' '}
-          <strong style={{ color: '#152720' }}>
+          <strong style={{ color: '#16133a' }}>
             {selectedDay} {monthLabel} at {selectedSlot}
           </strong>
-          . Confirmation sent to <strong style={{ color: '#152720' }}>{phone}</strong>.
+          . Confirmation sent to <strong style={{ color: '#16133a' }}>{phone}</strong>.
         </p>
         <button type="button" className="btn-outline" onClick={() => { setStep('form'); setSelectedDay(null); setSelectedSlot(null); }}>
           Book Another Time
@@ -62,13 +62,13 @@ export default function ScalingScheduler() {
   }
 
   return (
-    <div id="sc-form" style={{ scrollMarginTop: 108, width: '100%', minWidth: 0, boxSizing: 'border-box', background: '#ffffff', border: '1px solid #e6e3da', borderRadius: 22, padding: 16, boxShadow: '0 16px 44px rgba(14,26,21,0.06)' }}>
+    <div id="sc-form" style={{ scrollMarginTop: 108, width: '100%', minWidth: 0, boxSizing: 'border-box', background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 22, padding: 16, boxShadow: '0 16px 44px rgba(15,14,42,0.06)' }}>
       {/* Top Heading Card (matches acquisition.com #sc-bk exact hierarchy) */}
-      <div style={{ background: '#ffffff', border: '1px solid #eceae2', borderRadius: 14, padding: '20px 24px', marginBottom: 14, boxShadow: '0 6px 20px rgba(14,26,21,0.04)' }}>
-        <h3 style={{ fontSize: 21, fontWeight: 700, letterSpacing: '-0.02em', color: '#152720', marginBottom: 4 }}>
+      <div style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 14, padding: '20px 24px', marginBottom: 14, boxShadow: '0 6px 20px rgba(15,14,42,0.04)' }}>
+        <h3 style={{ fontSize: 21, fontWeight: 700, letterSpacing: '-0.02em', color: '#16133a', marginBottom: 4 }}>
           Pick a time below
         </h3>
-        <p style={{ fontSize: 14, color: '#525b56', margin: 0, lineHeight: 1.5 }}>
+        <p style={{ fontSize: 14, color: '#4b5563', margin: 0, lineHeight: 1.5 }}>
           Choose a slot for a short call with our team to see if you&apos;re a fit and confirm your seat.
         </p>
       </div>
@@ -76,26 +76,26 @@ export default function ScalingScheduler() {
       {/* Embedded Form + Calendar Card */}
       <div className="scheduler-inner-card" style={{ border: '1px solid #e6e8ec', borderRadius: 14, padding: '20px 18px 24px', background: '#ffffff', minWidth: 0, maxWidth: '100%', boxSizing: 'border-box' }}>
         <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22, paddingBottom: 14, marginBottom: 18, borderBottom: '1px solid #eff0f2', fontSize: 12.5, fontWeight: 500 }}>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: step === 'form' ? '#152720' : '#8b928e', fontWeight: step === 'form' ? 600 : 500 }}>
-            <span style={{ width: 7, height: 7, borderRadius: 99, background: step === 'form' ? '#1e3a2f' : '#d1d5d2' }} />
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: step === 'form' ? '#16133a' : '#8b928e', fontWeight: step === 'form' ? 600 : 500 }}>
+            <span style={{ width: 7, height: 7, borderRadius: 99, background: step === 'form' ? '#4f46e5' : '#d1d5d2' }} />
             Fill out the form
           </span>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: step === 'calendar' ? '#152720' : '#8b928e', fontWeight: step === 'calendar' ? 600 : 500 }}>
-            <span style={{ width: 7, height: 7, borderRadius: 99, background: step === 'calendar' ? '#1e3a2f' : '#d1d5d2' }} />
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: step === 'calendar' ? '#16133a' : '#8b928e', fontWeight: step === 'calendar' ? 600 : 500 }}>
+            <span style={{ width: 7, height: 7, borderRadius: 99, background: step === 'calendar' ? '#4f46e5' : '#d1d5d2' }} />
             Book your event
           </span>
         </div>
 
-        <h4 style={{ fontSize: 17.5, fontWeight: 600, letterSpacing: '-0.01em', color: '#152720', marginBottom: 4 }}>
+        <h4 style={{ fontSize: 17.5, fontWeight: 600, letterSpacing: '-0.01em', color: '#16133a', marginBottom: 4 }}>
           10XbyAi Business Kundli Session
         </h4>
-        <p style={{ fontSize: 13.5, color: '#525b56', marginBottom: 14 }}>
-          Let&apos;s find what&apos;s slowing your profit and map your 2x–3x AI system.
+        <p style={{ fontSize: 13.5, color: '#4b5563', marginBottom: 14 }}>
+          Let&apos;s find what&apos;s slowing your profit and map your 2x–10x AI system.
         </p>
 
         {step === 'form' && (
           <form onSubmit={(e) => { e.preventDefault(); setStep('calendar'); }} style={{ display: 'grid', gap: 10, marginBottom: 16 }}>
-            <div style={{ fontSize: 13, color: '#525b56' }}>
+            <div style={{ fontSize: 13, color: '#4b5563' }}>
               Book a call below to see if you are a fit.
             </div>
 
@@ -115,7 +115,7 @@ export default function ScalingScheduler() {
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+91"
-                style={{ border: 'none', outline: 'none', width: '100%', padding: '0 14px', fontSize: 14.5, fontFamily: 'inherit', color: '#152720' }}
+                style={{ border: 'none', outline: 'none', width: '100%', padding: '0 14px', fontSize: 14.5, fontFamily: 'inherit', color: '#16133a' }}
               />
             </div>
 
@@ -125,14 +125,14 @@ export default function ScalingScheduler() {
                 value={firstName}
                 onChange={(e) => setFirstName(e.target.value)}
                 placeholder="First name *"
-                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
+                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#16133a', outline: 'none' }}
               />
               <input
                 required
                 value={lastName}
                 onChange={(e) => setLastName(e.target.value)}
                 placeholder="Last name *"
-                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#152720', outline: 'none' }}
+                style={{ width: '100%', minWidth: 0, boxSizing: 'border-box', border: '1px solid #d1d5db', borderRadius: 8, padding: '0 12px', height: 42, fontSize: 13.5, fontFamily: 'inherit', color: '#16133a', outline: 'none' }}
               />
             </div>
 
@@ -144,7 +144,7 @@ export default function ScalingScheduler() {
                 borderRadius: 8,
                 height: 44,
                 marginTop: 2,
-                background: '#1e3a2f',
+                background: '#4f46e5',
                 color: '#ffffff',
                 fontSize: 14,
                 fontWeight: 600,
@@ -165,7 +165,7 @@ export default function ScalingScheduler() {
         {/* Calendar Grid */}
         <div style={{ position: 'relative', paddingTop: 14, borderTop: '1px solid #eff0f2' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-            <span style={{ fontSize: 14.5, fontWeight: 600, color: step === 'form' ? '#9ca3af' : '#152720' }}>{monthLabel}</span>
+            <span style={{ fontSize: 14.5, fontWeight: 600, color: step === 'form' ? '#9ca3af' : '#16133a' }}>{monthLabel}</span>
             <div style={{ display: 'flex', gap: 6, color: '#9ca3af', fontSize: 14 }}>
               <span style={{ border: '1px solid #e5e7eb', borderRadius: 6, padding: '1px 8px' }}>‹</span>
               <span style={{ border: '1px solid #e5e7eb', borderRadius: 6, padding: '1px 8px' }}>›</span>
@@ -194,9 +194,9 @@ export default function ScalingScheduler() {
                     minWidth: 0,
                     padding: 0,
                     borderRadius: 8,
-                    border: active ? '1.5px solid #1e3a2f' : '1px solid transparent',
-                    background: active ? '#1e3a2f' : disabled ? 'transparent' : 'rgba(30, 58, 47, 0.08)',
-                    color: active ? '#fff' : disabled ? '#cbd0cd' : '#1e3a2f',
+                    border: active ? '1.5px solid #4f46e5' : '1px solid transparent',
+                    background: active ? '#4f46e5' : disabled ? 'transparent' : 'rgba(79, 70, 229, 0.08)',
+                    color: active ? '#fff' : disabled ? '#cbd0cd' : '#4f46e5',
                     fontWeight: active ? 700 : 500,
                     fontSize: 13,
                     cursor: disabled ? 'default' : 'pointer',
@@ -211,7 +211,7 @@ export default function ScalingScheduler() {
 
           {step === 'form' && (
             <div style={{ position: 'absolute', inset: '42px 0 0', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <div style={{ background: '#ffffff', border: '1px solid #e5e7eb', borderRadius: 10, padding: '12px 18px', fontSize: 13, fontWeight: 500, color: '#152720', boxShadow: '0 10px 28px rgba(0,0,0,0.08)', textAlign: 'center', lineHeight: 1.4 }}>
+              <div style={{ background: '#ffffff', border: '1px solid #e5e7eb', borderRadius: 10, padding: '12px 18px', fontSize: 13, fontWeight: 500, color: '#16133a', boxShadow: '0 10px 28px rgba(0,0,0,0.08)', textAlign: 'center', lineHeight: 1.4 }}>
                 Please fill out the form before
                 <br />
                 choosing your time slot.
@@ -222,7 +222,7 @@ export default function ScalingScheduler() {
 
         {step === 'calendar' && selectedDay && (
           <div style={{ marginTop: 16, paddingTop: 16, borderTop: '1px solid #eff0f2' }}>
-            <div style={{ fontSize: 13, fontWeight: 600, color: '#152720', marginBottom: 10 }}>
+            <div style={{ fontSize: 13, fontWeight: 600, color: '#16133a', marginBottom: 10 }}>
               Select a time on {selectedDay} {monthLabel}:
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 8 }}>
@@ -236,9 +236,9 @@ export default function ScalingScheduler() {
                     style={{
                       padding: '10px 6px',
                       borderRadius: 8,
-                      border: picked ? '1.5px solid #1e3a2f' : '1px solid #d1d5db',
-                      background: picked ? '#1e3a2f' : '#ffffff',
-                      color: picked ? '#fff' : '#152720',
+                      border: picked ? '1.5px solid #4f46e5' : '1px solid #d1d5db',
+                      background: picked ? '#4f46e5' : '#ffffff',
+                      color: picked ? '#fff' : '#16133a',
                       fontSize: 12.5,
                       fontWeight: 600,
                       cursor: 'pointer',
@@ -251,7 +251,7 @@ export default function ScalingScheduler() {
               })}
             </div>
             {selectedSlot && (
-              <button type="button" onClick={() => setStep('done')} style={{ width: '100%', border: 'none', borderRadius: 8, height: 44, marginTop: 14, background: '#1e3a2f', color: '#fff', fontSize: 14, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>
+              <button type="button" onClick={() => setStep('done')} style={{ width: '100%', border: 'none', borderRadius: 8, height: 44, marginTop: 14, background: '#4f46e5', color: '#fff', fontSize: 14, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>
                 Confirm {selectedDay} {monthLabel} • {selectedSlot} →
               </button>
             )}

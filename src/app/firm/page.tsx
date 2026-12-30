@@ -28,7 +28,7 @@ export default function FirmPage() {
           <div className="grid-3">
             {imgs.map((im) => (
               <div key={im.src} className="card" style={{ padding: 18 }}>
-                <div className="card-img-wrap" style={{ aspectRatio: '1 / 1', background: '#f7f5ef' }}>
+                <div className="card-img-wrap" style={{ aspectRatio: '1 / 1', background: '#ede9fe' }}>
                   <img src={im.src} alt={im.alt || 'Team Member'} style={{ objectFit: 'cover', objectPosition: 'top center' }} />
                 </div>
                 {im.alt && <h3 style={{ textAlign: 'center', fontSize: 16 }}>{im.alt}</h3>}

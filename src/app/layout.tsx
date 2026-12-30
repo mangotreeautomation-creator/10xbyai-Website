@@ -12,14 +12,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: '10XbyAi | Business Kundli & AI Systems to 2x–3x Your Growth',
-  description: 'We decode every profit leak with a Business Kundli — then build your custom AI system to 2x–3x revenue and profit.',
+  title: '10XbyAi | Business Kundli & AI Systems to 2x–10x Your Growth',
+  description: 'We decode every profit leak with a Business Kundli — then build your custom AI system to 2x–10x revenue and profit.',
   icons: { icon: '/favicon.ico' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={inter.variable} suppressHydrationWarning>
       <body>
         <ScrollReveal />
         <Navbar />

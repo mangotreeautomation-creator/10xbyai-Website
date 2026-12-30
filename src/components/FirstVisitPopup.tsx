@@ -52,7 +52,7 @@ export default function FirstVisitPopup() {
           <h2 style={{ fontSize: 'clamp(24px, 3vw, 34px)', fontWeight: 800, lineHeight: 1.12, marginBottom: 10 }}>
             1:1 Business Kundali Session
           </h2>
-          <p style={{ color: '#d8e2dc', fontSize: 15, fontWeight: 600 }}>
+          <p style={{ color: '#ddd6fe', fontSize: 15, fontWeight: 600 }}>
             Capture → Qualify → Automate → SCALE.
           </p>
           <ul className="popup-list">

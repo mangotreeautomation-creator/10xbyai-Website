@@ -82,7 +82,7 @@ export default function OffersWorkshopPage() {
       <section className="page-hero" style={{ paddingTop: 48, paddingBottom: 64 }}>
         <div className="container">
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: 'rgba(255,255,255,0.1)', border: '1px solid rgba(255,255,255,0.22)', borderRadius: 999, padding: '6px 14px', fontSize: 11.5, fontWeight: 800, letterSpacing: '0.07em', color: '#ffffff', marginBottom: 18 }}>
-            <span style={{ width: 7, height: 7, borderRadius: 99, background: '#ef4444' }} />
+            <span style={{ width: 7, height: 7, borderRadius: 99, background: '#7c3aed' }} />
             LIVE · IN-PERSON WORKSHOP · 100 / 100 SEATS CLAIMED
           </div>
 
@@ -139,12 +139,12 @@ export default function OffersWorkshopPage() {
 
           <div className="grid-3" style={{ gap: 18 }}>
             {GOOGLE_REVIEWS.map((rev) => (
-              <div key={rev.name} style={{ background: '#f7f5ef', border: '1px solid #e2decf', borderRadius: 16, padding: '24px 22px', display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <div style={{ color: '#1e3a2f', fontSize: 15, letterSpacing: '0.06em' }}>★★★★★</div>
-                <p style={{ fontSize: 14.5, color: '#1a1918', lineHeight: 1.6, margin: 0, flex: 1 }}>{rev.quote}</p>
+              <div key={rev.name} style={{ background: '#ede9fe', border: '1px solid #ddd6fe', borderRadius: 16, padding: '24px 22px', display: 'flex', flexDirection: 'column', gap: 12 }}>
+                <div style={{ color: '#4f46e5', fontSize: 15, letterSpacing: '0.06em' }}>★★★★★</div>
+                <p style={{ fontSize: 14.5, color: '#16133a', lineHeight: 1.6, margin: 0, flex: 1 }}>{rev.quote}</p>
                 <div>
-                  <div style={{ fontSize: 14, fontWeight: 700, color: '#152720' }}>{rev.name}</div>
-                  <div style={{ fontSize: 12.5, color: '#525b56' }}>{rev.meta}</div>
+                  <div style={{ fontSize: 14, fontWeight: 700, color: '#16133a' }}>{rev.name}</div>
+                  <div style={{ fontSize: 12.5, color: '#4b5563' }}>{rev.meta}</div>
                 </div>
               </div>
             ))}
@@ -160,23 +160,23 @@ export default function OffersWorkshopPage() {
               <img
                 src="/images/offers/offers-book-2.webp"
                 alt="10XbyAi Offers Playbook"
-                style={{ width: '100%', maxWidth: 460, margin: '0 auto', borderRadius: 18, boxShadow: '0 22px 54px rgba(14,26,21,0.16)' }}
+                style={{ width: '100%', maxWidth: 460, margin: '0 auto', borderRadius: 18, boxShadow: '0 22px 54px rgba(15,14,42,0.16)' }}
               />
             </div>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 20 }}>
                 Right now, you might be selling a commodity.
               </h2>
-              <p style={{ fontSize: 16, color: '#1a1918', lineHeight: 1.7, marginBottom: 14 }}>
+              <p style={{ fontSize: 16, color: '#16133a', lineHeight: 1.7, marginBottom: 14 }}>
                 When your offer looks like everyone else&apos;s, the only lever left is price.
               </p>
-              <p style={{ fontSize: 16, color: '#4e5652', lineHeight: 1.7, marginBottom: 14 }}>
+              <p style={{ fontSize: 16, color: '#4b5563', lineHeight: 1.7, marginBottom: 14 }}>
                 So you discount to win. You compete in a race to the bottom. And growth gets harder the whole way down.
               </p>
-              <p style={{ fontSize: 16, color: '#152720', fontWeight: 600, lineHeight: 1.7, marginBottom: 14 }}>
+              <p style={{ fontSize: 16, color: '#16133a', fontWeight: 600, lineHeight: 1.7, marginBottom: 14 }}>
                 A Grand Slam Offer breaks you out of that. It&apos;s an offer so different, and so good, that comparing you to anyone else stops making sense.
               </p>
-              <p style={{ fontSize: 16, color: '#4e5652', lineHeight: 1.7, marginBottom: 26 }}>
+              <p style={{ fontSize: 16, color: '#4b5563', lineHeight: 1.7, marginBottom: 26 }}>
                 That&apos;s when leads get cheaper, yeses come faster, and you can finally charge what it&apos;s worth.
               </p>
               <a href="#waitlist" className="btn-forest" style={{ padding: '16px 40px', fontSize: 15 }}>
@@ -195,10 +195,10 @@ export default function OffersWorkshopPage() {
           </h2>
           <div className="grid-3" style={{ gap: 22, marginBottom: 34 }}>
             {WORKSHOP_BENEFITS.map((b) => (
-              <div key={b.num} style={{ background: '#f7f5ef', border: '1px solid #e2decf', borderRadius: 18, padding: '30px 26px', boxShadow: '0 8px 22px rgba(14,26,21,0.04)' }}>
-                <div style={{ fontSize: 13, fontWeight: 800, color: '#1e3a2f', marginBottom: 8 }}>{b.num}</div>
-                <h3 style={{ fontSize: 21, fontWeight: 800, color: '#152720', marginBottom: 12 }}>{b.title}</h3>
-                <p style={{ fontSize: 15, color: '#4e5652', lineHeight: 1.6, margin: 0 }}>{b.desc}</p>
+              <div key={b.num} style={{ background: '#ede9fe', border: '1px solid #ddd6fe', borderRadius: 18, padding: '30px 26px', boxShadow: '0 8px 22px rgba(15,14,42,0.04)' }}>
+                <div style={{ fontSize: 13, fontWeight: 800, color: '#4f46e5', marginBottom: 8 }}>{b.num}</div>
+                <h3 style={{ fontSize: 21, fontWeight: 800, color: '#16133a', marginBottom: 12 }}>{b.title}</h3>
+                <p style={{ fontSize: 15, color: '#4b5563', lineHeight: 1.6, margin: 0 }}>{b.desc}</p>
               </div>
             ))}
           </div>

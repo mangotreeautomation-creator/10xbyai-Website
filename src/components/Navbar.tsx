@@ -42,8 +42,11 @@ export default function Navbar() {
       <div className="site-topbar">
         <Link href="/business-kundali" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
-          <span>
-            <strong>Decode Your Business Kundli:</strong> Spot every hidden profit leak &amp; 1x to 10x with AI →
+          <span className="topbar-text-desktop">
+            <strong>Get Your Business Kundli at ₹999</strong> — Spot profit leaks &amp; scale 1x to 10x with AI →
+          </span>
+          <span className="topbar-text-mobile">
+            <strong>Business Kundli @ ₹999</strong> · 1x to 10x →
           </span>
         </Link>
       </div>
@@ -133,19 +136,19 @@ export default function Navbar() {
           {NAV_ITEMS.map((item) =>
             item.children ? (
               <div key={item.label} style={{ borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: 14 }}>
-                <div style={{ color: '#a2b3aa', fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 8 }}>
+                <div style={{ color: '#9ca3af', fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: 8 }}>
                   {item.label}
                 </div>
                 <div style={{ display: 'grid', gap: 8 }}>
                   {item.children.map((child) => (
-                    <Link key={child.label} href={child.href} onClick={closeAll} style={{ color: '#f7f5ef', fontSize: 15.5, fontWeight: 500 }}>
+                    <Link key={child.label} href={child.href} onClick={closeAll} style={{ color: '#ede9fe', fontSize: 15.5, fontWeight: 500 }}>
                       {child.label}
                     </Link>
                   ))}
                 </div>
               </div>
             ) : (
-              <Link key={item.label} href={item.href || '/'} onClick={closeAll} style={{ color: '#f7f5ef', fontSize: 16.5, fontWeight: 600, paddingBottom: 14, borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
+              <Link key={item.label} href={item.href || '/'} onClick={closeAll} style={{ color: '#ede9fe', fontSize: 16.5, fontWeight: 600, paddingBottom: 14, borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
                 {item.label}
               </Link>
             )

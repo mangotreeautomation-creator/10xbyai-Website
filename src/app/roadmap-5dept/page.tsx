@@ -17,7 +17,7 @@ export default function Roadmap5DeptPage() {
         <div className="container">
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 18 }}>
             {DEPARTMENTS.map((d) => (
-              <div key={d.num} className="card" style={{ borderTop: '4px solid #1e3a2f' }}>
+              <div key={d.num} className="card" style={{ borderTop: '4px solid #4f46e5' }}>
                 <span className="card-tag">{d.num} • {d.tag}</span>
                 <h3>{d.title}</h3>
                 <p>{d.desc}</p>
@@ -25,7 +25,7 @@ export default function Roadmap5DeptPage() {
             ))}
           </div>
 
-          <div style={{ background: '#152720', color: '#fff', borderRadius: 18, padding: '28px 32px', marginTop: 36, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14 }}>
+          <div style={{ background: '#16133a', color: '#fff', borderRadius: 18, padding: '28px 32px', marginTop: 36, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14 }}>
             {['1 • Lead Captured', '2 • AI Qualifies', '3 • Team Executes', '4 • Outcome Logged'].map((step, i) => (
               <div key={step} style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
                 <span style={{ background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.2)', padding: '10px 18px', borderRadius: 999, fontSize: 14, fontWeight: 600 }}>

@@ -37,7 +37,7 @@ export default function BookingForm({ buttonLabel = 'Submit Application →' }: 
             height: 56,
             borderRadius: 999,
             background: '#ffffff',
-            color: '#152720',
+            color: '#16133a',
             display: 'inline-flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -51,11 +51,11 @@ export default function BookingForm({ buttonLabel = 'Submit Application →' }: 
         <h3 style={{ fontSize: 24, fontWeight: 800, marginBottom: 10 }}>
           Thank You, {form.firstName || 'Founder'}!
         </h3>
-        <p style={{ color: '#d8e2dc', fontSize: 15, maxWidth: 420, margin: '0 auto 20px', lineHeight: 1.65 }}>
+        <p style={{ color: '#ddd6fe', fontSize: 15, maxWidth: 420, margin: '0 auto 20px', lineHeight: 1.65 }}>
           Your scaling application has been received. Our team at{' '}
           <strong style={{ color: '#fff' }}>hello@mangotreetechnology.com</strong> will reach out shortly with your next steps.
         </p>
-        <div style={{ fontSize: 12.5, color: '#a2b3aa' }}>
+        <div style={{ fontSize: 12.5, color: '#9ca3af' }}>
           Submitted for: {form.company || 'Your Business'} • {form.revenue || 'Revenue pending'}
         </div>
       </div>
@@ -76,10 +76,10 @@ export default function BookingForm({ buttonLabel = 'Submit Application →' }: 
     >
       {/* Step Progress Bar (Acquisition.com style 2-step flow) */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
-        <span style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#d8e2dc' }}>
+        <span style={{ fontSize: 11.5, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#ddd6fe' }}>
           Step {step} of 2
         </span>
-        <span style={{ fontSize: 12, color: '#a2b3aa' }}>
+        <span style={{ fontSize: 12, color: '#9ca3af' }}>
           {step === 1 ? 'Your Details' : 'Business Profile'}
         </span>
       </div>
@@ -152,7 +152,7 @@ export default function BookingForm({ buttonLabel = 'Submit Application →' }: 
         </>
       )}
 
-      <p style={{ fontSize: 11.5, color: '#a2b3aa', marginTop: 14, lineHeight: 1.5, textAlign: 'center' }}>
+      <p style={{ fontSize: 11.5, color: '#9ca3af', marginTop: 14, lineHeight: 1.5, textAlign: 'center' }}>
         By submitting, you agree to our Privacy Statement and Terms &amp; Conditions.
       </p>
     </form>

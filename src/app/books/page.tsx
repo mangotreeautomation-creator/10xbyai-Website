@@ -29,7 +29,7 @@ export default function BooksPage() {
             {imgs.map((im, i) => (
               <div key={im.src} className="card">
                 <span className="card-tag">Book 0{i + 1}</span>
-                <div className="card-img-wrap" style={{ background: '#f7f5ef', aspectRatio: '4 / 3' }}>
+                <div className="card-img-wrap" style={{ background: '#ede9fe', aspectRatio: '4 / 3' }}>
                   <img src={im.src} alt={im.alt || `Book ${i + 1}`} style={{ objectFit: 'contain', padding: 14 }} />
                 </div>
                 <h3>{headings[i]?.text || im.alt || `Book ${i + 1}`}</h3>

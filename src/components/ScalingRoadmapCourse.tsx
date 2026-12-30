@@ -37,13 +37,13 @@ export default function ScalingRoadmapCourse({
       {/* Top Forest Green Banner */}
       <section className="page-hero" style={{ paddingTop: 34, paddingBottom: 42 }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: '0.08em', color: '#d8e2dc', marginBottom: 10, textTransform: 'uppercase' }}>
+          <div style={{ fontSize: 11.5, fontWeight: 800, letterSpacing: '0.08em', color: '#ddd6fe', marginBottom: 10, textTransform: 'uppercase' }}>
             {lesson.eyebrow}
           </div>
           <h1 style={{ fontSize: 'clamp(28px, 4.2vw, 52px)', fontWeight: 800, color: '#ffffff', lineHeight: 1.08, letterSpacing: '-0.025em', maxWidth: 1040, margin: '0 auto 12px' }}>
             {lesson.headline}
           </h1>
-          <p style={{ fontSize: 16, color: '#d8e2dc', maxWidth: 740, margin: '0 auto', lineHeight: 1.55 }}>
+          <p style={{ fontSize: 16, color: '#ddd6fe', maxWidth: 740, margin: '0 auto', lineHeight: 1.55 }}>
             {lesson.sub}
           </p>
         </div>
@@ -55,7 +55,7 @@ export default function ScalingRoadmapCourse({
           <div className="roadmap-3col">
             {/* LEFT SIDEBAR: All 13 Clickable Lessons */}
             <aside className="roadmap-sidebar">
-              <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.08em', color: '#1e3a2f', marginBottom: 12, padding: '0 6px' }}>
+              <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.08em', color: '#4f46e5', marginBottom: 12, padding: '0 6px' }}>
                 {courseTitle}
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
@@ -74,9 +74,9 @@ export default function ScalingRoadmapCourse({
                         textAlign: 'left',
                         padding: '9px 10px',
                         borderRadius: 10,
-                        border: active ? '1px solid #1e3a2f' : '1px solid transparent',
-                        background: active ? 'rgba(30,58,47,0.1)' : 'transparent',
-                        color: active ? '#152720' : '#4e5652',
+                        border: active ? '1px solid #4f46e5' : '1px solid transparent',
+                        background: active ? 'rgba(79,70,229,0.1)' : 'transparent',
+                        color: active ? '#16133a' : '#4b5563',
                         fontWeight: active ? 700 : 500,
                         fontSize: 14,
                         cursor: 'pointer',
@@ -95,8 +95,8 @@ export default function ScalingRoadmapCourse({
                           justifyContent: 'center',
                           fontSize: 11.5,
                           fontWeight: 800,
-                          background: active ? '#1e3a2f' : '#edebe4',
-                          color: active ? '#ffffff' : '#152720',
+                          background: active ? '#4f46e5' : '#f5f3ff',
+                          color: active ? '#ffffff' : '#16133a',
                         }}
                       >
                         {item.badge}
@@ -127,9 +127,9 @@ export default function ScalingRoadmapCourse({
                   aspectRatio: '16 / 9',
                   borderRadius: 18,
                   overflow: 'hidden',
-                  background: '#0e1a15',
-                  border: '1px solid rgba(21,39,32,0.18)',
-                  boxShadow: '0 20px 48px rgba(14,26,21,0.14)',
+                  background: '#0c0a20',
+                  border: '1px solid rgba(15,14,42,0.18)',
+                  boxShadow: '0 20px 48px rgba(15,14,42,0.14)',
                 }}
               >
                 <iframe
@@ -144,8 +144,8 @@ export default function ScalingRoadmapCourse({
 
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, marginTop: 18 }}>
                 <div>
-                  <div style={{ fontSize: 12, color: '#525b56', marginBottom: 2 }}>Free lesson from 10XbyAi</div>
-                  <h2 style={{ fontSize: 24, fontWeight: 800, color: '#152720', margin: 0 }}>{lesson.label}</h2>
+                  <div style={{ fontSize: 12, color: '#4b5563', marginBottom: 2 }}>Free lesson from 10XbyAi</div>
+                  <h2 style={{ fontSize: 24, fontWeight: 800, color: '#16133a', margin: 0 }}>{lesson.label}</h2>
                 </div>
                 <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
                   {prevLesson && (
@@ -179,28 +179,28 @@ export default function ScalingRoadmapCourse({
                 Get My Personalized 10XbyAi Roadmap →
               </Link>
 
-              <div style={{ background: '#ffffff', border: '1px solid #e2decf', borderRadius: 16, padding: '22px 24px', marginTop: 18 }}>
-                <h3 style={{ fontSize: 17, fontWeight: 800, color: '#152720', marginBottom: 8 }}>About this lesson</h3>
-                <p style={{ fontSize: 15, color: '#4e5652', lineHeight: 1.65, margin: 0 }}>{lesson.sub}</p>
+              <div style={{ background: '#ffffff', border: '1px solid #ddd6fe', borderRadius: 16, padding: '22px 24px', marginTop: 18 }}>
+                <h3 style={{ fontSize: 17, fontWeight: 800, color: '#16133a', marginBottom: 8 }}>About this lesson</h3>
+                <p style={{ fontSize: 15, color: '#4b5563', lineHeight: 1.65, margin: 0 }}>{lesson.sub}</p>
               </div>
             </div>
 
             {/* RIGHT SIDEBAR: Sticky Full Lead Form */}
             <aside className="roadmap-form-card">
               <div style={{ textAlign: 'center', marginBottom: 16 }}>
-                <div style={{ fontSize: 10.5, fontWeight: 800, letterSpacing: '0.08em', color: '#1e3a2f', marginBottom: 6 }}>
+                <div style={{ fontSize: 10.5, fontWeight: 800, letterSpacing: '0.08em', color: '#4f46e5', marginBottom: 6 }}>
                   {lesson.slug === 'free-bonus' ? 'FREE BONUS APPLICATION' : 'BUSINESS OWNERS'}
                 </div>
-                <h3 style={{ fontSize: 17.5, fontWeight: 800, color: '#152720', lineHeight: 1.3, margin: 0 }}>
+                <h3 style={{ fontSize: 17.5, fontWeight: 800, color: '#16133a', lineHeight: 1.3, margin: 0 }}>
                   Tell Us Your Story and Get a Chance to Come out to 10XbyAi HQ
                 </h3>
               </div>
 
               {submitted ? (
                 <div style={{ textAlign: 'center', padding: '28px 12px' }}>
-                  <div style={{ width: 46, height: 46, borderRadius: 999, background: '#1e3a2f', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 22, fontWeight: 700, marginBottom: 12 }}>✓</div>
-                  <div style={{ fontSize: 17, fontWeight: 700, color: '#152720', marginBottom: 6 }}>Request Received, {firstName}.</div>
-                  <div style={{ fontSize: 13.5, color: '#525b56' }}>Our team will reach out shortly to confirm your workshop options.</div>
+                  <div style={{ width: 46, height: 46, borderRadius: 999, background: '#4f46e5', color: '#fff', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 22, fontWeight: 700, marginBottom: 12 }}>✓</div>
+                  <div style={{ fontSize: 17, fontWeight: 700, color: '#16133a', marginBottom: 6 }}>Request Received, {firstName}.</div>
+                  <div style={{ fontSize: 13.5, color: '#4b5563' }}>Our team will reach out shortly to confirm your workshop options.</div>
                 </div>
               ) : (
                 <form onSubmit={(e) => { e.preventDefault(); setSubmitted(true); }} style={{ display: 'grid', gap: 11 }}>
@@ -222,7 +222,7 @@ export default function ScalingRoadmapCourse({
                   <div>
                     <label style={labelStyle}>Phone number*</label>
                     <div style={{ display: 'flex', alignItems: 'center', border: '1px solid #d1d5db', borderRadius: 8, height: 42, overflow: 'hidden', background: '#fff' }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '0 9px', borderRight: '1px solid #e5e7eb', height: '100%', background: '#fafafa', flexShrink: 0, fontSize: 11.5, fontWeight: 600, color: '#152720' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '0 9px', borderRight: '1px solid #e5e7eb', height: '100%', background: '#fafafa', flexShrink: 0, fontSize: 11.5, fontWeight: 600, color: '#16133a' }}>
                         <svg width="18" height="12" viewBox="0 0 24 16" aria-label="India" style={{ borderRadius: 2, boxShadow: '0 0 0 0.5px rgba(0,0,0,0.18)', display: 'block' }}>
                           <rect width="24" height="5.33" y="0" fill="#FF9933" />
                           <rect width="24" height="5.34" y="5.33" fill="#FFFFFF" />
@@ -232,7 +232,7 @@ export default function ScalingRoadmapCourse({
                         </svg>
                         <span>India</span>
                       </div>
-                      <input required defaultValue="+91 " placeholder="+91" style={{ border: 'none', outline: 'none', width: '100%', minWidth: 0, padding: '0 10px', fontSize: 13.5, fontFamily: 'inherit', color: '#152720' }} />
+                      <input required defaultValue="+91 " placeholder="+91" style={{ border: 'none', outline: 'none', width: '100%', minWidth: 0, padding: '0 10px', fontSize: 13.5, fontFamily: 'inherit', color: '#16133a' }} />
                     </div>
                   </div>
 
@@ -278,8 +278,8 @@ export default function ScalingRoadmapCourse({
 
                   <p style={{ fontSize: 10, color: '#6b7280', lineHeight: 1.48, margin: '2px 0 0' }}>
                     By providing your information today, you are giving consent for us or our partners to contact you by mail, phone, text, or email using automated telephone dialing systems to the data provided, even if the phone number is present on a state or national Do Not Call list. You further consent to receiving AI-generated autodialed and/or artificial or prerecorded voice calls or texts. We do not sell your personal information to other companies, and you can withdraw consent at any time. Consent is not a condition of any purchase. By submitting this form, you agree to our{' '}
-                    <Link href="/privacy-policy" style={{ color: '#1e3a2f', fontWeight: 600 }}>Privacy Policy</Link> and{' '}
-                    <Link href="/terms" style={{ color: '#1e3a2f', fontWeight: 600 }}>Terms of Service</Link>.
+                    <Link href="/privacy-policy" style={{ color: '#4f46e5', fontWeight: 600 }}>Privacy Policy</Link> and{' '}
+                    <Link href="/terms" style={{ color: '#4f46e5', fontWeight: 600 }}>Terms of Service</Link>.
                   </p>
                 </form>
               )}
@@ -295,7 +295,7 @@ const labelStyle: React.CSSProperties = {
   display: 'block',
   fontSize: 12,
   fontWeight: 600,
-  color: '#152720',
+  color: '#16133a',
   marginBottom: 4,
   lineHeight: 1.3,
 };
@@ -310,7 +310,7 @@ const fieldStyle: React.CSSProperties = {
   padding: '0 12px',
   fontSize: 13.5,
   fontFamily: 'inherit',
-  color: '#152720',
+  color: '#16133a',
   background: '#ffffff',
   outline: 'none',
 };

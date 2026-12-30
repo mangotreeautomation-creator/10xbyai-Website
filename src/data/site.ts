@@ -60,7 +60,7 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const STATS = [
   { value: '₹10L+', label: 'Avg Monthly Profit Leak Solved' },
-  { value: '<3s', label: 'Avg AI Automation Response' },
+  { value: '<3s', label: 'Avg AI Business Automation Response' },
   { value: '32+', label: 'Ready AI Use Cases' },
   { value: '0', label: 'Tech Team Required' },
   { value: '3 Days', label: 'Business AI System Live' },
@@ -179,7 +179,7 @@ export const FUNNEL_TIERS = [
   { level: 'Level 1 • Live Webinar', name: 'B2B AI 10XbyAi Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
   { level: 'Level 2 • Most Popular', name: '1:1 Business Audit Session', price: 'Free Audit', note: 'book slot', desc: '45-min founder audit, Qualification Blueprint, 5-Dept AI Roadmap, and ready Call & WhatsApp scripts.', cta: 'Book Your Slot →', href: '/apply', featured: true },
   { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AI Call, WhatsApp AI Messages, Daily Task Tracker, AI Lead Management & Human + AI CRM.', cta: 'Explore Suite', href: '/products', featured: false },
-  { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
+  { level: 'Level 4 • Enterprise', name: 'Custom AI Business Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
 ];
 
 export const FOOTER_COLS = [

@@ -14,7 +14,7 @@ export default function HeroMultiplier() {
       setPhase('idle');
       setVal(0);
 
-      // 1. x swoops underneath and slams DOWN onto the head of the number (hit 1)
+      // 1. x swoops underneath from 1x and slams DOWN onto the head of the number (hit 1)
       timers.push(window.setTimeout(() => setPhase('arc1'), 450));
 
       // 2. Bounces up-left briefly to wind up
@@ -57,12 +57,9 @@ export default function HeroMultiplier() {
       {/* Subtle arrow separator */}
       <span className="kx-arrow" aria-hidden="true">→</span>
 
-      {/* Open box-free Target Number + Overhead Curved Flying x */}
+      {/* Open box-free Target Number + Overhead Curved Flying x from 1x */}
       <span className={`kx-target ${phase === 'arc1' ? 'kx-squash1' : ''} ${phase === 'arc2' ? 'kx-squash2' : ''} ${phase === 'docked' ? 'kx-ready' : ''}`}>
-        {/* The flying x that arcs underneath & slams onto the top of the number */}
         <span className={`kx-fly kx-fly-${phase}`} aria-hidden="true">x</span>
-
-        {/* Crisp burst spark at the top of the number on impact */}
         {(phase === 'arc1' || phase === 'arc2') && <span className="kx-burst" aria-hidden="true" />}
 
         <span className="kx-num">{val}</span>
