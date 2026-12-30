@@ -68,10 +68,18 @@ export const STATS = [
 
 export const HOME_PRODUCTS = [
   {
-    tag: 'Voice AI • WhatsApp',
-    title: 'AI Calls & WhatsApp AI',
-    desc: 'Answers inbound calls & WhatsApp chats 24/7 in 32+ Indian languages with <10s response.',
+    tag: 'Voice AI',
+    title: 'AI Call',
+    desc: 'Answers inbound enquiries & runs AI qualification calls 24/7 in 32+ Indian languages with <10s response.',
     img: '/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp',
+    primary: { label: 'View Details', href: '/products' },
+    secondary: { label: 'Book Demo', href: '/apply' },
+  },
+  {
+    tag: 'WhatsApp AI',
+    title: 'WhatsApp AI',
+    desc: 'Instant WhatsApp replies, automated follow-ups, failed-payment recovery & daily founder summaries.',
+    img: '/images/pages/home/roadmap-stage.webp',
     primary: { label: 'View Details', href: '/products' },
     secondary: { label: 'Book Demo', href: '/apply' },
   },
@@ -97,6 +105,7 @@ export const HOME_PRODUCTS = [
     desc: 'AI qualifies and follows up automatically so your reps focus strictly on closing deals.',
     img: '/images/pages/home/scaling-workshop.webp',
     primary: { label: 'Explore CRM System', href: '/products' },
+    secondary: { label: 'Book Demo', href: '/apply' },
   },
 ];
 

@@ -2660,3 +2660,185 @@ img {
   box-shadow: 0 0 6px #a78bfa;
   transition: transform 0.08s ease-out;
 }
+
+/* 3D Coverflow Books Carousel */
+.coverflow-wrap {
+  position: relative;
+  width: 100%;
+  padding: 18px 0 8px;
+}
+.coverflow-stage {
+  position: relative;
+  height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1300px;
+  transform-style: preserve-3d;
+}
+.coverflow-card {
+  position: absolute;
+  width: min(325px, 78vw);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease, box-shadow 0.7s ease, border-color 0.4s ease;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+.coverflow-card .card-img-wrap {
+  background: #ede9fe;
+  height: 175px;
+  aspect-ratio: auto;
+}
+.coverflow-card .card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 6px;
+}
+.coverflow-card.is-center {
+  border-color: rgba(79, 70, 229, 0.45);
+  box-shadow: 0 24px 54px rgba(22, 19, 58, 0.16);
+}
+.coverflow-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+.coverflow-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid #ddd6fe;
+  background: #ffffff;
+  color: var(--forest-dark);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.coverflow-btn:hover {
+  background: var(--forest-dark);
+  color: #ffffff;
+}
+.coverflow-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.coverflow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: #ddd6fe;
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+.coverflow-dot.is-active {
+  width: 24px;
+  background: #4f46e5;
+}
+@media (max-width: 640px) {
+  .coverflow-stage {
+    height: 440px;
+  }
+  .coverflow-card {
+    width: 265px;
+  }
+}
+
+/* 3D Coverflow Books Carousel */
+.coverflow-wrap {
+  position: relative;
+  width: 100%;
+  padding: 18px 0 8px;
+}
+.coverflow-stage {
+  position: relative;
+  height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1300px;
+  transform-style: preserve-3d;
+}
+.coverflow-card {
+  position: absolute;
+  width: min(325px, 78vw);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease, box-shadow 0.7s ease, border-color 0.4s ease;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+.coverflow-card .card-img-wrap {
+  background: #ede9fe;
+  height: 175px;
+  aspect-ratio: auto;
+}
+.coverflow-card .card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 6px;
+}
+.coverflow-card.is-center {
+  border-color: rgba(79, 70, 229, 0.45);
+  box-shadow: 0 24px 54px rgba(22, 19, 58, 0.16);
+}
+.coverflow-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+.coverflow-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid #ddd6fe;
+  background: #ffffff;
+  color: var(--forest-dark);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.coverflow-btn:hover {
+  background: var(--forest-dark);
+  color: #ffffff;
+}
+.coverflow-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.coverflow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: #ddd6fe;
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+.coverflow-dot.is-active {
+  width: 24px;
+  background: #4f46e5;
+}
+@media (max-width: 640px) {
+  .coverflow-stage {
+    height: 440px;
+  }
+  .coverflow-card {
+    width: 265px;
+  }
+}

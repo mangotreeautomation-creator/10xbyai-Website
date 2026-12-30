@@ -4,6 +4,7 @@ import AnimatedStats from '@/components/AnimatedStats';
 import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
 import HeroMultiplier from '@/components/HeroMultiplier';
 import HeroRobot from '@/components/HeroRobot';
+import BooksCoverflow from '@/components/BooksCoverflow';
 import MoneyLeakCalculator from '@/components/MoneyLeakCalculator';
 import { BRAND, HOME_FAQS } from '@/data/site';
 
@@ -65,8 +66,22 @@ export default function HomePage() {
       {/* Neural Hub Connected AI Business System (Curved SVG + Live Traveling Pulses) */}
       <ConnectedSystemDiagram />
 
+      {/* Five Plug-and-Play AI Engines Coverflow */}
+      <section className="section section-white" style={{ overflow: 'hidden' }}>
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">AI Business Automation</span>
+            <h2 className="section-title">Five Plug-and-Play AI Engines</h2>
+            <p className="section-sub">
+              Engineered by Mango Tree Technology LLP to scale MSME &amp; mid-size companies without chaos.
+            </p>
+          </div>
+          <BooksCoverflow />
+        </div>
+      </section>
+
       {/* Money Leak Calculator */}
-      <section className="section section-white">
+      <section className="section section-cream">
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">10XbyAi • Profit Leak Audit</span>
@@ -77,7 +92,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQs */}
-      <section className="section section-cream">
+      <section className="section section-white">
         <div className="container">
           <div className="section-head">
             <h2 className="section-title">FAQs</h2>
@@ -87,7 +102,7 @@ export default function HomePage() {
       </section>
 
       {/* About Mango Tree Technology LLP */}
-      <section className="section section-white">
+      <section className="section section-cream">
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">About Mango Tree Technology LLP</span>

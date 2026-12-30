@@ -200,9 +200,9 @@ export default function ConnectedSystemDiagram() {
           <div className="neural-hub">
             <div className="neural-hub-ring">
               <img
-                src="/images/ai10x-logo-dark.png"
+                src="/images/10xbyai-hub-circle.png"
                 alt="10XbyAi"
-                style={{ width: 48, height: 48, objectFit: 'contain', display: 'block' }}
+                style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '999px', display: 'block' }}
               />
             </div>
             <div className="neural-hub-title">10XbyAi</div>
