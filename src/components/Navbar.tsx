@@ -25,6 +25,15 @@ export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Smoothly hide topbar on scroll
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   // Always close any open dropdown on route change
   useEffect(() => {
@@ -39,7 +48,7 @@ export default function Navbar() {
 
   return (
     <>
-      <div className="site-topbar">
+      <div className={`site-topbar ${scrolled ? 'topbar-hidden' : ''}`}>
         <Link href="/business-kundali" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
           <span className="topbar-text-desktop">
@@ -51,7 +60,7 @@ export default function Navbar() {
         </Link>
       </div>
 
-      <nav className="site-nav" aria-label="Main Navigation">
+      <nav className={`site-nav ${scrolled ? 'nav-at-top' : ''}`} aria-label="Main Navigation">
         <div className="container nav-inner">
           <Link href="/" className="nav-logo" onClick={closeAll}>
             <BrandLogo size="md" />

@@ -3,6 +3,7 @@ import FaqAccordion from '@/components/FaqAccordion';
 import AnimatedStats from '@/components/AnimatedStats';
 import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
 import HeroMultiplier from '@/components/HeroMultiplier';
+import HeroRobot from '@/components/HeroRobot';
 import MoneyLeakCalculator from '@/components/MoneyLeakCalculator';
 import { BRAND, HOME_FAQS } from '@/data/site';
 
@@ -37,7 +38,7 @@ export default function HomePage() {
                 </span>
               </span>
             </h1>
-            <Link href="/workshop-4b#sc-form" className="btn-forest hero-cta-desktop" style={{ padding: '16px 40px', fontSize: 15 }}>
+            <Link href="/workshop-4b#sc-form" className="btn-forest hero-cta-desktop" style={{ padding: '16px 40px', fontSize: 15, marginTop: 14 }}>
               I&apos;M READY TO SCALE
             </Link>
           </div>
@@ -47,7 +48,7 @@ export default function HomePage() {
             <HeroMultiplier />
           </div>
 
-          <img src={BRAND.robotHero} alt="10XbyAi AI Assistant" className="hero-side-img hero-img-robot" />
+          <HeroRobot />
 
           {/* Mobile-only CTA positioned cleanly below Founder & Robot images */}
           <div className="hero-cta-mobile">
@@ -93,7 +94,7 @@ export default function HomePage() {
             <h2 className="section-title">Built for Real MSME Execution</h2>
           </div>
           <div className="about-split">
-            <img src="/images/pages/home/founders.webp" alt="10XbyAi Team" />
+            <img src="/images/10xbyai-circle-logo.jpg" alt="10XbyAi Logo" />
             <div>
               <p>
                 <strong>10XbyAi</strong> is powered by <strong>Mango Tree Technology LLP</strong> — combining 5+ years of full-stack engineering with practical AI Business Automation deployed inside the channels Indian teams already use.

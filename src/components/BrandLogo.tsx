@@ -43,14 +43,15 @@ export default function BrandLogo({ size = 'md' }: { size?: 'md' | 'lg' }) {
         <span
           style={{
             color: 'rgba(196, 181, 253, 0.68)',
-            fontSize: size === 'lg' ? 11 : 9.5,
+            fontSize: size === 'lg' ? 10 : 8.5,
             fontWeight: 500,
-            letterSpacing: '0.16em',
+            letterSpacing: '0.06em',
             textTransform: 'uppercase',
+            whiteSpace: 'nowrap',
             marginTop: 2,
           }}
         >
-          AI Systems
+          AI Business Automation
         </span>
       </span>
     </span>

@@ -11,7 +11,7 @@ interface StatDef {
 
 const ANIMATED_STATS: StatDef[] = [
   { target: 10, prefix: '₹', suffix: 'L+', label: 'Avg Monthly Profit Leak Solved' },
-  { target: 3, prefix: '<', suffix: 's', label: 'Avg AI Business Automation Response', countdownFrom: 12 },
+  { target: 3, prefix: '<', suffix: 's', label: 'Avg AI Response', countdownFrom: 12 },
   { target: 32, suffix: '+', label: 'Ready AI Use Cases' },
   { target: 0, label: 'Tech Team Required' },
   { target: 3, suffix: ' Days', label: 'Business AI System Live' },

@@ -206,10 +206,10 @@ export default function ConnectedSystemDiagram() {
               />
             </div>
             <div className="neural-hub-title">10XbyAi</div>
-            <div className="neural-hub-sub">Business Kundli Routing Engine</div>
+            <div className="neural-hub-sub">AI Business Automation</div>
             <div className="neural-hub-pill">
               <span className="neural-live-dot" />
-              &lt;3s LIVE
+              &lt;3s
             </div>
             <div className="neural-hub-meta">32+ ready AI workflows</div>
           </div>
