@@ -1,20 +1,19 @@
 'use client';
-import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { HOME_PRODUCTS } from '@/data/site';
 
 export default function BooksCoverflow() {
+  const router = useRouter();
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
   const total = HOME_PRODUCTS.length;
 
   useEffect(() => {
-    if (paused) return;
     const timer = window.setInterval(() => {
       setActive((prev) => (prev + 1) % total);
     }, 2800);
     return () => window.clearInterval(timer);
-  }, [paused, total]);
+  }, [total]);
 
   const getOffset = (idx: number) => {
     let diff = (idx - active + total) % total;
@@ -23,59 +22,40 @@ export default function BooksCoverflow() {
   };
 
   return (
-    <div
-      className="coverflow-wrap"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onTouchStart={() => setPaused(true)}
-      onTouchEnd={() => setPaused(false)}
-    >
+    <div className="coverflow-wrap">
       <div className="coverflow-stage">
         {HOME_PRODUCTS.map((p, idx) => {
           const offset = getOffset(idx);
           const abs = Math.abs(offset);
-          const scale = offset === 0 ? 1.06 : abs === 1 ? 0.9 : 0.78;
-          const translateX = offset === 0 ? 0 : offset * (abs === 1 ? 112 : 104);
-          const translateZ = offset === 0 ? 45 : abs === 1 ? -30 : -110;
-          const rotateY = offset === 0 ? 0 : -offset * (abs === 1 ? 18 : 32);
-          const opacity = offset === 0 ? 1 : abs === 1 ? 0.96 : 0.85;
-          const zIndex = offset === 0 ? 5 : abs === 1 ? 3 : 1;
+          const scale = offset === 0 ? 1.12 : abs === 1 ? 0.88 : abs === 2 ? 0.72 : 0.58;
+          const translateX = offset === 0 ? 0 : offset * (abs === 1 ? 105 : abs === 2 ? 96 : 88);
+          const translateZ = offset === 0 ? 50 : abs === 1 ? -35 : abs === 2 ? -120 : -190;
+          const rotateY = offset === 0 ? 0 : -offset * (abs === 1 ? 20 : abs === 2 ? 34 : 44);
+          const opacity = offset === 0 ? 1 : abs === 1 ? 0.96 : abs === 2 ? 0.88 : 0;
+          const zIndex = offset === 0 ? 10 : abs === 1 ? 6 : abs === 2 ? 2 : 0;
 
           return (
-            <div
+            <button
               key={p.title}
-              className={`card coverflow-card ${offset === 0 ? 'is-center' : ''}`}
-              onClickCapture={(e) => {
+              type="button"
+              aria-label={p.title}
+              className={`coverflow-book ${offset === 0 ? 'is-center' : ''}`}
+              onClick={() => {
                 if (offset !== 0) {
-                  e.preventDefault();
-                  e.stopPropagation();
                   setActive(idx);
+                } else {
+                  router.push(p.primary.href);
                 }
               }}
               style={{
                 transform: `translateX(${translateX}%) translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`,
                 opacity,
                 zIndex,
-                cursor: offset !== 0 ? 'pointer' : 'default',
+                pointerEvents: abs > 2 ? 'none' : 'auto',
               }}
             >
-              <span className="card-tag">{p.tag}</span>
-              <div className="card-img-wrap">
-                <img src={p.img} alt={p.title} />
-              </div>
-              <h3>{p.title}</h3>
-              <p>{p.desc}</p>
-              <div className="card-actions">
-                <Link href={p.primary.href} className="btn-forest" style={{ padding: '10px 18px', fontSize: 13 }}>
-                  {p.primary.label}
-                </Link>
-                {p.secondary && (
-                  <Link href={p.secondary.href} className="btn-outline" style={{ padding: '9px 16px', fontSize: 13 }}>
-                    {p.secondary.label}
-                  </Link>
-                )}
-              </div>
-            </div>
+              <img src={p.img} alt={p.title} className="coverflow-book-img" />
+            </button>
           );
         })}
       </div>

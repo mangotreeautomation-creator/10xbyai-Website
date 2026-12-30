@@ -66,15 +66,12 @@ export default function HomePage() {
       {/* Neural Hub Connected AI Business System (Curved SVG + Live Traveling Pulses) */}
       <ConnectedSystemDiagram />
 
-      {/* Five Plug-and-Play AI Engines Coverflow */}
+      {/* Six AI Business Books Coverflow */}
       <section className="section section-white" style={{ overflow: 'hidden' }}>
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">AI Business Automation</span>
-            <h2 className="section-title">Five Plug-and-Play AI Engines</h2>
-            <p className="section-sub">
-              Engineered by Mango Tree Technology LLP to scale MSME &amp; mid-size companies without chaos.
-            </p>
+            <h2 className="section-title">AI Business Books &amp; Systems</h2>
           </div>
           <BooksCoverflow />
         </div>
