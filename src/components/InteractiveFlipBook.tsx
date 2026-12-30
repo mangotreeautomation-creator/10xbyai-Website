@@ -97,7 +97,13 @@ export default function InteractiveFlipBook({
                   />
                   {isLockedFront && (
                     <div className="penbook-lock-overlay" onClick={scrollToForm}>
-                      <div className="penbook-lock-badge">🔒 Page {idx * 2 + 1} Locked</div>
+                      <div className="penbook-lock-badge" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                          <rect x="3" y="11" width="18" height="11" rx="2.5" ry="2.5" />
+                          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                        </svg>
+                        <span>Page {idx * 2 + 1} Locked</span>
+                      </div>
                       <h4>Unlock Full {title}</h4>
                       <p>You&apos;ve finished the 3-page free preview. Unlock all {pageCount} pages below.</p>
                       <button type="button" className="btn-forest" onClick={scrollToForm} style={{ padding: '11px 22px', fontSize: 13.5 }}>
