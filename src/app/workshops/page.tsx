@@ -14,7 +14,7 @@ export default function WorkshopsPage() {
         <div className="container">
           <span className="eyebrow eyebrow-light">Two-Day Live Workshops</span>
           <h1>Pick The Room That Fixes Your Constraint.</h1>
-          <p>Real workshops, real photos, and real founder walkthroughs — cleanly styled in the 10xbyai Forest Green + Cream + White theme.</p>
+          <p>Real workshops, real photos, and real founder walkthroughs — cleanly styled in the 10XbyAi Forest Green + Cream + White theme.</p>
           <Link href="/apply" className="btn-white">Ready To Scale</Link>
         </div>
       </section>

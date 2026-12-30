@@ -137,7 +137,7 @@ export default function Workshop4bPage() {
             <div>
               <img
                 src="/images/wf/workshop_4b_6.webp"
-                alt="10xbyai Business Kundli Strategy Session"
+                alt="10XbyAi Business Kundli Strategy Session"
                 style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf', marginBottom: 28 }}
               />
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(28px, 3.6vw, 44px)', margin: 0 }}>
@@ -221,7 +221,7 @@ export default function Workshop4bPage() {
                 <img
                   key={src}
                   src={src}
-                  alt={`10xbyai Strategy Session ${i + 1}`}
+                  alt={`10XbyAi Strategy Session ${i + 1}`}
                   style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #e2decf' }}
                 />
               ))}

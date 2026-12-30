@@ -39,7 +39,7 @@ const DAY2_ITEMS = [
 ];
 
 const MILESTONES = [
-  { tag: 'B2B & Portfolio', stat: '$250M+ / yr', title: '10xbyai Portfolio Companies', desc: 'Annual revenue across operating companies running disciplined capital allocation.' },
+  { tag: 'B2B & Portfolio', stat: '$250M+ / yr', title: '10XbyAi Portfolio Companies', desc: 'Annual revenue across operating companies running disciplined capital allocation.' },
   { tag: 'Books & Content', stat: '$106M', title: 'The $100M Book Series', desc: 'Guinness World Record launch weekend across Offers, Leads, and Money Models.' },
   { tag: 'Platform Scale', stat: '30M+ Users', title: 'Global Growth Infrastructure', desc: 'B2C & B2B systems proven past $100,000,000+ across multiple markets.' },
 ];
@@ -286,13 +286,13 @@ export default function WealthWorkshopPage() {
         </div>
       </section>
 
-      {/* 10. The team behind 10xbyai */}
+      {/* 10. The team behind 10XbyAi */}
       <section className="section section-white">
         <div className="container">
           <div className="grid-2" style={{ gap: 48, alignItems: 'center' }}>
-            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10xbyai" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
+            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10XbyAi" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
             <div>
-              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10xbyai</h2>
+              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10XbyAi</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 20 }}>
                 Managing partners, operators, and investors running real portfolio companies across B2B, software, and consumer industries.
               </p>
@@ -428,7 +428,7 @@ export default function WealthWorkshopPage() {
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>Where it happens</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 12 }}>
-                Held live, in person at 10xbyai Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
+                Held live, in person at 10XbyAi Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
               </p>
               <p style={{ fontSize: 14, color: '#1e3a2f', fontWeight: 700 }}>2 Full Days • In-Person • $3M+ Business Owners</p>
             </div>

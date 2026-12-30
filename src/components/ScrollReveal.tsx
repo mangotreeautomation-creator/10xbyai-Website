@@ -18,7 +18,7 @@ export default function ScrollReveal() {
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0, rootMargin: '0px 0px 60px 0px' }
     );
 
     targets.forEach((el) => obs.observe(el));

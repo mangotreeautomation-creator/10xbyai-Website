@@ -19,7 +19,7 @@
 html {
   scroll-behavior: smooth;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -28,7 +28,7 @@ body {
   color: var(--ink);
   line-height: 1.55;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -39,7 +39,7 @@ section,
 .stats-strip,
 .page-hero {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .card,
@@ -1219,4 +1219,194 @@ img { max-width: 100%; display: block; }
     width: 100%;
     margin: 0 auto;
   }
+}
+
+/* Hero Single-Line Top Headline + Bold Second Line + Slot-Odometer 10x Badge */
+.hero-top-line {
+  display: block;
+  color: #152720;
+  font-size: clamp(24px, 3.1vw, 44px);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+.hero-second-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.28em;
+  margin-top: 14px;
+  font-size: clamp(25px, 2.85vw, 40px);
+  font-weight: 800;
+  color: #152720;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+@media (max-width: 820px) {
+  .hero-top-line {
+    white-space: normal;
+    font-size: 25px;
+  }
+  .hero-second-line {
+    font-size: 24px;
+    margin-top: 10px;
+  }
+}
+/* Hero Open Box-Free 1x → Curved Under-Arc Slam onto 10 Head → 10x */
+.kx-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.22em;
+}
+.kx-one {
+  font-size: 0.92em;
+  font-weight: 700;
+  color: #525b56;
+  line-height: 1;
+}
+.kx-one-x {
+  color: #15803d;
+  font-weight: 900;
+}
+.kx-arrow {
+  color: #16a34a;
+  font-size: 0.8em;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateY(-0.04em);
+  opacity: 0.8;
+}
+.kx-target {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  min-width: 1.85em;
+  padding-bottom: 4px;
+  transform-origin: bottom center;
+}
+.kx-num {
+  font-size: 1.38em;
+  font-weight: 900;
+  line-height: 0.95;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(135deg, #152720 0%, #1e3a2f 55%, #15803d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.kx-dock-x {
+  display: inline-block;
+  font-size: 1.05em;
+  font-weight: 900;
+  color: #16a34a;
+  line-height: 0.95;
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(-0.5em) scale(0.5);
+  transition: width 220ms ease, opacity 220ms ease, transform 300ms cubic-bezier(0.22, 1, 0.36, 1), margin-left 220ms ease;
+}
+.kx-dock-show {
+  width: 0.58em;
+  margin-left: 1px;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.kx-underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #1e3a2f 0%, #22c55e 100%);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kx-underline-show {
+  transform: scaleX(1);
+}
+.kx-fly {
+  position: absolute;
+  left: -1.7em;
+  top: 0.2em;
+  font-size: 0.9em;
+  font-weight: 900;
+  color: #16a34a;
+  line-height: 1;
+  pointer-events: none;
+  z-index: 6;
+  opacity: 0;
+  filter: drop-shadow(0 4px 10px rgba(22, 163, 74, 0.45));
+}
+.kx-fly-idle {
+  opacity: 0;
+  transform: translate(0, 0) scale(0.85);
+}
+.kx-fly-arc1 {
+  animation: kxSwoopSlam1 720ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes kxSwoopSlam1 {
+  0% { opacity: 1; transform: translate(0, 0) scale(1) rotate(0deg); }
+  38% { opacity: 1; transform: translate(1.05em, 1.05em) scale(1.1) rotate(120deg); }
+  74% { opacity: 1; transform: translate(2.1em, -0.95em) scale(1.3) rotate(260deg); }
+  100% { opacity: 1; transform: translate(2.35em, -0.35em) scale(1.22) rotate(360deg); }
+}
+.kx-fly-rebound {
+  opacity: 1;
+  transform: translate(1.75em, -0.95em) scale(1.12) rotate(320deg);
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kx-fly-arc2 {
+  animation: kxSlamHead2 320ms cubic-bezier(0.55, 0.05, 0.85, 0.45) forwards;
+}
+@keyframes kxSlamHead2 {
+  0% { opacity: 1; transform: translate(1.75em, -0.95em) scale(1.12) rotate(320deg); }
+  100% { opacity: 1; transform: translate(2.4em, -0.15em) scale(1.35) rotate(360deg); }
+}
+.kx-fly-count,
+.kx-fly-docked {
+  opacity: 0;
+  transform: translate(2.85em, 0.2em) scale(0.5);
+  transition: opacity 160ms ease, transform 220ms ease;
+}
+.kx-squash1 {
+  animation: kxSquash1 300ms ease-out 620ms;
+}
+.kx-squash2 {
+  animation: kxSquash2 320ms ease-out 260ms;
+}
+@keyframes kxSquash1 {
+  0% { transform: scaleY(1) scaleX(1); }
+  45% { transform: scaleY(0.82) scaleX(1.12); }
+  100% { transform: scaleY(1) scaleX(1); }
+}
+@keyframes kxSquash2 {
+  0% { transform: scaleY(1) scaleX(1); }
+  40% { transform: scaleY(0.76) scaleX(1.18); }
+  75% { transform: scaleY(1.08) scaleX(0.96); }
+  100% { transform: scaleY(1) scaleX(1); }
+}
+.kx-burst {
+  position: absolute;
+  left: 50%;
+  top: -0.3em;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  border-radius: 999px;
+  border: 2.5px solid #22c55e;
+  pointer-events: none;
+  animation: kxBurst 460ms ease-out forwards;
+}
+@keyframes kxBurst {
+  0% { opacity: 0.95; transform: scale(0.35); }
+  100% { opacity: 0; transform: scale(2.1); }
 }

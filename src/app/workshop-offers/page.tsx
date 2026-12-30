@@ -37,12 +37,12 @@ const GOOGLE_REVIEWS = [
 const WORKSHOP_BENEFITS = [
   {
     num: '#1',
-    title: '10xbyai Offers Advisors',
+    title: '10XbyAi Offers Advisors',
     desc: 'You’ll work with the advisors who build and run offers across our portfolio. Personalized help on everything from your pricing and packaging to your proof, guarantees, and bonuses.',
   },
   {
     num: '#2',
-    title: '10xbyai Offers Framework',
+    title: '10XbyAi Offers Framework',
     desc: 'We break down every lever of a Grand Slam Offer (the outcome, proof and guarantees, speed, effort, and enhancers) and show you the exact system we use to build offers across our $250M/yr portfolio.',
   },
   {
@@ -159,7 +159,7 @@ export default function OffersWorkshopPage() {
             <div style={{ textAlign: 'center' }}>
               <img
                 src="/images/offers/offers-book-2.webp"
-                alt="10xbyai Offers Playbook"
+                alt="10XbyAi Offers Playbook"
                 style={{ width: '100%', maxWidth: 460, margin: '0 auto', borderRadius: 18, boxShadow: '0 22px 54px rgba(14,26,21,0.16)' }}
               />
             </div>

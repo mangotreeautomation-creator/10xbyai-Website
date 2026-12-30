@@ -114,7 +114,7 @@ export default function ScalingRoadmapCourse({
               >
                 Explore In-Person Workshop
                 <br />
-                at 10xbyai HQ
+                at 10XbyAi HQ
               </Link>
             </aside>
 
@@ -144,7 +144,7 @@ export default function ScalingRoadmapCourse({
 
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, marginTop: 18 }}>
                 <div>
-                  <div style={{ fontSize: 12, color: '#525b56', marginBottom: 2 }}>Free lesson from 10xbyai</div>
+                  <div style={{ fontSize: 12, color: '#525b56', marginBottom: 2 }}>Free lesson from 10XbyAi</div>
                   <h2 style={{ fontSize: 24, fontWeight: 800, color: '#152720', margin: 0 }}>{lesson.label}</h2>
                 </div>
                 <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
@@ -176,7 +176,7 @@ export default function ScalingRoadmapCourse({
                 className="btn-forest"
                 style={{ width: '100%', marginTop: 18, padding: '15px 24px', fontSize: 15, fontWeight: 800 }}
               >
-                Get My Personalized 10xbyai Roadmap →
+                Get My Personalized 10XbyAi Roadmap →
               </Link>
 
               <div style={{ background: '#ffffff', border: '1px solid #e2decf', borderRadius: 16, padding: '22px 24px', marginTop: 18 }}>
@@ -192,7 +192,7 @@ export default function ScalingRoadmapCourse({
                   {lesson.slug === 'free-bonus' ? 'FREE BONUS APPLICATION' : 'BUSINESS OWNERS'}
                 </div>
                 <h3 style={{ fontSize: 17.5, fontWeight: 800, color: '#152720', lineHeight: 1.3, margin: 0 }}>
-                  Tell Us Your Story and Get a Chance to Come out to 10xbyai HQ
+                  Tell Us Your Story and Get a Chance to Come out to 10XbyAi HQ
                 </h3>
               </div>
 
@@ -261,7 +261,7 @@ export default function ScalingRoadmapCourse({
                   </div>
 
                   <div>
-                    <label style={labelStyle}>How long ago did you first hear of 10xbyai?*</label>
+                    <label style={labelStyle}>How long ago did you first hear of 10XbyAi?*</label>
                     <select required defaultValue="" style={fieldStyle}>
                       <option value="" disabled>Please Select</option>
                       <option>Less than 1 month</option>

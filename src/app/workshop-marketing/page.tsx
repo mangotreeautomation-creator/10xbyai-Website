@@ -75,7 +75,7 @@ const DAY2_ITEMS = [
 ];
 
 const MILESTONES = [
-  { tag: 'B2B & Portfolio', stat: '$250M+ / yr', title: '10xbyai Portfolio Companies', desc: 'Annual revenue across operating companies running these exact marketing frameworks.' },
+  { tag: 'B2B & Portfolio', stat: '$250M+ / yr', title: '10XbyAi Portfolio Companies', desc: 'Annual revenue across operating companies running these exact marketing frameworks.' },
   { tag: 'Books & Content', stat: '$106M', title: 'The $100M Book Series', desc: 'Guinness World Record launch weekend across Offers, Leads, and Money Models.' },
   { tag: 'Platform Scale', stat: '30M+ Users', title: 'Global Growth Infrastructure', desc: 'B2C & B2B systems proven past $100,000,000+ across multiple markets.' },
 ];
@@ -112,7 +112,7 @@ const INDUSTRIES = [
 ];
 
 const MARKETING_FAQS = [
-  { q: 'Who is the 10xbyai Marketing Workshop for?', a: 'Business owners doing over $1M a year who already have a working offer and want predictable, scalable lead flow without relying only on referrals.' },
+  { q: 'Who is the 10XbyAi Marketing Workshop for?', a: 'Business owners doing over $1M a year who already have a working offer and want predictable, scalable lead flow without relying only on referrals.' },
   { q: 'What happens in the 2 days?', a: 'Day 1 covers the complete marketing engine (Volume, Feedback, Conversion, Independence). Day 2 breaks into small revenue-grouped advisor sessions tailored to your marketing stack.' },
   { q: 'Do I need to be on camera or run ads myself?', a: 'No. You leave with systems your team executes consistently without bottlenecking on the founder.' },
   { q: 'How do I reserve a seat?', a: 'Fill out the booking form above and choose a slot for a short call with our team to confirm your fit and seat.' },
@@ -144,7 +144,7 @@ export default function MarketingWorkshopPage() {
                 </span>
               </div>
               <div style={{ minHeight: 220, overflow: 'hidden' }}>
-                <img src="/images/wf/workshop_4b_9.webp" alt="10xbyai Marketing Workshop room" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                <img src="/images/wf/workshop_4b_9.webp" alt="10XbyAi Marketing Workshop room" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
               </div>
             </div>
             <div className="grid-3" style={{ gap: 10, padding: '14px 16px', background: '#ffffff', borderTop: '1px solid #eceae2' }}>
@@ -169,14 +169,14 @@ export default function MarketingWorkshopPage() {
           <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: 14, marginTop: 22 }}>
             <div style={{ border: '1px solid rgba(255,255,255,0.22)', borderRadius: 12, padding: '10px 18px', fontSize: 13, color: '#ffffff' }}>
               <strong>★★★★★ 4.9 Google rating</strong>
-              <div style={{ fontSize: 11.5, color: '#d8e2dc' }}>10xbyai workshop reviews</div>
+              <div style={{ fontSize: 11.5, color: '#d8e2dc' }}>10XbyAi workshop reviews</div>
             </div>
             <div style={{ border: '1px solid rgba(255,255,255,0.22)', borderRadius: 12, padding: '10px 18px', fontSize: 13, color: '#ffffff' }}>
               <strong>★★★★★ 30,927+ 5-Star Ratings</strong>
               <div style={{ fontSize: 11.5, color: '#d8e2dc' }}>for the growth playbooks</div>
             </div>
           </div>
-          <div style={{ marginTop: 14, fontSize: 13, color: '#d8e2dc' }}>5,000+ founders attended 10xbyai workshops, 100 seats per workshop</div>
+          <div style={{ marginTop: 14, fontSize: 13, color: '#d8e2dc' }}>5,000+ founders attended 10XbyAi workshops, 100 seats per workshop</div>
         </div>
       </section>
 
@@ -186,7 +186,7 @@ export default function MarketingWorkshopPage() {
           <span className="eyebrow">Watch Before You Book</span>
           <h2 className="section-title" style={{ marginBottom: 12 }}>What happens in the two days</h2>
           <p className="section-sub" style={{ maxWidth: 720, margin: '0 auto 30px' }}>
-            A look inside the room at 10xbyai HQ: who you sit with, what you work on with our marketing directors, and what you leave with.
+            A look inside the room at 10XbyAi HQ: who you sit with, what you work on with our marketing directors, and what you leave with.
           </p>
           <div style={{ maxWidth: 960, margin: '0 auto' }}>
             <VidalyticsPlayer id="fJ7wBRNTmIufpm1N" aspect="16 / 9" />
@@ -199,7 +199,7 @@ export default function MarketingWorkshopPage() {
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: 34 }}>
             <h2 className="section-title" style={{ marginBottom: 10 }}>Results from owners after the Marketing Workshop.</h2>
-            <p className="section-sub" style={{ margin: '0 auto' }}>Posted by attendees in the 10xbyai community.</p>
+            <p className="section-sub" style={{ margin: '0 auto' }}>Posted by attendees in the 10XbyAi community.</p>
           </div>
           <div className="grid-2" style={{ gap: 20, alignItems: 'start' }}>
             <div style={{ display: 'grid', gap: 20 }}>
@@ -311,7 +311,7 @@ export default function MarketingWorkshopPage() {
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: 34 }}>
             <h2 className="section-title" style={{ marginBottom: 8 }}>Here’s what business owners say about the workshop</h2>
-            <p style={{ fontSize: 15, color: '#4e5652' }}>Filmed at 10xbyai HQ, right after their workshop.</p>
+            <p style={{ fontSize: 15, color: '#4e5652' }}>Filmed at 10XbyAi HQ, right after their workshop.</p>
           </div>
           <div className="grid-3" style={{ gap: 20 }}>
             {MARKETING_VID_TESTIMONIALS.slice(0, 6).map((vid) => (
@@ -428,13 +428,13 @@ export default function MarketingWorkshopPage() {
         </div>
       </section>
 
-      {/* 13. The team behind 10xbyai */}
+      {/* 13. The team behind 10XbyAi */}
       <section className="section section-white">
         <div className="container">
           <div className="grid-2" style={{ gap: 44, alignItems: 'center' }}>
-            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10xbyai" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
+            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10XbyAi" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
             <div>
-              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10xbyai</h2>
+              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10XbyAi</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 20 }}>
                 Co-founders, advisors, and operators running real portfolio companies. Every workshop session is built from proven systems — applied live to your business.
               </p>
@@ -564,7 +564,7 @@ export default function MarketingWorkshopPage() {
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>Where it happens</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 12 }}>
-                Held live, in person at 10xbyai Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
+                Held live, in person at 10XbyAi Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
               </p>
               <p style={{ fontSize: 14, color: '#1e3a2f', fontWeight: 700 }}>2 Full Days • In-Person • Capped at 100 Founders</p>
             </div>

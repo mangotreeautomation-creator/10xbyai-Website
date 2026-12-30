@@ -46,7 +46,7 @@ export default function VidalyticsPlayer({
       .then((sd) => {
         if (!sd) return;
         // Disable auto-play muted popup ("Your Video Is Playing / Click To Unmute")
-        // and theme Vidalytics controls/play button in 10xbyai Forest Green
+        // and theme Vidalytics controls/play button in 10XbyAi Forest Green
         if (sd.playback?.autoplay) {
           sd.playback.autoplay.enabled = false;
           sd.playback.autoplay.mobile = false;

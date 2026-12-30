@@ -6,7 +6,7 @@ export default function CoursePage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <span className="eyebrow eyebrow-light">10xbyai Education</span>
+          <span className="eyebrow eyebrow-light">10XbyAi Education</span>
           <h1>AI Courses &amp; Implementation Playbooks</h1>
           <p>Zero-code courses built for MSME &amp; mid-size founders so your whole team adopts AI — not just the founder.</p>
           <Link href="/apply" className="btn-white">Ready To Scale</Link>

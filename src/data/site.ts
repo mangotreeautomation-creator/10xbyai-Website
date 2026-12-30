@@ -2,7 +2,7 @@ export type NavDropdownItem = { label: string; href: string };
 export type NavItem = { label: string; href?: string; children?: NavDropdownItem[] };
 
 export const BRAND = {
-  name: '10xbyai',
+  name: '10XbyAi',
   legal: 'Mango Tree Technology LLP',
   email: 'hello@mangotreetechnology.com',
   website: 'https://www.10xbyai.com',
@@ -148,7 +148,7 @@ export const DEPARTMENTS = [
 ];
 
 export const COURSES = [
-  { num: '01', title: 'AI 10XBYAI Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
+  { num: '01', title: 'AI 10XbyAi Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
   { num: '02', title: 'AI Sales & Calling Playbook', href: '/training/offers', desc: 'Build 24/7 multilingual qualification flows with <10s response time.' },
   { num: '03', title: 'WhatsApp Automation Course', href: '/training/leads', desc: 'Turn WhatsApp into your highest-converting sales & reporting engine.' },
   { num: '04', title: 'Zero-Code Operations Course', href: '/training/money/context', desc: 'Connect ads, forms, calls, Tally, Zoho & ERP into one closed loop.' },
@@ -158,7 +158,7 @@ export const COURSES = [
 
 export const HOME_FAQS = [
   {
-    q: 'What is the 10xbyai Operating System?',
+    q: 'What is the 10XbyAi Operating System?',
     a: 'It is one connected AI operating system by Mango Tree Technology LLP combining AI Call, WhatsApp AI Messages, AI Lead Management, Daily Task Tracker, and Human + AI CRM — built with zero coding required.',
   },
   {
@@ -166,17 +166,17 @@ export const HOME_FAQS = [
     a: 'Click any “Ready To Scale” button, submit your details, and pick your slot. You get a 45-minute audit, Qualification Blueprint, 5-Dept AI Roadmap, ROI Audit, and ready-to-use Call & WhatsApp scripts.',
   },
   {
-    q: 'Which businesses benefit most from 10xbyai?',
+    q: 'Which businesses benefit most from 10XbyAi?',
     a: 'MSME and mid-size founders with growing sales, manual daily firefighting, missed follow-ups, or tight margins who want their entire team executing smoothly inside WhatsApp, calls, and CRM.',
   },
   {
-    q: 'Who powers 10xbyai?',
-    a: '10xbyai is engineered by Mango Tree Technology LLP (5+ years track record, global MSME delivery). Reach us anytime at hello@mangotreetechnology.com.',
+    q: 'Who powers 10XbyAi?',
+    a: '10XbyAi is engineered by Mango Tree Technology LLP (5+ years track record, global MSME delivery). Reach us anytime at hello@mangotreetechnology.com.',
   },
 ];
 
 export const FUNNEL_TIERS = [
-  { level: 'Level 1 • Live Webinar', name: 'B2B AI 10XBYAI Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
+  { level: 'Level 1 • Live Webinar', name: 'B2B AI 10XbyAi Webinar', price: '₹0 / ₹99', desc: 'Live session for MSME & mid-size founders showing how to stop 25–35% monthly revenue leakage.', cta: 'Join Webinar', href: '/ai-autopilot-course', featured: false },
   { level: 'Level 2 • Most Popular', name: '1:1 Business Audit Session', price: 'Free Audit', note: 'book slot', desc: '45-min founder audit, Qualification Blueprint, 5-Dept AI Roadmap, and ready Call & WhatsApp scripts.', cta: 'Book Your Slot →', href: '/apply', featured: true },
   { level: 'Level 3 • SaaS Suite', name: 'Plug-and-Play AI Tools', price: '₹10–20K', note: '/month', desc: 'Monthly access to AI Call, WhatsApp AI Messages, Daily Task Tracker, AI Lead Management & Human + AI CRM.', cta: 'Explore Suite', href: '/products', featured: false },
   { level: 'Level 4 • Enterprise', name: 'Custom AI Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },

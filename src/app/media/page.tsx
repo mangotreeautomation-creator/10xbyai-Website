@@ -27,7 +27,7 @@ export default function MediaPage() {
         <div className="container">
           <span className="eyebrow eyebrow-light">Media &amp; Video Hub</span>
           <h1>{page?.h1 || 'Watch & Learn'}</h1>
-          <p>All featured videos, interviews, and gallery highlights — cleanly styled in the 10xbyai theme.</p>
+          <p>All featured videos, interviews, and gallery highlights — cleanly styled in the 10XbyAi theme.</p>
         </div>
       </section>
 

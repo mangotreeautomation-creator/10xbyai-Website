@@ -15,7 +15,7 @@ export default function BrandLogo({ size = 'md' }: { size?: 'md' | 'lg' }) {
     >
       <img
         src={BRAND.logoLight}
-        alt="10xbyai"
+        alt="10XbyAi"
         style={{
           height: imgH,
           width: 'auto',
@@ -35,11 +35,10 @@ export default function BrandLogo({ size = 'md' }: { size?: 'md' | 'lg' }) {
             color: '#f7f5ef',
             fontSize: size === 'lg' ? 21 : 17.5,
             fontWeight: 700,
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
+            letterSpacing: '0.06em',
           }}
         >
-          10xbyai
+          10XbyAi
         </span>
         <span
           style={{

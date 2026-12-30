@@ -7,7 +7,7 @@ export default function ProductsPage() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow eyebrow-light">One Connected AI Business System</span>
-          <h1>Six AI Solutions. One 10xbyai Engine.</h1>
+          <h1>Six AI Solutions. One 10XbyAi Engine.</h1>
           <p>
             Engineered by Mango Tree Technology LLP to stop 25–35% monthly revenue leakage and align your entire team — zero coding required.
           </p>
@@ -34,7 +34,7 @@ export default function ProductsPage() {
       <section className="section section-cream">
         <div className="container">
           <div className="section-head">
-            <h2 className="section-title">The 10xbyai Product Suite</h2>
+            <h2 className="section-title">The 10XbyAi Product Suite</h2>
             <p className="section-sub">Clean, plug-and-play AI software that works inside WhatsApp, calls, and your CRM.</p>
           </div>
           <div className="grid-3">

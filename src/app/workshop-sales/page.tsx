@@ -74,7 +74,7 @@ const INDUSTRIES = [
 ];
 
 const SALES_FAQS = [
-  { q: 'Who is the 10xbyai Sales Workshop for?', a: 'Founders and business owners doing over $1M a year who already generate leads but still act as the primary closer in the company.' },
+  { q: 'Who is the 10XbyAi Sales Workshop for?', a: 'Founders and business owners doing over $1M a year who already generate leads but still act as the primary closer in the company.' },
   { q: 'Do I need a large sales team already?', a: 'No. Whether you are hiring your first two closers or tightening a 15-person floor, the four systems apply directly to your pipeline.' },
   { q: 'What do I walk away with?', a: 'The complete Sales Playbook: hiring templates, scripts, call-review cadence, scorecards, and a 90-day implementation plan.' },
   { q: 'How do I apply for a seat?', a: 'Fill out the booking form above and pick a time slot to speak with our team and confirm whether your business is a fit.' },
@@ -238,13 +238,13 @@ export default function SalesWorkshopPage() {
         </div>
       </section>
 
-      {/* 8. The team behind 10xbyai */}
+      {/* 8. The team behind 10XbyAi */}
       <section className="section section-cream">
         <div className="container">
           <div className="grid-2" style={{ gap: 48, alignItems: 'center' }}>
-            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10xbyai" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
+            <img src="/images/marketing/m_12_6a9addd82752c1ddbe1396c7_fw-alex.webp" alt="The team behind 10XbyAi" style={{ width: '100%', borderRadius: 18, border: '1px solid #e2decf' }} />
             <div>
-              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10xbyai</h2>
+              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>The team behind 10XbyAi</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 22 }}>
                 Managing partners, operators, and sales directors running real portfolio companies. No theory — just the exact systems that scaled $250M+ in annual portfolio revenue.
               </p>
@@ -283,7 +283,7 @@ export default function SalesWorkshopPage() {
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: 34 }}>
             <h2 className="section-title" style={{ marginBottom: 8 }}>Here’s what business owners say about the workshop</h2>
-            <p style={{ fontSize: 15, color: '#4e5652' }}>Filmed at 10xbyai HQ, right after their workshop.</p>
+            <p style={{ fontSize: 15, color: '#4e5652' }}>Filmed at 10XbyAi HQ, right after their workshop.</p>
           </div>
           <div className="grid-3" style={{ gap: 20 }}>
             {SALES_VID_TESTIMONIALS.slice(0, 6).map((vid) => (
@@ -353,7 +353,7 @@ export default function SalesWorkshopPage() {
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>Where it happens</h2>
               <p style={{ fontSize: 15.5, color: '#4e5652', lineHeight: 1.7, marginBottom: 12 }}>
-                Held live, in person at 10xbyai Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
+                Held live, in person at 10XbyAi Workshop HQ in Las Vegas, Nevada. Full venue address, parking, and arrival instructions are sent by email immediately after your seat is confirmed.
               </p>
               <p style={{ fontSize: 14, color: '#1e3a2f', fontWeight: 700 }}>2 Full Days • In-Person • Capped at 80 Founders</p>
             </div>

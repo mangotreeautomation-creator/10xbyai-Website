@@ -7,44 +7,56 @@ const LEFT_NODES = [
     color: '#1e3a2f',
     bg: '#e6f0ec',
     icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" fill="#1e3a2f" />
+        <path d="M15 3a6 6 0 0 1 6 6M15 7a2 2 0 0 1 2 2" stroke="#16a34a" strokeWidth="2" strokeLinecap="round" />
       </svg>
     ),
   },
   {
     title: 'WhatsApp AI',
     sub: 'Instant replies · 98% opens',
-    color: '#15803d',
+    color: '#25D366',
     bg: '#dcfce7',
     icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+        <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.55 1.74 6.53L3 29l6.65-1.74A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3z" fill="#25D366" />
+        <path d="M22.5 19.2c-.35-.17-2.06-1.02-2.38-1.13-.32-.12-.55-.17-.78.17-.23.35-.9 1.13-1.1 1.36-.2.23-.41.26-.76.09-.35-.17-1.47-.54-2.8-1.72-1.03-.92-1.73-2.06-1.93-2.41-.2-.35-.02-.54.15-.71.16-.16.35-.41.52-.61.17-.2.23-.35.35-.58.12-.23.06-.44-.03-.61-.09-.17-.78-1.88-1.07-2.58-.28-.68-.57-.59-.78-.6h-.67c-.23 0-.61.09-.93.44-.32.35-1.22 1.19-1.22 2.9s1.25 3.36 1.42 3.59c.17.23 2.46 3.76 5.96 5.27.83.36 1.48.57 1.99.73.84.27 1.6.23 2.2.14.67-.1 2.06-.84 2.35-1.65.29-.81.29-1.51.2-1.65-.08-.15-.31-.23-.66-.4z" fill="#ffffff" />
       </svg>
     ),
   },
   {
     title: 'Meta & Google Leads',
     sub: 'Ads, forms & high-intent clicks',
-    color: '#b45309',
-    bg: '#fef3c7',
+    color: '#0668E1',
+    bg: '#eff6ff',
     icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="12" r="10" />
-        <line x1="2" y1="12" x2="22" y2="12" />
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-      </svg>
+      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+        {/* Official Meta Infinity Symbol */}
+        <svg width="20" height="14" viewBox="0 0 36 22" fill="none">
+          <path d="M5.6 18.2C3 18.2 1.5 16 1.5 12.9C1.5 7.4 5.5 2.5 9.8 2.5C12.7 2.5 14.9 4.5 17.5 8.8L18.5 10.4L20.1 7.8C22.4 4.1 24.4 2.5 27.1 2.5C31.3 2.5 34.5 7.2 34.5 12.7C34.5 16 32.9 18.2 30.2 18.2C27.5 18.2 25.7 16.5 22.9 11.9L21.3 9.3L19.9 11.7C17 16.6 14.8 18.2 12 18.2H5.6Z" stroke="#0668E1" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        {/* Official Multicolor Google G */}
+        <svg width="16" height="16" viewBox="0 0 24 24">
+          <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83z" />
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.11A12 12 0 0 0 12 24z" />
+          <path fill="#FBBC05" d="M5.29 14.3A7.2 7.2 0 0 1 4.91 12c0-.8.14-1.57.38-2.3V6.59H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.41l4.01-3.11z" />
+          <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.59l4.01 3.11C6.23 6.86 8.88 4.75 12 4.75z" />
+        </svg>
+      </span>
     ),
   },
   {
-    title: 'Email & Payment Sync',
+    title: 'Gmail & Payment Sync',
     sub: 'Enquiries & failed payments',
-    color: '#0f766e',
-    bg: '#ccfbf1',
+    color: '#EA4335',
+    bg: '#fef2f2',
     icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <rect x="2" y="4" width="20" height="16" rx="2" />
-        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11z" fill="#ffffff" stroke="#d1d5db" strokeWidth="1" />
+        <path d="M2 7l10 7 10-7" stroke="#EA4335" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M2 7v10.5A2.5 2.5 0 0 0 4.5 20H5V9.5L2 7z" fill="#4285F4" />
+        <path d="M22 7v10.5a2.5 2.5 0 0 1-2.5 2.5H19V9.5L22 7z" fill="#34A853" />
       </svg>
     ),
   },
@@ -164,15 +176,16 @@ export default function ConnectedSystemDiagram() {
             ))}
           </svg>
 
-          {/* Central 10XBYAI Brain Hub */}
+          {/* Central 10XbyAi Hub */}
           <div className="neural-hub">
             <div className="neural-hub-ring">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#152720" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 2 5.24A4 4 0 0 1 16 20H8a4 4 0 0 1-2-7.76A3 3 0 0 1 8 7V6a4 4 0 0 1 4-4z" />
-                <circle cx="12" cy="12" r="2.2" fill="#152720" />
-              </svg>
+              <img
+                src="/images/ai10x-logo-dark.png"
+                alt="10XbyAi"
+                style={{ width: 48, height: 48, objectFit: 'contain', display: 'block' }}
+              />
             </div>
-            <div className="neural-hub-title">10XBYAI BRAIN</div>
+            <div className="neural-hub-title">10XbyAi</div>
             <div className="neural-hub-sub">Business Kundli Routing Engine</div>
             <div className="neural-hub-pill">
               <span className="neural-live-dot" />
