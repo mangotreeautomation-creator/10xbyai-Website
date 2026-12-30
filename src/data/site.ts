@@ -59,10 +59,11 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const STATS = [
-  { value: '32+', label: 'Indian Languages' },
-  { value: '<10s', label: 'First Response' },
-  { value: '98%', label: 'Message Opens' },
-  { value: '3×', label: 'Conversion Uplift' },
+  { value: '₹10L+', label: 'Avg Monthly Profit Leak Solved' },
+  { value: '<3s', label: 'Avg AI Automation Response' },
+  { value: '32+', label: 'Ready AI Use Cases' },
+  { value: '0', label: 'Tech Team Required' },
+  { value: '3 Days', label: 'Business AI System Live' },
 ];
 
 export const HOME_PRODUCTS = [
