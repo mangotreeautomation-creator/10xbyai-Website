@@ -55,6 +55,7 @@ export default function InteractiveFlipBook({
     if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
 
+  // Closed cover centers in column; once opened, left page starts cleanly at left container edge
   const bookShift =
     flippedCount === 0
       ? 'translateX(-25%)'
@@ -100,7 +101,7 @@ export default function InteractiveFlipBook({
                       <h4>Unlock Full {title}</h4>
                       <p>You&apos;ve finished the 3-page free preview. Unlock all {pageCount} pages below.</p>
                       <button type="button" className="btn-forest" onClick={scrollToForm} style={{ padding: '11px 22px', fontSize: 13.5 }}>
-                        Unlock / Buy Full Book ↓
+                        Unlock Full Book Free →
                       </button>
                     </div>
                   )}

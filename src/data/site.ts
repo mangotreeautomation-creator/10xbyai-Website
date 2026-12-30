@@ -199,6 +199,14 @@ export const FUNNEL_TIERS = [
   { level: 'Level 4 • Enterprise', name: 'Custom AI Business Automation', price: '₹5–20 Lakh', desc: 'Bespoke voice AI, multi-channel bots, ERP/CRM sync & dedicated Mango Tree Technology LLP engineers.', cta: 'Request Proposal', href: '/apply', featured: false },
 ];
 
+export const SOCIAL_LINKS = [
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/10xbyai' },
+  { label: 'X', href: 'https://x.com/10XbyAI' },
+  { label: 'Facebook', href: 'https://www.facebook.com/people/10XbyAi/61597745857797/' },
+  { label: 'Instagram', href: 'https://www.instagram.com/10x_by_ai/' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@10xbyai_auto' },
+];
+
 export const FOOTER_COLS = [
   {
     title: 'Courses',
