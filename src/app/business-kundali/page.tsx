@@ -4,6 +4,12 @@ import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
 import AnimatedStats from '@/components/AnimatedStats';
 import CountdownTimer from '@/components/CountdownTimer';
 
+const SESSION_AGENDA = [
+  'Direct 1-on-1 Session — Sit personally with Sandeep Singh & 10XbyAi specialists (not a group webinar).',
+  'Custom Business Kundali — Built specifically for your business model, team size, lead flow & operations.',
+  '1x → 10x AI Action Plan — Walk away knowing exact profit leaks and which 10XbyAi workflow fixes it first.',
+];
+
 const INCLUDED_SYSTEMS = [
   { title: 'AI Voice Calls', sub: '24/7 inbound & follow-up (<3s)' },
   { title: 'WhatsApp AI', sub: 'Instant replies · 98% opens' },
@@ -81,9 +87,32 @@ export default function BusinessKundaliPage() {
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>
                 Your Personal 1-on-1 Founder Session &amp; Business Kundali
               </h2>
-              <p style={{ fontSize: 15, color: 'var(--sage)', lineHeight: 1.65, marginBottom: 18 }}>
+              <p style={{ fontSize: 15, color: 'var(--sage)', lineHeight: 1.65, marginBottom: 14 }}>
                 Sit 1-on-1 with <strong>Sandeep Singh &amp; 10XbyAi</strong> to build your custom Business Kundali and map all <strong>32+ ready AI workflows</strong> (<strong style={{ color: '#4f46e5' }}>&lt;3s response</strong>) for your company — ₹999 adjusted 100% against setup:
               </p>
+
+              <div style={{ display: 'grid', gap: 8, marginBottom: 16 }}>
+                {SESSION_AGENDA.map((item) => (
+                  <div
+                    key={item}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'flex-start',
+                      gap: 9,
+                      background: '#ffffff',
+                      border: '1px solid #e9e5ff',
+                      borderRadius: 12,
+                      padding: '10px 14px',
+                      fontSize: 13.5,
+                      color: '#16133a',
+                      fontWeight: 500,
+                    }}
+                  >
+                    <span style={{ color: '#4f46e5', fontWeight: 900 }}>✓</span>
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
 
               <div className="grid-2" style={{ gap: 10 }}>
                 {INCLUDED_SYSTEMS.map((sys) => (
