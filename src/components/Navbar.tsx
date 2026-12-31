@@ -52,10 +52,12 @@ export default function Navbar() {
         <Link href="/business-kundali" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
           <span className="topbar-text-desktop">
-            <strong>1:1 Founder Session @ ₹999</strong> — Hurry Limited Slots • 1x → 10x →
+            <strong>1:1 Founder Session @ ₹999</strong> — Hurry Limited Slots • 1x →{' '}
+            <strong style={{ fontSize: '1.18em', fontWeight: 900 }}>10x</strong>
           </span>
           <span className="topbar-text-mobile">
-            <strong>1:1 Session @ ₹999</strong> · Limited Slots · 1x → 10x →
+            <strong>1:1 Session @ ₹999</strong> · Limited Slots · 1x →{' '}
+            <strong style={{ fontSize: '1.16em', fontWeight: 900 }}>10x</strong>
           </span>
         </Link>
       </div>

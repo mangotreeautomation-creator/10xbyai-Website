@@ -4,33 +4,15 @@ import ConnectedSystemDiagram from '@/components/ConnectedSystemDiagram';
 import AnimatedStats from '@/components/AnimatedStats';
 import CountdownTimer from '@/components/CountdownTimer';
 
-const DELIVERABLES = [
-  {
-    num: '01',
-    title: '1:1 Profit Leak Audit',
-    desc: 'Pinpoint exactly why B2B enquiries go cold after day 2 and where 25–35% margin is leaking.',
-  },
-  {
-    num: '02',
-    title: '5-Dept AI Blueprint',
-    desc: 'Department-by-department AI Business Automation plan across Marketing, Sales, Ops, Accounts & HR.',
-  },
-  {
-    num: '03',
-    title: 'AI Call & WhatsApp Kit',
-    desc: 'Ready-to-deploy <3s AI Call & WhatsApp AI follow-up scripts tailored to your real business.',
-  },
-  {
-    num: '04',
-    title: '100% Setup Adjustment',
-    desc: 'Your ₹999 fee is adjusted 100% against any 10XbyAi deployment — zero wasted spend.',
-  },
-];
-
-const SESSION_AGENDA = [
-  'Direct 1-on-1 Founder Session — Sit personally with Sandeep Singh & 10XbyAi specialists (not a group webinar).',
-  'Business Kundali + Complete AI Plan — Covers your Profit-Leak Audit, 5-Dept AI Roadmap, CRM & Script Kit.',
-  '1x → 10x Execution Clarity — Leave knowing exact monthly leaks and which 10XbyAi workflow to launch in 3 days.',
+const INCLUDED_SYSTEMS = [
+  { title: 'AI Voice Calls', sub: '24/7 inbound & follow-up (<3s)' },
+  { title: 'WhatsApp AI', sub: 'Instant replies · 98% opens' },
+  { title: 'Meta & Google Leads', sub: 'Ads, forms & high-intent clicks' },
+  { title: 'Gmail & Payment Sync', sub: 'Enquiries & failed payments' },
+  { title: 'AI Lead Management', sub: 'Qualify, score & auto follow-up' },
+  { title: 'Daily Task Tracker', sub: 'Attendance & manager alerts' },
+  { title: 'Human + AI CRM', sub: 'AI filters · your team closes' },
+  { title: 'Daily Founder Brief', sub: 'Live profit leaks & ERP sync' },
 ];
 
 export default function BusinessKundaliPage() {
@@ -88,59 +70,44 @@ export default function BusinessKundaliPage() {
       {/* 2. Stats Proof Strip */}
       <AnimatedStats />
 
-      {/* 3. Everything Included in Your ₹999 1:1 Founder Session */}
-      <section className="section section-white">
-        <div className="container">
-          <div className="section-head">
-            <span className="eyebrow">Everything Included @ ₹999</span>
-            <h2 className="section-title">What You Get in Your 1:1 Founder Session</h2>
-          </div>
-          <div className="grid-4">
-            {DELIVERABLES.map((d) => (
-              <div key={d.num} className="card">
-                <span style={{ fontSize: 20, fontWeight: 900, color: '#4f46e5', display: 'block', marginBottom: 6 }}>
-                  {d.num}
-                </span>
-                <h3 style={{ fontSize: 16.5, marginBottom: 6 }}>{d.title}</h3>
-                <p style={{ fontSize: 13.5, margin: 0 }}>{d.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Spacious ₹999 Checkout & Agenda Split */}
+      {/* 3. Spacious ₹999 Checkout & 1:1 Founder Session Split */}
       <section className="section section-cream">
         <div className="container">
-          <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'center' }}>
+          <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '1.08fr 0.92fr', gap: 38, alignItems: 'center' }}>
             <div>
-              <span className="eyebrow" style={{ display: 'inline-block', margin: '0 0 10px' }}>1:1 Business Kundali • 10XbyAi</span>
-              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
-                Your Personal 1-on-1 Business Kundali Session
+              <span className="eyebrow" style={{ display: 'inline-block', margin: '0 0 10px' }}>
+                1:1 Founder Session • Business Kundali @ ₹999
+              </span>
+              <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 12 }}>
+                Your Personal 1-on-1 Founder Session &amp; Business Kundali
               </h2>
-              <p style={{ fontSize: 15.5, color: 'var(--sage)', lineHeight: 1.65, marginBottom: 22 }}>
-                This is a dedicated 1-on-1 session where 10XbyAi builds a custom Business Kundali strictly around your company — exposing hidden profit leaks and mapping your fastest path to 1x → 10x scale.
+              <p style={{ fontSize: 15, color: 'var(--sage)', lineHeight: 1.65, marginBottom: 18 }}>
+                Sit 1-on-1 with <strong>Sandeep Singh &amp; 10XbyAi</strong> to build your custom Business Kundali and map all <strong>32+ ready AI workflows</strong> (<strong style={{ color: '#4f46e5' }}>&lt;3s response</strong>) for your company — ₹999 adjusted 100% against setup:
               </p>
 
-              <div style={{ display: 'grid', gap: 14, marginBottom: 24 }}>
-                {SESSION_AGENDA.map((item) => (
+              <div className="grid-2" style={{ gap: 10 }}>
+                {INCLUDED_SYSTEMS.map((sys) => (
                   <div
-                    key={item}
+                    key={sys.title}
                     style={{
-                      display: 'flex',
-                      alignItems: 'flex-start',
-                      gap: 10,
                       background: '#ffffff',
                       border: '1px solid #e9e5ff',
-                      borderRadius: 14,
-                      padding: '14px 16px',
-                      fontSize: 14.5,
-                      color: '#16133a',
-                      fontWeight: 500,
+                      borderRadius: 12,
+                      padding: '11px 13px',
+                      display: 'flex',
+                      alignItems: 'flex-start',
+                      gap: 9,
                     }}
                   >
-                    <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
-                    <span>{item}</span>
+                    <span style={{ color: '#4f46e5', fontWeight: 900, fontSize: 14, lineHeight: 1.3 }}>✓</span>
+                    <div>
+                      <div style={{ fontSize: 13.5, fontWeight: 800, color: '#16133a', lineHeight: 1.25 }}>
+                        {sys.title}
+                      </div>
+                      <div style={{ fontSize: 11.5, color: 'var(--sage)', marginTop: 2 }}>
+                        {sys.sub}
+                      </div>
+                    </div>
                   </div>
                 ))}
               </div>
