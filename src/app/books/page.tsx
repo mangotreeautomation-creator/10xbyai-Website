@@ -9,7 +9,7 @@ export default function BooksPage() {
           <span className="eyebrow eyebrow-light">AI Business Automation • Books</span>
           <h1>10XbyAi AI Business Books &amp; Systems</h1>
           <p>
-            Six practical field guides by Sandeep Singh — spot profit leaks, install department AI agents, and scale your business 2x–10x without chaos.
+            Six practical field guides by Sandeep Singh — spot profit leaks, install department AI agents, and scale your business 1x–10x without chaos.
           </p>
         </div>
       </section>

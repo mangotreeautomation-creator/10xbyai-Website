@@ -5,7 +5,7 @@ export default function AiCallPage() {
     <ProductDetailTemplate
       badge="Voice AI • 24/7"
       title="AI Call"
-      subtitle="Answers inbound enquiries, runs AI qualification calls, and books appointments 24/7 in 32+ Indian languages with under 10s response."
+      subtitle="Answers inbound enquiries, runs AI qualification calls, and books appointments 24/7 in 32+ Indian languages with under 3s response."
       img="/images/pages/home/alex-hormozi-100m-money-models-book-cover.webp"
       metrics={[
         { value: '<3s', label: 'Pickup Speed' },

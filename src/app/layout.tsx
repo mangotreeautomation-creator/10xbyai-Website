@@ -5,6 +5,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ScrollReveal from '@/components/ScrollReveal';
 import MediaLockGuard from '@/components/MediaLockGuard';
+import Ask10xChat from '@/components/Ask10xChat';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -13,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: '10XbyAi | Business Kundli & AI Systems to 2x–10x Your Growth',
-  description: 'We decode every profit leak with a Business Kundli — then build your custom AI system to 2x–10x revenue and profit.',
+  title: '10XbyAi | AI Business Automation to 1x–10x Your Growth',
+  description: 'We expose every profit leak and build your custom AI Business Automation system to 1x–10x revenue and profit.',
   icons: { icon: '/favicon.ico' },
 };
 
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar />
         <main className="page-main">{children}</main>
         <Footer />
+        <Ask10xChat />
       </body>
     </html>
   );

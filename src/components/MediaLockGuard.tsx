@@ -5,7 +5,9 @@ import { useEffect } from 'react';
 const UNLOCKED_EXACT = new Set([
   '/',
   '/books',
+  '/case-studies',
   '/business-kundali',
+  '/products/business-kundali',
   '/products/ai-call',
   '/products/whatsapp-ai',
   '/products/lead-management',
@@ -35,6 +37,14 @@ export default function MediaLockGuard() {
     const lockMedia = () => {
       const nodes = main.querySelectorAll<HTMLElement>('img, video, iframe');
       nodes.forEach((el) => {
+        if (
+          el.getAttribute('data-unlocked-10x') === '1' ||
+          el.closest('[data-unlocked-10x="1"]')
+        ) {
+          el.classList.remove('media-locked-blur');
+          el.parentElement?.querySelector('.media-locked-badge')?.remove();
+          return;
+        }
         if (el.dataset.locked10x === '1') return;
 
         if (el.tagName === 'IMG') {

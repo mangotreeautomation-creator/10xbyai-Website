@@ -1,7 +1,9 @@
 'use client';
+import Link from 'next/link';
 import { useState } from 'react';
 import CountdownTimer from '@/components/CountdownTimer';
 import InteractiveFlipBook from '@/components/InteractiveFlipBook';
+import { HOME_PRODUCTS } from '@/data/site';
 
 export interface ProductDetailProps {
   badge: string;
@@ -10,8 +12,6 @@ export interface ProductDetailProps {
   img: string;
   pagesDir?: string;
   pageCount?: number;
-  price?: string;
-  originalPrice?: string;
   features: { title: string; desc: string }[];
   metrics: { value: string; label: string }[];
   outcomes: string[];
@@ -24,9 +24,8 @@ export default function ProductDetailTemplate({
   img,
   pagesDir,
   pageCount = 26,
-  price = '₹999',
-  originalPrice = '₹4,999',
   features,
+  metrics,
 }: ProductDetailProps) {
   const [unlocked, setUnlocked] = useState(false);
   const [name, setName] = useState('');
@@ -39,19 +38,82 @@ export default function ProductDetailTemplate({
     setUnlocked(true);
   };
 
+  const otherBooks = HOME_PRODUCTS.filter(
+    (b) => b.title.toLowerCase() !== title.toLowerCase()
+  );
+
   return (
     <>
-      {/* 1. Compact First Section: Title + 1x→10x + Urgency Slot Timer */}
-      <section className="page-hero" style={{ paddingTop: 38, paddingBottom: 44 }}>
-        <div className="container">
-          <div className="book-hero-top">
-            <span className="eyebrow eyebrow-light" style={{ marginBottom: 10 }}>{badge}</span>
-            <span className="book-hero-10x">1x → 10x AI Growth System</span>
-          </div>
-          <h1 style={{ marginBottom: 10 }}>{title}</h1>
-          <p style={{ maxWidth: 640, margin: '0 auto 18px' }}>{subtitle}</p>
-          <div style={{ display: 'flex', justifyContent: 'center' }}>
-            <CountdownTimer dark label="LIMITED SLOTS CLOSING SOON • GRAB YOUR COPY" />
+      {/* 1. 3-Column Production Hero (Text+Pills+CTAs | AI Dashboard Mockup | Timer Card) */}
+      <section className="page-hero book-pro-hero">
+        <div className="book-split-container">
+          <div className="book-pro-grid">
+            {/* Left: Eyebrow, Gradient H1, Subtitle, 3 Feature Pills, 2 Icon CTAs */}
+            <div className="book-pro-left">
+              <div className="book-pro-eyebrow">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style={{ color: '#fbbf24' }}>
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+                <span>{badge} • 1x → 10x System</span>
+              </div>
+
+              <h1 className="book-pro-title">{title}</h1>
+              <p className="book-pro-sub">{subtitle}</p>
+
+              <div className="book-pro-ctas">
+                <a href="#book-unlock-form" className="btn-forest book-pro-btn-main">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                  <span>Unlock Full Book →</span>
+                </a>
+                <Link href="/workshop-4b#sc-form" className="btn-hero-ghost">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                  <span>Apply for 1-Day Workshop →</span>
+                </Link>
+              </div>
+            </div>
+
+            {/* Center: 3D AI Dashboard Visual Mockup */}
+            <div className="book-pro-center" aria-hidden="true">
+              <div className="book-pro-ai-badge">AI</div>
+              <div className="book-pro-screen">
+                <div className="book-pro-screen-head">{title}</div>
+                <div className="book-pro-screen-body">
+                  <svg className="book-pro-chart" viewBox="0 0 120 68" fill="none">
+                    <defs>
+                      <linearGradient id="proChartFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stopColor="#8b5cf6" stopOpacity="0.48" />
+                        <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M4 58 L28 48 L52 50 L76 32 L98 24 L116 8 L116 66 L4 66 Z" fill="url(#proChartFill)" />
+                    <path d="M4 58 L28 48 L52 50 L76 32 L98 24 L116 8" stroke="#c084fc" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                  <div className="book-pro-tasks">
+                    {[...features.slice(0, 3).map((f) => f.title), '1x → 10x Growth'].map((t) => (
+                      <div key={t} className="book-pro-task">
+                        <span className="book-pro-check">✓</span>
+                        <span>{t}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Right: Glowing Timer Card */}
+            <div className="book-pro-right">
+              <div className="book-hero-timer-card book-pro-timer-glow">
+                <CountdownTimer dark label="LIMITED SLOTS CLOSING SOON" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -114,20 +176,42 @@ export default function ProductDetailTemplate({
         </div>
       </section>
 
-      {/* 3. Core Highlights */}
+      {/* 3. Other 5 10XbyAi Books */}
       <section className="section section-white">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Inside {title}</span>
-            <h2 className="section-title">What This Book Installs</h2>
+            <span className="eyebrow">10XbyAi Library</span>
+            <h2 className="section-title">Explore More AI Business Books</h2>
           </div>
-          <div className="grid-3">
-            {features.map((f, i) => (
-              <div key={f.title} className="card">
-                <span className="card-tag">0{i + 1}</span>
-                <h3>{f.title}</h3>
-                <p>{f.desc}</p>
-              </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 18 }}>
+            {otherBooks.map((b) => (
+              <Link
+                key={b.title}
+                href={b.primary.href}
+                className="card"
+                style={{
+                  textDecoration: 'none',
+                  color: 'inherit',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between',
+                  padding: 18,
+                }}
+              >
+                <div>
+                  <span className="card-tag">{b.tag}</span>
+                  <div className="card-img-wrap" style={{ background: 'transparent', aspectRatio: '4 / 3', marginBottom: 10 }}>
+                    <img src={b.img} alt={b.title} style={{ objectFit: 'contain', width: '100%', height: '100%' }} />
+                  </div>
+                  <h3 style={{ fontSize: 16.5, marginBottom: 6 }}>{b.title}</h3>
+                  <p style={{ fontSize: 13, lineHeight: 1.5 }}>{b.desc}</p>
+                </div>
+                <div className="card-actions" style={{ marginTop: 12 }}>
+                  <span className="btn-forest" style={{ width: '100%', textAlign: 'center', padding: '10px 14px', fontSize: 12.5 }}>
+                    Open &amp; Read Book →
+                  </span>
+                </div>
+              </Link>
             ))}
           </div>
         </div>

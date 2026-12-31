@@ -3,9 +3,9 @@ import ProductDetailTemplate from '@/components/ProductDetailTemplate';
 export default function DailyTaskTrackerPage() {
   return (
     <ProductDetailTemplate
-      badge="AI Autopilot • 2x–3x Scale"
+      badge="AI Autopilot • 1x–10x Scale"
       title="AI Autopilot"
-      subtitle="Run your company without chasing your team — how AI agents + human approval scale your business 2x–3x."
+      subtitle="Run your company without chasing your team — how AI agents + human approval scale your business 1x–10x."
       img="/images/books/covers/ai-autopilot.jpg"
       pagesDir="/images/books/ai-autopilot-pages"
       pageCount={26}

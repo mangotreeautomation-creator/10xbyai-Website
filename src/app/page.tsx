@@ -106,7 +106,7 @@ export default function HomePage() {
             <h2 className="section-title">Built for Real MSME Execution</h2>
           </div>
           <div className="about-split">
-            <img src="/images/10xbyai-circle-logo.jpg" alt="10XbyAi Logo" />
+            <img src="/images/msme-execution-10x.jpg" alt="10XbyAi MSME AI Execution Team" />
             <div>
               <p>
                 <strong>10XbyAi</strong> is powered by <strong>Mango Tree Technology LLP</strong> — combining 5+ years of full-stack engineering with practical AI Business Automation deployed inside the channels Indian teams already use.

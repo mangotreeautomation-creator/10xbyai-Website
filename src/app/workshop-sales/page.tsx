@@ -91,7 +91,7 @@ export default function SalesWorkshopPage() {
               Leads Come In. Deals Slip Out?
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(19px, 2.7vw, 34px)', fontWeight: 600, letterSpacing: '-0.015em', lineHeight: 1.24, maxWidth: 840, margin: '0 auto' }}>
-              Fix the silent gaps in your sales flow and turn leads into a 2x–10x closing machine.
+              Fix the silent gaps in your sales flow and turn leads into a 1x–10x closing machine.
             </span>
           </h1>
 

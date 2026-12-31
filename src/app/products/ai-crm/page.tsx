@@ -10,7 +10,7 @@ export default function AiCrmPage() {
       pagesDir="/images/books/ai-filters-pages"
       pageCount={26}
       metrics={[
-        { value: '2×–10×', label: 'Closer Productivity' },
+        { value: '1×–10×', label: 'Closer Productivity' },
         { value: '100%', label: 'Auto-Logged Notes' },
         { value: 'Real-Time', label: 'Owner Dashboard' },
       ]}

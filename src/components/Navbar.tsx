@@ -52,10 +52,10 @@ export default function Navbar() {
         <Link href="/business-kundali" className="topbar-link" onClick={closeAll}>
           <span className="topbar-pill">NEW</span>
           <span className="topbar-text-desktop">
-            <strong>Get Your Business Kundli at ₹999</strong> — Spot profit leaks &amp; scale 1x to 10x with AI →
+            <strong>1:1 Founder Session @ ₹999</strong> — Hurry Limited Slots • 1x → 10x →
           </span>
           <span className="topbar-text-mobile">
-            <strong>Business Kundli @ ₹999</strong> · 1x to 10x →
+            <strong>1:1 Session @ ₹999</strong> · Limited Slots · 1x → 10x →
           </span>
         </Link>
       </div>

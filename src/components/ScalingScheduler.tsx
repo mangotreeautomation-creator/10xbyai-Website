@@ -87,10 +87,10 @@ export default function ScalingScheduler() {
         </div>
 
         <h4 style={{ fontSize: 17.5, fontWeight: 600, letterSpacing: '-0.01em', color: '#16133a', marginBottom: 4 }}>
-          10XbyAi Business Kundli Session
+          10XbyAi 1-Day AI Scaling Workshop
         </h4>
         <p style={{ fontSize: 13.5, color: '#4b5563', marginBottom: 14 }}>
-          Let&apos;s find what&apos;s slowing your profit and map your 2x–10x AI system.
+          Apply for your seat — let&apos;s map your profit leaks and 1x–10x AI Business Automation plan.
         </p>
 
         {step === 'form' && (

@@ -72,13 +72,13 @@ export const HOME_PRODUCTS = [
     title: 'Business Kundali',
     desc: "The Indian owner's guide to spotting hidden money loss in sales, follow-up and operations.",
     img: '/images/books/business-kundali.png',
-    primary: { label: 'Read More', href: '/business-kundali' },
+    primary: { label: 'Read More', href: '/products/business-kundali' },
     secondary: { label: 'Book Demo', href: '/apply' },
   },
   {
     tag: 'Run Your Company Without Chasing Your Team',
     title: 'AI Autopilot',
-    desc: 'How AI agents + human approval scale your business 2x–3x.',
+    desc: 'How AI agents + human approval scale your business 1x–10x.',
     img: '/images/books/ai-autopilot.png',
     primary: { label: 'View Details', href: '/products/daily-task-tracker' },
     secondary: { label: 'Book Demo', href: '/apply' },
@@ -122,7 +122,7 @@ export const FULL_PRODUCTS = [
     tag: 'Voice AI',
     title: 'AI Call',
     desc: 'Answers inbound enquiries, runs AI qualification calls, and books appointments 24/7 in 32+ Indian languages.',
-    points: ['<10s first response time', 'Natural multilingual voice AI', 'Instant CRM handoff & summaries'],
+    points: ['<3s first response time', 'Natural multilingual voice AI', 'Instant CRM handoff & summaries'],
   },
   {
     tag: 'WhatsApp AI',
@@ -166,7 +166,7 @@ export const DEPARTMENTS = [
 
 export const COURSES = [
   { num: '01', title: 'AI 10XbyAi Masterclass', href: '/ai-autopilot-course', desc: 'Move from 60+ hrs/week firefighting to exception-led, AI-powered operations.' },
-  { num: '02', title: 'AI Sales & Calling Playbook', href: '/training/offers', desc: 'Build 24/7 multilingual qualification flows with <10s response time.' },
+  { num: '02', title: 'AI Sales & Calling Playbook', href: '/training/offers', desc: 'Build 24/7 multilingual qualification flows with <3s response time.' },
   { num: '03', title: 'WhatsApp Automation Course', href: '/training/leads', desc: 'Turn WhatsApp into your highest-converting sales & reporting engine.' },
   { num: '04', title: 'Zero-Code Operations Course', href: '/training/money/context', desc: 'Connect ads, forms, calls, Tally, Zoho & ERP into one closed loop.' },
   { num: '05', title: 'AI Team & Accountability', href: '/training/scalingstart', desc: 'Drive real team adoption with AI follow-up calls & transparent KPIs.' },
@@ -242,6 +242,7 @@ export const FOOTER_COLS = [
   {
     title: 'Explore',
     links: [
+      { label: 'Case Studies', href: '/case-studies' },
       { label: 'Workshops', href: '/workshops' },
       { label: 'Books', href: '/books' },
       { label: 'Guides & Tools', href: '/guides' },

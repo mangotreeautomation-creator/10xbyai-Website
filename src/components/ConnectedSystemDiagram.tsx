@@ -137,7 +137,7 @@ export default function ConnectedSystemDiagram() {
     <section className="section section-cream neural-section">
       <div className="container">
         <div className="section-head" style={{ maxWidth: 820 }}>
-          <span className="eyebrow">Business Kundli → 5-Dept AI System</span>
+          <span className="eyebrow">AI Business Automation → 5-Dept System</span>
           <h2 className="section-title">One Connected AI Business System</h2>
           <p className="section-sub connected-system-sub">
             Every call, message, lead, task, and ERP update routes live through one central AI brain — zero coding required.

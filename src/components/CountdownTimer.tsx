@@ -53,7 +53,7 @@ export default function CountdownTimer({
   ];
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, marginTop: 18 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, marginTop: 4 }}>
       <div
         style={{
           display: 'inline-flex',
@@ -66,16 +66,6 @@ export default function CountdownTimer({
           textTransform: 'uppercase',
         }}
       >
-        <span
-          style={{
-            width: 7,
-            height: 7,
-            borderRadius: 999,
-            background: '#7c3aed',
-            boxShadow: '0 0 0 3px rgba(239,68,68,0.2)',
-            display: 'inline-block',
-          }}
-        />
         {label}
       </div>
 

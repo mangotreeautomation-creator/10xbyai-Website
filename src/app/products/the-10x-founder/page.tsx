@@ -18,7 +18,7 @@ export default function The10xFounderPage() {
         'Department-level AI agents across Sales, Ops, HR, Finance & Support',
         'Human-in-the-loop approval for every critical decision',
         'Daily founder brief with profit leaks, cashflow & team accountability',
-        'Scale 2x–10x without adding management chaos',
+        'Scale 1x–10x without adding management chaos',
       ]}
       features={[
         { title: 'One Control Tower', desc: 'See leads, conversions, tasks, and cashflow across every department on one screen.' },

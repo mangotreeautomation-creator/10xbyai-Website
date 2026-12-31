@@ -91,7 +91,7 @@ export default function OffersWorkshopPage() {
               STOP DISCOUNTING TO WIN CLIENTS
             </span>
             <span style={{ display: 'block', color: '#f2f5f3', fontSize: 'clamp(18px, 2.3vw, 28px)', fontWeight: 500, letterSpacing: '-0.01em', lineHeight: 1.3, maxWidth: 860, margin: '0 auto' }}>
-              Use your Business Kundli insights to craft an offer buyers choose first — and scale without you.
+              Use 10XbyAi AI Business Automation insights to craft an offer buyers choose first — and scale without you.
             </span>
           </h1>
 

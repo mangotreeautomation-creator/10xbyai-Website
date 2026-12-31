@@ -1,4 +1,5 @@
 import VidalyticsPlayer from '@/components/VidalyticsPlayer';
+import WorkshopHeroVideo from '@/components/WorkshopHeroVideo';
 import ScalingScheduler from '@/components/ScalingScheduler';
 import FaqAccordion from '@/components/FaqAccordion';
 import { HOME_FAQS } from '@/data/site';
@@ -28,44 +29,44 @@ const INDUSTRIES = [
 
 const SYMPTOMS = [
   'Step away for two days and every critical decision waits inside your WhatsApp.',
-  'Sales climbed this year, yet 25–35% of profit quietly leaked out.',
+  'Sales grew this year, yet 25–35% of profit quietly leaked out in delays and rework.',
   'You hired capable people, yet the team still chases you for daily answers.',
-  'Leads go cold after day two because follow-ups rely on memory, not systems.',
+  'Paid leads go cold after day two because follow-ups rely on memory, not systems.',
   'You know roughly how the business is doing — you cannot see live numbers today.',
-  'Too many tools, zero connected execution across Marketing, Sales, Ops & HR.',
+  'Too many disconnected tools with zero unified execution across Sales, Ops & HR.',
 ];
 
 const FOUR_SYSTEMS = [
   {
     num: '01',
-    title: 'Lead & Follow-Up Engine',
-    desc: 'Stop losing paid enquiries to slow replies. AI Call and WhatsApp AI Messages respond in under 10 seconds, qualify leads, and keep every prospect warm.',
+    title: 'How You Get Customers',
+    desc: 'Most growth still depends on referrals, ad spend, or luck. Slow replies kill paid leads in minutes — until 10XbyAi responds in under 3 seconds and captures every opportunity.',
   },
   {
     num: '02',
-    title: 'Human + AI Sales Flow',
-    desc: 'Let AI handle repetitive first-level calls and reminders so your closers focus purely on high-intent buyers and bigger deals.',
+    title: 'How You Sell',
+    desc: 'Close rates swing every month because the biggest deals still wait on you. With 10XbyAi, AI filters and follows up relentlessly — so your closers only speak to ready buyers.',
   },
   {
     num: '03',
-    title: 'Daily Team Execution',
-    desc: 'Replace scattered updates with a Daily Task Tracker, attendance visibility, and automated alerts whenever work slips.',
+    title: 'How You Deliver',
+    desc: "You handle today's orders, but the moment volume doubles, quality slips and deadlines break. 10XbyAi locks in daily task accountability so execution never depends on mood or memory.",
   },
   {
     num: '04',
-    title: 'Live Founder Control',
-    desc: 'One connected Business Kundli view showing real profit leaks, department health, and what to fix first — zero guesswork.',
+    title: 'How It All Runs',
+    desc: 'No clear owner on outcomes, scattered WhatsApp updates, and zero live numbers you trust. 10XbyAi gives you one Founder Control Tower — so the company runs on systems, not you.',
   },
 ];
 
-const TWO_DAYS_ITEMS = [
-  'A complete Business Kundli audit revealing every negative leak dragging down your margin.',
-  'Your strongest positive growth levers — ranked by exact 2x–10x revenue and profit impact.',
-  'Live mapping of Marketing, Sales, Production, Operations, and HR into one AI-ready flow.',
-  'Where AI Call and WhatsApp AI Messages recover missed leads without adding headcount.',
-  'How to align every employee through daily task accountability and exception-only alerts.',
-  'A clean, zero-coding rollout sequence tailored to your team size and existing ERP/CRM.',
-  'Actionable 90-day execution blueprint built directly on your real business numbers.',
+const ONE_DAY_ITEMS = [
+  'Session 1 — Profit Leak Diagnosis: Pinpoint every hidden leak across Marketing, Sales, Ops, Accounts & HR.',
+  'Session 2 — Growth Lever Mapping: Rank your highest-ROI automation wins for 1x–10x revenue and margin lift.',
+  'Session 3 — AI Call & WhatsApp AI Setup: Deploy <3s instant reply and automated follow-up flows without adding headcount.',
+  'Session 4 — Human + AI Sales Pipeline: Connect Meta, Google, forms & calls into one clean CRM with human approval gates.',
+  'Session 5 — Team Accountability System: Align every employee with daily task tracking and exception-only alerts.',
+  'Session 6 — Zero-Coding Integration: Map a clean rollout tailored to your team size and existing Tally, Zoho, or ERP.',
+  'Your 90-Day Execution Blueprint: Walk away in 1 day with a step-by-step plan built on your real business numbers.',
 ];
 
 const COLLAGE = [
@@ -85,7 +86,7 @@ const TESTIMONIAL_IDS = [
 export default function Workshop4bPage() {
   return (
     <>
-      {/* 1. Dark Forest Hero — Single-line Executive Headline + Preserved Subheadline + Real Hero Video */}
+      {/* 1. Executive Hero — 1-Day 10XbyAi Workshop */}
       <section className="page-hero" style={{ paddingTop: 52, paddingBottom: 64 }}>
         <div className="container">
           <h1 style={{ lineHeight: 1.06, marginBottom: 30, maxWidth: 'none' }}>
@@ -100,7 +101,7 @@ export default function Workshop4bPage() {
                 marginBottom: 12,
               }}
             >
-              ₹10Cr+ Business Owners:
+              1L+ Businesses Scaled:
             </span>
             <span
               style={{
@@ -112,20 +113,45 @@ export default function Workshop4bPage() {
                 lineHeight: 1.24,
               }}
             >
-              Start with your Business Kundli — then build a system that runs without you.
+              Build an AI Business Automation system with 10XbyAi that runs without you.
             </span>
           </h1>
 
-          <div style={{ maxWidth: 920, margin: '0 auto 30px' }}>
-            <VidalyticsPlayer id="dIKsAOKOfqVMrD08" aspect="16 / 9" />
-          </div>
+          <WorkshopHeroVideo videoId="sGH-mQvjBao" />
 
-          <a href="#sc-form" className="btn-white" style={{ padding: '16px 40px', fontSize: 15.5, fontWeight: 800 }}>
-            Book Your Business Kundli →
-          </a>
+          <div
+            style={{
+              maxWidth: 920,
+              margin: '0 auto',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: 18,
+              flexWrap: 'wrap',
+            }}
+          >
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 10,
+                padding: '10px 18px',
+                borderRadius: 999,
+                background: 'rgba(255, 255, 255, 0.08)',
+                border: '1px solid rgba(255, 255, 255, 0.16)',
+                fontSize: 13.5,
+                color: '#e8e3fd',
+              }}
+            >
+              <span style={{ color: '#facc15', fontSize: 15, letterSpacing: '1.5px' }} aria-label="5 stars">★★★★★</span>
+              <span>
+                <strong style={{ color: '#ffffff' }}>4.9 Google Rating</strong> • 1-Day Live Workshop • Zero Coding
+              </span>
+            </div>
 
-          <div style={{ marginTop: 18, fontSize: 13.5, color: '#ddd6fe' }}>
-            ★★★★★ <strong style={{ color: '#fff' }}>32+ Indian languages</strong> • &lt;10s first response • 2x–10x profit focus
+            <a href="#sc-form" className="btn-white" style={{ padding: '15px 36px', fontSize: 15, fontWeight: 800 }}>
+              Apply for a Seat →
+            </a>
           </div>
         </div>
       </section>
@@ -137,7 +163,7 @@ export default function Workshop4bPage() {
             <div>
               <img
                 src="/images/wf/workshop_4b_6.webp"
-                alt="10XbyAi Business Kundli Strategy Session"
+                alt="10XbyAi 1-Day AI Scaling Workshop"
                 style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe', marginBottom: 28 }}
               />
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(28px, 3.6vw, 44px)', margin: 0 }}>
@@ -147,7 +173,7 @@ export default function Workshop4bPage() {
 
             <div>
               <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#4b5563', marginBottom: 18 }}>
-                Signs your business needs a Kundli audit:
+                Signs you need the 1-Day 10XbyAi Workshop:
               </div>
               <div style={{ display: 'grid', gap: 16 }}>
                 {SYMPTOMS.map((s) => (
@@ -157,7 +183,7 @@ export default function Workshop4bPage() {
                 ))}
               </div>
               <p style={{ marginTop: 26, fontSize: 15.5, fontWeight: 600, color: '#16133a', lineHeight: 1.65 }}>
-                Your team isn&apos;t the problem — missing systems are. A Business Kundli reveals every negative leak first, then shows exactly which AI workflow unlocks 2x–10x growth fastest.
+                Your team isn&apos;t the problem — missing systems are. In one focused day, 10XbyAi helps you expose every profit leak and install the exact AI workflows that unlock 1x–10x growth.
               </p>
             </div>
           </div>
@@ -169,12 +195,12 @@ export default function Workshop4bPage() {
         <div className="container">
           <div className="grid-2" style={{ gap: 56, alignItems: 'start' }}>
             <div>
-              <span className="eyebrow">From Kundli to Execution</span>
+              <span className="eyebrow">The Four Systems</span>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 14 }}>
-                One connected AI system built around four pillars.
+                Every business runs on four systems.
               </h2>
               <p style={{ color: '#4b5563', fontSize: 16, marginBottom: 28 }}>
-                AI handles repetitive calls, messages, tracking, and follow-ups — your team focuses on judgment, relationships, and closing.
+                In the 1-Day 10XbyAi Workshop, we diagnose all four with you — expose where profit is quietly bleeding — and show you the exact first system to automate.
               </p>
               <div className="grid-2" style={{ gap: 16 }}>
                 {TESTIMONIAL_IDS.map((vid) => (
@@ -198,16 +224,16 @@ export default function Workshop4bPage() {
         </div>
       </section>
 
-      {/* 4. What your Business Kundli & System Build cover */}
+      {/* 4. What the 1-Day 10XbyAi Workshop Delivers */}
       <section className="section section-white">
         <div className="container">
           <div className="grid-2" style={{ gap: 56, alignItems: 'center' }}>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', marginBottom: 24 }}>
-                What your Business Kundli &amp; AI blueprint deliver
+                What you build in the 1-Day 10XbyAi Workshop
               </h2>
               <ul style={{ listStyle: 'none', display: 'grid', gap: 16 }}>
-                {TWO_DAYS_ITEMS.map((item) => (
+                {ONE_DAY_ITEMS.map((item) => (
                   <li key={item} style={{ display: 'flex', gap: 12, fontSize: 15.5, color: '#4b5563', lineHeight: 1.6 }}>
                     <span style={{ color: '#4f46e5', fontWeight: 800 }}>✓</span>
                     <span>{item}</span>
@@ -221,7 +247,7 @@ export default function Workshop4bPage() {
                 <img
                   key={src}
                   src={src}
-                  alt={`10XbyAi Strategy Session ${i + 1}`}
+                  alt={`10XbyAi 1-Day Workshop Session ${i + 1}`}
                   style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', borderRadius: 14, border: '1px solid #ddd6fe' }}
                 />
               ))}
@@ -236,7 +262,7 @@ export default function Workshop4bPage() {
           <div className="section-head" style={{ maxWidth: 820 }}>
             <h2 className="section-title">Most founders wait until firefighting breaks growth.</h2>
             <p className="section-sub">
-              Start with one high-leak workflow, measure saved hours and recovered revenue, and scale to 2x–10x leverage without coding.
+              Start with one high-leak workflow during the 1-day workshop, measure saved hours and recovered revenue, and scale to 1x–10x leverage without coding.
             </p>
           </div>
 
@@ -247,14 +273,14 @@ export default function Workshop4bPage() {
                 Too busy inside the business to step back? That&apos;s the exact leak.
               </h2>
               <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.7, marginBottom: 24 }}>
-                Missed follow-ups, manual reporting, and owner-dependent approvals compound quietly every month. A clear Business Kundli shows both what is dragging profit down and the fastest AI system to fix it permanently.
+                Missed follow-ups, manual reporting, and owner-dependent approvals compound quietly every month. In 1 day with 10XbyAi, you pinpoint what is dragging profit down and install the fastest AI system to fix it permanently.
               </p>
-              <a href="#sc-form" className="btn-forest">Book Your Business Kundli →</a>
+              <a href="#sc-form" className="btn-forest">Apply for a Seat →</a>
             </div>
 
             <img
               src="/images/wf/workshop_4b_10.webp"
-              alt="Founders aligning on AI execution"
+              alt="Founders aligning on 10XbyAi execution"
               style={{ width: '100%', borderRadius: 18, border: '1px solid #ddd6fe' }}
             />
           </div>
@@ -267,13 +293,13 @@ export default function Workshop4bPage() {
           <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '0.95fr 1.05fr', gap: 44, alignItems: 'start' }}>
             <div>
               <h2 className="section-title" style={{ textAlign: 'left', fontSize: 'clamp(30px, 4vw, 46px)', marginBottom: 18 }}>
-                Custom AI systems built for growing industries
+                Custom AI systems built for growing Indian industries
               </h2>
               <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 14 }}>
-                Whether you run manufacturing, real estate, services, or distribution, every Kundli audit maps your real workflows before we automate a single step.
+                Whether you run manufacturing, real estate, healthcare, or distribution, our 1-Day 10XbyAi Workshop maps your real workflows before we automate a single step.
               </p>
               <p style={{ fontSize: 15.5, color: '#4b5563', lineHeight: 1.65, marginBottom: 28 }}>
-                Pick a slot on the right to review your top leaks, growth strengths, and exact 2x–10x AI roadmap with Mango Tree Technology LLP.
+                Pick a slot on the right to apply for your seat and review your top profit leaks and 1x–10x AI roadmap with Mango Tree Technology LLP.
               </p>
               <div className="industries-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
                 {INDUSTRIES.map((ind) => (
