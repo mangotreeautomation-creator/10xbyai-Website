@@ -209,43 +209,33 @@ export const SOCIAL_LINKS = [
 
 export const FOOTER_COLS = [
   {
-    title: 'Courses',
+    title: 'AI Books & Systems',
     links: [
-      { label: 'Scaling Course', href: '/training/scalingstart' },
-      { label: 'Offers Course', href: '/training/offers' },
-      { label: 'Leads Course', href: '/training/leads' },
-      { label: 'Money Models Course', href: '/training/money/context' },
-      { label: 'Wealth Course', href: '/training/wealthstart' },
-      { label: '$100M Sales Teams Course', href: '/salesstart' },
+      { label: 'All 6 AI Books', href: '/books' },
+      { label: 'Business Kundali', href: '/products/business-kundali' },
+      { label: 'AI Autopilot', href: '/products/daily-task-tracker' },
+      { label: 'AI Filters, Humans Close', href: '/products/ai-crm' },
+      { label: 'Zero to AiOSx', href: '/products/lead-management' },
+      { label: 'WhatsApp That Sells', href: '/products/whatsapp-ai' },
+      { label: 'The 10x Founder', href: '/products/the-10x-founder' },
     ],
   },
   {
-    title: 'Media',
+    title: 'Workshops & Sessions',
     links: [
-      { label: 'Socials', href: '/media' },
-      { label: 'Listen to The Game', href: '/podcast' },
-      { label: 'Invite Alex to a podcast', href: '/podcast-request' },
-      { label: 'Book Speaking Engagements', href: '/speaking-request' },
-    ],
-  },
-  {
-    title: 'About ACQ',
-    links: [
-      { label: 'About the Firm', href: '/firm' },
-      { label: 'Alex Hormozi', href: '/about-alex-hormozi-acquisition' },
-      { label: 'Leila Hormozi', href: '/about-leila-hormozi-acquisition' },
-      { label: 'Sharran Srivatsaa', href: '/about-sharran-srivatsaa-acquisition' },
-      { label: 'Careers', href: '/careers' },
+      { label: '1-Day AI Workshop', href: '/workshop-4b' },
+      { label: '1:1 Founder Session @ ₹999', href: '/business-kundali' },
+      { label: 'All Workshops', href: '/workshops' },
       { label: 'Partner With Us', href: '/apply' },
     ],
   },
   {
-    title: 'Explore',
+    title: 'Company & Proof',
     links: [
       { label: 'Case Studies', href: '/case-studies' },
-      { label: 'Workshops', href: '/workshops' },
-      { label: 'Books', href: '/books' },
+      { label: 'About 10XbyAi', href: '/firm' },
       { label: 'Guides & Tools', href: '/guides' },
+      { label: 'Careers', href: '/careers' },
     ],
   },
 ];

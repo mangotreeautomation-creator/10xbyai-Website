@@ -7,30 +7,30 @@ import CountdownTimer from '@/components/CountdownTimer';
 const DELIVERABLES = [
   {
     num: '01',
-    title: 'Qualification Blueprint',
-    desc: 'Pinpoint exactly why B2B enquiries go cold after day 2 and map the <3s fast-recovery workflow.',
+    title: '1:1 Profit Leak Audit',
+    desc: 'Pinpoint exactly why B2B enquiries go cold after day 2 and where 25–35% margin is leaking.',
   },
   {
     num: '02',
-    title: '5-Dept AI Roadmap',
-    desc: 'Department-by-department rollout plan across Marketing, Sales, Production, Operations & HR.',
+    title: '5-Dept AI Blueprint',
+    desc: 'Department-by-department AI Business Automation plan across Marketing, Sales, Ops, Accounts & HR.',
   },
   {
     num: '03',
-    title: 'Exact ROI & Leak Audit',
-    desc: 'Calculate your monthly profit leaks, saved founder hours, and expected 1x–10x margin lift.',
+    title: 'AI Call & WhatsApp Kit',
+    desc: 'Ready-to-deploy <3s AI Call & WhatsApp AI follow-up scripts tailored to your real business.',
   },
   {
     num: '04',
-    title: 'Script Kit + Live Demo',
-    desc: 'Ready-to-deploy AI Call & WhatsApp AI message scripts tailored to your real business.',
+    title: '100% Setup Adjustment',
+    desc: 'Your ₹999 fee is adjusted 100% against any 10XbyAi deployment — zero wasted spend.',
   },
 ];
 
 const SESSION_AGENDA = [
-  'Direct 1-on-1 Session — Sit personally with Sandeep Singh & 10XbyAi specialists (not a group webinar).',
-  'Custom Business Kundali — Built specifically for your business model, team size, lead flow & operations.',
-  '1x → 10x AI Action Plan — Walk away knowing exactly where profit is leaking and which 10XbyAi workflow fixes it first.',
+  'Direct 1-on-1 Founder Session — Sit personally with Sandeep Singh & 10XbyAi specialists (not a group webinar).',
+  'Business Kundali + Complete AI Plan — Covers your Profit-Leak Audit, 5-Dept AI Roadmap, CRM & Script Kit.',
+  '1x → 10x Execution Clarity — Leave knowing exact monthly leaks and which 10XbyAi workflow to launch in 3 days.',
 ];
 
 export default function BusinessKundaliPage() {
@@ -88,7 +88,28 @@ export default function BusinessKundaliPage() {
       {/* 2. Stats Proof Strip */}
       <AnimatedStats />
 
-      {/* 3. Spacious ₹999 Checkout & Agenda Split */}
+      {/* 3. Everything Included in Your ₹999 1:1 Founder Session */}
+      <section className="section section-white">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Everything Included @ ₹999</span>
+            <h2 className="section-title">What You Get in Your 1:1 Founder Session</h2>
+          </div>
+          <div className="grid-4">
+            {DELIVERABLES.map((d) => (
+              <div key={d.num} className="card">
+                <span style={{ fontSize: 20, fontWeight: 900, color: '#4f46e5', display: 'block', marginBottom: 6 }}>
+                  {d.num}
+                </span>
+                <h3 style={{ fontSize: 16.5, marginBottom: 6 }}>{d.title}</h3>
+                <p style={{ fontSize: 13.5, margin: 0 }}>{d.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Spacious ₹999 Checkout & Agenda Split */}
       <section className="section section-cream">
         <div className="container">
           <div className="booking-split" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'center' }}>
